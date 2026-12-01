@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -34,6 +34,7 @@
     "globals": "^17.4.0",
     "lucide-react": "^1.7.0",
     "postcss": "^8.5.8",
+    "sharp": "^0.35.5",
     "tailwindcss": "^4.2.2",
     "vite": "^8.0.1"
   }

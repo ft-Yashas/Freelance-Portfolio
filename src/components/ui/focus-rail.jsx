@@ -176,7 +176,9 @@ export function FocusRail({
                 >
                   <img
                     src={item.imageSrc}
-                    alt={item.title}
+                    alt={`${item.title} — ${item.meta}`}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover pointer-events-none"
                   />
                   {/* subtle top sheen */}

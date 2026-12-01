@@ -1,0 +1,109 @@
+# Decypher Lab: SEO / AEO / GEO / AIXO / SXO work log
+
+## Update 2026-12-01: portfolio expansion + SEO/AEO/GEO + software (committed and pushed to `main`)
+
+The earlier 2026-10-23 work below was committed together with this update.
+
+- **New website projects:** Scholar'sEdge Academy, DeviSiddhiDatryai, Kala Kriti (mykalakriti.com) and Well Fed by Soundarya. All are in `WEB_PROJECTS` in `src/site/data.js` and feed the home FocusRail and the `/work` grid.
+- **New "Software & AI" section** (`#software`, in `SoftwareShowcase` in `src/site/sections.jsx`): Kalpion (public repo linked), IFQM Moments (private repo, so no code link) and Vantage ERP (internal, no public URL). The Vantage screenshot came from a local run on an in-memory PGlite database with a demo admin, so it shows no real data. Facts and figures come from the repos and code and are not invented.
+- **New "SEO · AEO · GEO · Digital Marketing" section** (`#growth`, `GrowthSection`): four pillars, plus the clients we currently rank and market (Scholar'sEdge, DeviSiddhiDatryai), plus a "free Google + AI visibility check" WhatsApp CTA.
+- **New pages:** `/work`, `/services/custom-software` and `/services/seo-aeo-geo`. Services now total 6. `NAV` items with `top: true` appear in the desktop header.
+- **Screenshots:** 1440x810 Playwright captures saved in `_originals/` (gitignored) and converted by `scripts/optimize-images.mjs` to `src/assets/*.webp`. Image imports live in `src/site/images.js`.
+- **SEO:** new home title and description, expanded `knowsAbout`, a portfolio `ItemList` schema (home and /work), and CollectionPage schema on /work. `robots.txt` now names about 25 search and AI crawlers. `llms.txt` was rewritten with every project. The sitemap now has 9 URLs.
+- **IndexNow:** the key file is `public/c6dd5acad4aa8abd1177da230557d0ed.txt`. After each deploy, POST the URLs to `https://api.indexnow.org/indexnow` with that key. This notifies Bing, Yandex, Seznam, Naver and Yep.
+- **Hero:** the H1 wrap bug is fixed (the inner BlurTexts use `display: inline`). The subtitle now mentions software and SEO/AEO/GEO, and a "Live work" proof line links to /work.
+- **Still the owner's decision:** the stats (98% and 3x) and the three testimonials remain unverified, as noted in section 4.5 below.
+
+
+Session date: 2026-10-23. Project: `D:\Decypher Lab\decypher-portfolio` (Vite + React 19, deployed on Vercel at https://www.decypherlab.in/).
+
+Use this file to resume the work in a new session. **Nothing below has been committed or deployed yet.**
+
+---
+
+## 1. Audit findings (start of session)
+
+- The live site served an 805-byte shell: `<title>` only, an empty `<div id="root">`, no meta description, canonical, OG or JSON-LD.
+- `/robots.txt`, `/sitemap.xml`, `/llms.txt` returned 404 on the live site.
+- Local, uncommitted work already had meta tags, 3 JSON-LD blocks, robots, sitemap and llms.txt, but used the apex host `decypherlab.in`. The apex 307-redirects to `www`, so the canonical was wrong.
+- `og-image.png` was referenced everywhere but did not exist.
+- Portfolio images were 2.4 to 3.6 MB PNGs. The JS bundle was about 900 KB because of three.js.
+- The page was a client-rendered SPA with a single URL.
+- `llms.txt` had an encoding bug ("caf�").
+
+## 2. What was done
+
+### Canonical host
+Everything uses `https://www.decypherlab.in`. `vercel.json` adds a permanent redirect from the apex `decypherlab.in` to `www`, plus security headers and immutable caching for `/assets/*`.
+
+### Prerendering (no browser needed, works on Vercel)
+- `npm run build` = `vite build` -> `vite build --ssr src/entry-server.jsx --outDir dist-ssr` -> `node scripts/prerender.mjs`.
+- `scripts/prerender.mjs` renders each route with `renderToString`, injects the per-page head (title, description, canonical, OG, Twitter, JSON-LD) between the `<!--seo:start-->` and `<!--seo:end-->` markers in `index.html`, writes `dist/<route>/index.html`, `dist/404.html` (noindex), and `sitemap.xml` (also copied to `public/sitemap.xml`).
+- `src/main.jsx` uses `hydrateRoot` when the root has prerendered content, and `createRoot` in dev.
+- Verified: raw HTML has full content, one H1 per page, correct canonicals, 3 JSON-LD blocks on the home and service pages. No console or hydration warnings.
+
+### New file structure
+- `src/site/data.js` is the single source of truth: constants, FAQs, services, About content, ROUTES, and `buildHead()` / schema builders. Plain JS so Node can import it.
+- `src/site/shared.jsx` holds the theme, BlurText, FadeIn, backgrounds, icons, `SiteLink`, Navbar, CTA, Footer, WhatsAppFab and PageShell. All were moved out of `App.jsx`.
+- `src/site/pages.jsx` holds `ServicePage`, `AboutPage` and `NotFoundPage`.
+- `src/site/router.jsx` maps a pathname to a page. `src/entry-server.jsx` is the SSR entry.
+- `src/App.jsx` is now the home page only. Service cards link to the service pages, a crawlable `sr-only` project list was added, and the WebGL shader is lazy-loaded.
+
+### New pages (same dark/red/Sora theme, framer-motion fades)
+- `/services/website-development`
+- `/services/mobile-app-development`
+- `/services/ai-automation`
+- `/services/website-redesign`
+- `/about`
+- `404.html`
+
+Each service page has an answer-first intro, a "what's included" grid, who it's for, the approach, its own FAQ (with FAQPage schema), related-service links, and Service + BreadcrumbList schema. Footer and nav link to all pages.
+
+### Performance
+- Images converted to WebP with `scripts/optimize-images.mjs` (sharp). Sources are kept in `_originals/` (gitignored). About 12 MB became about 260 KB.
+- Main JS bundle went from 896 KB to 427 KB. The three.js shader chunk (about 500 KB) loads 400 ms after mount, only at 768 px or wider and only without `prefers-reduced-motion`. Mobile gets a static red radial glow instead.
+- Rail images use `loading="lazy"` and descriptive alt text.
+- Removed unused `react.svg` and `vite.svg` from `src/assets`.
+
+### Static files (all in `public/`)
+- `robots.txt`: allows all crawlers, with an explicit list of AI crawlers, and `Sitemap: https://www.decypherlab.in/sitemap.xml`.
+- `llms.txt`: re-saved as UTF-8, with the studio summary, service and page links, work and contact.
+- `sitemap.xml`: 6 URLs, generated by the build.
+- `og-image.png`: 1200x630, made with Playwright from an HTML template.
+
+## 3. Verification done (Playwright, local static server)
+- Curl of the built HTML: titles, canonicals, robots meta, JSON-LD counts and H1 counts are correct. No `https://decypherlab.in` (non-www) remains in the page HTML.
+- Home at 1440 px: renders, no console warnings. Service page full-page screenshot matches the site theme. Mobile 390 px: no horizontal overflow, shader not loaded, service links present.
+- ESLint on the new code: 6 errors. They are unused-variable flags (`t` params already present in `App.jsx`, and `motion` that eslint does not see as used in JSX) and a react-refresh rule on `shared.jsx` exporting `getTheme`. None affect the build.
+
+## 4. Not yet done / pending
+
+1. **Commit and deploy.** Nothing is committed. Git status: modified `.gitignore`, `index.html`, `package.json`, `package-lock.json`, `src/App.jsx`, `src/main.jsx`, `focus-rail.jsx`. Deleted old PNG/JPG/SVG assets. New: `scripts/`, `src/site/`, `src/entry-server.jsx`, `vercel.json`, the `public/` files, and the `.webp` assets. Suggested: make a branch, commit, push, let Vercel deploy.
+2. **After deploy, verify live:** `curl` the 3 files (`/robots.txt`, `/sitemap.xml`, `/llms.txt`), check `https://decypherlab.in/` redirects with a 308 to `www`, and open one service page URL directly.
+3. **Search Console + Bing Webmaster:** verify the site, submit `https://www.decypherlab.in/sitemap.xml`, enable IndexNow on Bing.
+4. **Google Business Profile** (no office, so a service-area business):
+   - Choose "I deliver goods and services to my customers" with no storefront.
+   - Enter the real address and hide it, then set the service area (Bangalore and India).
+   - Categories: "Web designer" or "Software company" as primary, others secondary.
+   - Add website, phone, services, description.
+   - Verify (usually video verification for service-area businesses), then add photos and ask for real reviews.
+   - GBP does not take sitemap, robots or llms files.
+5. **Unverified homepage claims (owner decision, left untouched):** the stats (15+ projects, 98% satisfaction, 3x growth), the three named testimonials with specific percentages, and three of four portfolio links that are visibly sample sites (`...-sample-single-html-file.vercel.app`). Recommended: replace them with real figures or label the sample work as concept projects. Do not add `Review` schema unless the testimonials are genuine.
+6. **Content that needs owner input:** pricing ranges, a named founder (for Person schema and E-E-A-T), real case studies with metrics, guide or blog posts. Service pages deliberately contain no prices or invented numbers.
+7. **Off-site entity building:** LinkedIn company page, Clutch, GoodFirms, Justdial and similar directories, and add each URL to `sameAs` in `orgSchema()` in `src/site/data.js` (currently Instagram only).
+8. **Analytics:** none installed. Suggested GA4 or Plausible plus Microsoft Clarity, with click events on WhatsApp, email and phone.
+9. **Known cosmetic issue, pre-existing:** on desktop the home H1 wraps awkwardly ("that" sits on its own line) because of `BlurText`'s `inline-flex flex-wrap` layout.
+10. **Optional cleanups:** the unused components `portfolio-hero.jsx`, `portfolio-and-image-gallery.jsx`, `liquid-glass-button.jsx` and `badge.jsx`, plus the unused assets `portfolio-bg.jpg` and `hero.png`, are not imported anywhere. Stray files `npx` (empty), `seed.spec.ts` and `specs/` are not part of the site.
+
+## 5. How to work on this
+
+- Edit text, FAQs, services, About copy, meta titles and descriptions, and schema in `src/site/data.js`. Rebuild with `npm run build`.
+- To add a page: add its data and a `ROUTES` entry in `data.js`, then a case in `src/site/router.jsx` (and a component in `pages.jsx` if the layout is new). The build prerenders it and adds it to the sitemap automatically. Add it to `public/llms.txt` by hand.
+- Preview the built output: serve `dist/` with any static server that maps `/path` to `/path/index.html` and falls back to `404.html`. `vite preview` also works for a quick look.
+- To re-optimise images: put the originals in `_originals/`, edit `scripts/optimize-images.mjs`, run `node scripts/optimize-images.mjs`.
+- Windows/shell note: long bash heredocs containing quotes failed in this environment. Write multi-line files with the Write tool instead.
+
+## 6. Key facts
+- Contact: hello@decypherlab.in, +91 7975495881 (WhatsApp), Instagram `decypherlab`. Location: Bangalore, remote-first, no public office. Studio started 2025.
+- Contact form uses Web3Forms (public access key in `App.jsx`, which is how that service is designed to work).
+- Related memory notes: `scholarsedge_*` and `soundarya_website_project.md` are separate projects and not related to this one.

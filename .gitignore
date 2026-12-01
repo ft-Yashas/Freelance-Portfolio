@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# SSR bundle + image sources
+dist-ssr
+_originals
