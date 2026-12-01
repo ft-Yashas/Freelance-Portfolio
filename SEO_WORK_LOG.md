@@ -7,7 +7,7 @@
   - In light mode the hero shader is inverted with `--shader-filter`.
   - **New colours:** add both a light and a dark value in `index.css`, never a hex code in a component.
 - **Tailwind gotcha:** the global `* { margin: 0; padding: 0 }` in `index.css` is unlayered, so Tailwind `m-*`, `p-*`, `mx-auto` and `space-*` utilities do nothing. Use inline styles for spacing. `FocusRail` and `SocialConnect` were fixed this way.
-- **Brochure:** `public/decypher-lab-brochure.pdf` (white theme). Its source and outreach scripts are in `D:\Decypher Labrochure\`. Re-render it with Playwright `page.pdf` from `brochure.html`.
+- **Brochure:** `public/decypher-lab-brochure.pdf` (white theme). Its source and outreach scripts are in `D:\Decypher Lab\brochure\`. Re-render it with Playwright `page.pdf` from `brochure.html`.
 
 ## Update 2026-12-01: portfolio expansion + SEO/AEO/GEO + software (committed and pushed to `main`)
 
