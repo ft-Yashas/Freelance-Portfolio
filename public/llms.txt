@@ -28,6 +28,7 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [Home](https://www.decypherlab.in/): overview, services, work, SEO/AEO/GEO, process, FAQ and contact form
 - [Work](https://www.decypherlab.in/work): full portfolio
 - [About](https://www.decypherlab.in/about): who we are and how we work
+- [Brochure (PDF)](https://www.decypherlab.in/decypher-lab-brochure.pdf): services, process, portfolio and free website + AI-visibility check offer
 
 ## Process
 Understand, Design, Build, Launch, Scale.

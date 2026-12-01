@@ -437,11 +437,12 @@ export function Footer({ t, home = false }) {
                 { label: PHONE, href: `tel:${PHONE.replace(/\s/g, "")}` },
                 { label: "Instagram", href: INSTA },
                 { label: "WhatsApp", href: WA_URL },
+                { label: "Brochure (PDF)", href: "/decypher-lab-brochure.pdf" },
               ].map((c) => (
                 <a
                   key={c.label}
                   href={c.href}
-                  target={c.href.startsWith("http") ? "_blank" : undefined}
+                  target={c.href.startsWith("http") || c.href.endsWith(".pdf") ? "_blank" : undefined}
                   rel="noopener noreferrer"
                   style={linkStyle}
                   onMouseEnter={hoverOn}

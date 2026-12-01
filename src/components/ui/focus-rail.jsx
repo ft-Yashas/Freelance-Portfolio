@@ -112,7 +112,8 @@ export function FocusRail({
       </div>
 
       {/* Content */}
-      <div className="relative z-10 flex flex-1 flex-col justify-center gap-10 py-12">
+      {/* Spacing is inline: the global "* { margin: 0; padding: 0 }" reset in index.css overrides Tailwind's m-/p- utilities. */}
+      <div className="relative z-10 flex flex-1 flex-col justify-center" style={{ gap: 32, padding: '48px 0 56px' }}>
 
         {/* ── Rail row: [← arrow] [3-D landscape cards] [→ arrow] ── */}
         <div className="relative flex w-full items-center">
@@ -131,8 +132,8 @@ export function FocusRail({
 
           {/* 3-D landscape rail */}
           <motion.div
-            className="relative mx-auto flex w-full max-w-6xl items-center justify-center cursor-grab active:cursor-grabbing"
-            style={{ perspective: '1200px', height: '290px' }}
+            className="relative flex w-full items-center justify-center cursor-grab active:cursor-grabbing"
+            style={{ perspective: '1200px', height: '290px', maxWidth: 1152, margin: '0 auto' }}
             drag="x"
             dragConstraints={{ left: 0, right: 0 }}
             dragElastic={0.2}
@@ -157,9 +158,9 @@ export function FocusRail({
                     isCenter ? 'z-20' : 'z-10'
                   )}
                   style={{
-                    /* landscape: 16:9 */
-                    width: '420px',
-                    height: '236px',
+                    /* landscape 16:9, shrinks to fit narrow phones */
+                    width: 'min(420px, calc(100vw - 40px))',
+                    aspectRatio: '16 / 9',
                     transformStyle: 'preserve-3d',
                   }}
                   initial={false}
@@ -201,11 +202,12 @@ export function FocusRail({
           </button>
         </div>
 
-        {/* ── Project info + big Explore button ── */}
-        <div className="mx-auto flex w-full max-w-5xl flex-col items-center justify-between gap-8 px-16 md:flex-row">
-
-          {/* Text */}
-          <div className="flex flex-1 flex-col items-center text-center md:items-start md:text-left">
+        {/* ── Project info + Explore button, centred under the active card ── */}
+        <div
+          className="flex flex-col items-center text-center"
+          style={{ width: '100%', maxWidth: 720, margin: '0 auto', padding: '0 24px', gap: 26 }}
+        >
+          <div style={{ minHeight: 168, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', width: '100%' }}>
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeItem.id}
@@ -213,21 +215,21 @@ export function FocusRail({
                 animate={{ opacity: 1, y: 0,  filter: 'blur(0px)' }}
                 exit={  { opacity: 0, y: -12, filter: 'blur(4px)' }}
                 transition={{ duration: 0.3 }}
-                className="space-y-2"
+                style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}
               >
                 {activeItem.meta && (
                   <span
                     className="text-xs font-semibold uppercase tracking-widest"
-                    style={{ color: '#fe2d2d', fontFamily: "'JetBrains Mono', monospace" }}
+                    style={{ color: '#fe2d2d', fontFamily: "'JetBrains Mono', monospace", marginBottom: 10, display: 'block' }}
                   >
                     {activeItem.meta}
                   </span>
                 )}
-                <h2 className="text-3xl font-bold tracking-tight md:text-4xl text-white">
+                <h2 className="text-3xl font-bold tracking-tight md:text-4xl text-white" style={{ marginBottom: 12 }}>
                   {activeItem.title}
                 </h2>
                 {activeItem.description && (
-                  <p className="max-w-lg leading-relaxed" style={{ color: '#888' }}>
+                  <p className="leading-relaxed" style={{ color: '#9a9a9a', maxWidth: 640, fontSize: 15.5 }}>
                     {activeItem.description}
                   </p>
                 )}
@@ -235,7 +237,7 @@ export function FocusRail({
             </AnimatePresence>
           </div>
 
-          {/* Large Explore button — stable mount, href updates silently */}
+          {/* Explore button: stable mount, href updates silently */}
           {activeItem.href && (
             <a
               href={activeItem.href}
@@ -247,17 +249,17 @@ export function FocusRail({
                 boxShadow: '0 8px 32px rgba(254,45,45,0.4)',
                 fontFamily: "'Sora', sans-serif",
                 fontWeight: 700,
-                fontSize: '1.2rem',
-                padding: '22px 52px',
+                fontSize: '1.05rem',
+                padding: '16px 42px',
                 letterSpacing: '-0.01em',
               }}
               onMouseEnter={(e) => { e.currentTarget.style.boxShadow = '0 16px 52px rgba(254,45,45,0.6)'; }}
               onMouseLeave={(e) => { e.currentTarget.style.boxShadow = '0 8px 32px rgba(254,45,45,0.4)'; }}
             >
-              Explore
+              Explore<span className="hidden md:inline">{activeItem.title}</span>
               <ArrowUpRight
                 className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                size={24}
+                size={20}
               />
             </a>
           )}
