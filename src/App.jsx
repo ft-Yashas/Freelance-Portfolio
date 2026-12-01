@@ -39,6 +39,9 @@ function Hero({ t }) {
       {/* WebGL animated wave shader (lazy, desktop only) */}
       {showShader && <Suspense fallback={null}><WebGLShader /></Suspense>}
 
+      {/* Soft dark glow behind the copy so the shader wave never washes out the text */}
+      <div style={{ position: "absolute", inset: 0, zIndex: 1, pointerEvents: "none", background: "radial-gradient(ellipse 48% 42% at 50% 60%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 55%, transparent 80%)" }} />
+
       {/* Dark vignette so text stays readable */}
       <div style={{
         position: "absolute", inset: 0, zIndex: 1,
@@ -122,7 +125,7 @@ function Hero({ t }) {
         {/* Subtitle */}
         <FadeIn delay={0.55}>
           <p style={{
-            fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "#888",
+            fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "#d6d6d6", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)",
             lineHeight: 1.78, maxWidth: 600, margin: "0 auto 18px", fontWeight: 400,
           }}>
             High-converting websites, fully scalable software and AI automation, plus
@@ -134,7 +137,7 @@ function Hero({ t }) {
         <FadeIn delay={0.65}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10, marginBottom: 48 }}>
             <span style={{ display: "inline-block", width: 24, height: 1, background: "rgba(255,255,255,0.18)", flexShrink: 0 }} />
-            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.28)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em" }}>
+            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.62)", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em" }}>
               A dedicated team from Bangalore, building for businesses worldwide.
             </p>
             <span style={{ display: "inline-block", width: 24, height: 1, background: "rgba(255,255,255,0.18)", flexShrink: 0 }} />
@@ -180,8 +183,8 @@ function Hero({ t }) {
 
         {/* Proof line: real, live projects */}
         <FadeIn delay={0.9}>
-          <p style={{ marginTop: 40, fontSize: 12, color: "rgba(255,255,255,0.38)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
-            Live work: <a href="/work" style={{ color: "rgba(255,255,255,0.62)", textDecoration: "none" }}>Scholar&apos;sEdge · DeviSiddhiDatryai · Kala Kriti · Kalpion · IFQM Moments · Vantage</a>
+          <p style={{ marginTop: 40, fontSize: 12, color: "rgba(255,255,255,0.6)", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
+            Live work: <a href="/work" style={{ color: "rgba(255,255,255,0.85)", textDecoration: "none" }}>Scholar&apos;sEdge · DeviSiddhiDatryai · Kala Kriti · Kalpion · IFQM Moments · Vantage</a>
           </p>
         </FadeIn>
       </div>
