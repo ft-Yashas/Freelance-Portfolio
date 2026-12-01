@@ -31,21 +31,21 @@ function Hero({ t }) {
     <section style={{
       position: "relative", minHeight: "100vh",
       display: "flex", alignItems: "center", justifyContent: "center",
-      overflow: "hidden", background: "#000", padding: "110px 24px 90px",
+      overflow: "hidden", background: "var(--hero-bg)", padding: "110px 24px 90px",
     }}>
       {/* Static glow shown until (or instead of) the WebGL shader */}
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 60%, rgba(254,45,45,0.16) 0%, transparent 62%)" }} />
 
       {/* WebGL animated wave shader (lazy, desktop only) */}
-      {showShader && <Suspense fallback={null}><WebGLShader /></Suspense>}
+      {showShader && <div style={{ position: "absolute", inset: 0, filter: "var(--shader-filter)" }}><Suspense fallback={null}><WebGLShader /></Suspense></div>}
 
       {/* Soft dark glow behind the copy so the shader wave never washes out the text */}
-      <div style={{ position: "absolute", inset: 0, zIndex: 1, pointerEvents: "none", background: "radial-gradient(ellipse 48% 42% at 50% 60%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 55%, transparent 80%)" }} />
+      <div style={{ position: "absolute", inset: 0, zIndex: 1, pointerEvents: "none", background: "var(--hero-scrim)" }} />
 
       {/* Dark vignette so text stays readable */}
       <div style={{
         position: "absolute", inset: 0, zIndex: 1,
-        background: "linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.65) 100%)",
+        background: "var(--hero-vignette)",
         pointerEvents: "none",
       }} />
 
@@ -61,7 +61,7 @@ function Hero({ t }) {
             display: "inline-flex", alignItems: "center", gap: 8,
             padding: "7px 18px", marginBottom: 40,
             background: "rgba(254,45,45,0.08)", border: "1px solid rgba(254,45,45,0.22)",
-            borderRadius: 100, fontSize: 12, fontWeight: 500, color: "#fe2d2d",
+            borderRadius: 100, fontSize: 12, fontWeight: 500, color: "var(--ac)",
           }}
         >
           <motion.span
@@ -78,7 +78,7 @@ function Hero({ t }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3, duration: 0.6 }}
           style={{
-            fontSize: 11, fontWeight: 600, color: "rgba(255,255,255,0.3)",
+            fontSize: 11, fontWeight: 600, color: "var(--hero-faint)",
             letterSpacing: "0.18em", textTransform: "uppercase",
             fontFamily: "'JetBrains Mono', monospace", marginBottom: 20,
           }}
@@ -94,18 +94,18 @@ function Hero({ t }) {
             style={{
               display: "block",
               fontSize: "clamp(36px, 6.5vw, 74px)",
-              fontWeight: 800, color: "#f0f0f0",
+              fontWeight: 800, color: "var(--tx)",
               letterSpacing: "-0.04em", lineHeight: 1.06,
               fontFamily: "'Sora', sans-serif",
             }}
           />
           <span style={{ display: "block", fontSize: "clamp(36px, 6.5vw, 74px)", fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1.06 }}>
             {/* display: inline lets all words share one wrapping line, so "that" never sits alone */}
-            <BlurText text="that " delay={55} style={{ display: "inline", color: "#f0f0f0" }} />
+            <BlurText text="that " delay={55} style={{ display: "inline", color: "var(--tx)" }} />
             <BlurText
               text="grow your business"
               delay={55}
-              style={{ display: "inline", color: "#fe2d2d", textShadow: "0 0 40px rgba(254,45,45,0.4)" }}
+              style={{ display: "inline", color: "var(--ac)", textShadow: "var(--ac-glow)" }}
             />
           </span>
         </h1>
@@ -125,7 +125,7 @@ function Hero({ t }) {
         {/* Subtitle */}
         <FadeIn delay={0.55}>
           <p style={{
-            fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "#d6d6d6", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)",
+            fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "var(--hero-sub)", textShadow: "var(--hero-tshadow)",
             lineHeight: 1.78, maxWidth: 600, margin: "0 auto 18px", fontWeight: 400,
           }}>
             High-converting websites, fully scalable software and AI automation, plus
@@ -136,11 +136,11 @@ function Hero({ t }) {
         {/* Location / team line */}
         <FadeIn delay={0.65}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10, marginBottom: 48 }}>
-            <span style={{ display: "inline-block", width: 24, height: 1, background: "rgba(255,255,255,0.18)", flexShrink: 0 }} />
-            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.62)", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em" }}>
+            <span style={{ display: "inline-block", width: 24, height: 1, background: "var(--line)", flexShrink: 0 }} />
+            <p style={{ fontSize: 13, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em" }}>
               A dedicated team from Bangalore, building for businesses worldwide.
             </p>
-            <span style={{ display: "inline-block", width: 24, height: 1, background: "rgba(255,255,255,0.18)", flexShrink: 0 }} />
+            <span style={{ display: "inline-block", width: 24, height: 1, background: "var(--line)", flexShrink: 0 }} />
           </div>
         </FadeIn>
 
@@ -165,16 +165,16 @@ function Hero({ t }) {
             <button
               onClick={() => window.open(WA_URL, "_blank")}
               style={{
-                background: "transparent", color: "#f0f0f0",
+                background: "transparent", color: "var(--tx)",
                 padding: "14px 32px", borderRadius: 12,
                 fontSize: 14, fontWeight: 500,
-                border: "1.5px solid rgba(255,255,255,0.18)",
+                border: "1.5px solid var(--line)",
                 display: "inline-flex", alignItems: "center", gap: 8,
                 cursor: "pointer", transition: "all 0.3s",
                 fontFamily: "'Sora', sans-serif",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.5)"; e.currentTarget.style.color = "#fe2d2d"; e.currentTarget.style.transform = "translateY(-3px)"; }}
-              onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.18)"; e.currentTarget.style.color = "#f0f0f0"; e.currentTarget.style.transform = "none"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.borderColor = "var(--line)"; e.currentTarget.style.color = "var(--tx)"; e.currentTarget.style.transform = "none"; }}
             >
               Get Started
             </button>
@@ -183,8 +183,8 @@ function Hero({ t }) {
 
         {/* Proof line: real, live projects */}
         <FadeIn delay={0.9}>
-          <p style={{ marginTop: 40, fontSize: 12, color: "rgba(255,255,255,0.6)", textShadow: "0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
-            Live work: <a href="/work" style={{ color: "rgba(255,255,255,0.85)", textDecoration: "none" }}>Scholar&apos;sEdge · DeviSiddhiDatryai · Kala Kriti · Kalpion · IFQM Moments · Vantage</a>
+          <p style={{ marginTop: 40, fontSize: 12, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
+            Live work: <a href="/work" style={{ color: "var(--hero-faint-strong)", textDecoration: "none" }}>Scholar&apos;sEdge · DeviSiddhiDatryai · Kala Kriti · Kalpion · IFQM Moments · Vantage</a>
           </p>
         </FadeIn>
       </div>
@@ -196,7 +196,7 @@ function Hero({ t }) {
           position: "absolute", bottom: "3%", left: "50%",
           transform: "translateX(-50%)", zIndex: 2,
           background: "none", border: "none", cursor: "pointer",
-          color: "rgba(255,255,255,0.25)",
+          color: "var(--txF)",
         }}
         animate={{ y: [0, 8, 0] }}
         transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
@@ -342,21 +342,21 @@ const FOCUS_ITEMS = WEB_PROJECTS.map((p) => ({
 
 function Portfolio({ t }) {
   return (
-    <section id="work" style={{ position: "relative", background: "#050505" }}>
+    <section id="work" style={{ position: "relative", background: "var(--rail-bg)" }}>
       {/* Section header */}
       <div style={{ maxWidth: 1100, margin: "0 auto", padding: "110px 24px 48px" }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: "#fe2d2d", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Portfolio</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Portfolio</p>
         </FadeIn>
         <FadeIn delay={0.06}>
-          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 16, lineHeight: 1.1, color: "#f0f0f0" }}>Websites that win customers</h2>
+          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 16, lineHeight: 1.1, color: "var(--tx)" }}>Websites that win customers</h2>
         </FadeIn>
         <FadeIn delay={0.12}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 20, alignItems: "flex-end", justifyContent: "space-between" }}>
-            <p style={{ fontSize: 17, color: "#888", maxWidth: 560, lineHeight: 1.75 }}>
+            <p style={{ fontSize: 17, color: "var(--txM)", maxWidth: 560, lineHeight: 1.75 }}>
               Live websites for an academy, an astrologer, a handmade art brand, a dietitian and an exporter, each built to turn visitors into enquiries.
             </p>
-            <a href="/work" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "#fe2d2d", fontWeight: 600, fontSize: 14, textDecoration: "none", fontFamily: "'Sora', sans-serif" }}>
+            <a href="/work" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "var(--ac)", fontWeight: 600, fontSize: 14, textDecoration: "none", fontFamily: "'Sora', sans-serif" }}>
               See all projects <ArrowRight size={15} />
             </a>
           </div>
@@ -447,19 +447,19 @@ function Testimonials({ t }) {
       backgroundImage: `url(${testimonialBg})`,
       backgroundSize: "cover", backgroundPosition: "center", overflow: "hidden",
     }}>
-      <div style={{ position: "absolute", inset: 0, background: "rgba(5,5,5,0.9)" }} />
+      <div style={{ position: "absolute", inset: 0, background: "var(--overlay)" }} />
       <div style={{ maxWidth: 760, margin: "0 auto", textAlign: "center", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: "#fe2d2d", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Testimonials</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Testimonials</p>
         </FadeIn>
         <FadeIn delay={0.06}>
-          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: "#f0f0f0" }}>What clients say</h2>
+          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: "var(--tx)" }}>What clients say</h2>
         </FadeIn>
         <FadeIn delay={0.15}>
           <div style={{
             position: "relative", minHeight: 240, padding: "40px 32px", borderRadius: 24,
-            background: "rgba(10,10,10,0.65)",
-            border: "1px solid #1e1e1e", backdropFilter: "blur(12px)",
+            background: "var(--glass)",
+            border: "1px solid var(--brd)", backdropFilter: "blur(12px)",
           }}>
             <AnimatePresence mode="wait">
               <motion.div
@@ -471,11 +471,11 @@ function Testimonials({ t }) {
               >
                 <div style={{
                   fontSize: 52, lineHeight: 1, marginBottom: 18,
-                  color: "#fe2d2d", opacity: 0.45,
+                  color: "var(--ac)", opacity: 0.45,
                   fontFamily: "'Fira Code', monospace",
                 }}>"</div>
                 <p style={{
-                  fontSize: "clamp(15px, 2.5vw, 18px)", color: "#f0f0f0",
+                  fontSize: "clamp(15px, 2.5vw, 18px)", color: "var(--tx)",
                   lineHeight: 1.82, fontStyle: "italic", marginBottom: 28,
                 }}>{TESTI[ati].text}</p>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 14 }}>
@@ -486,8 +486,8 @@ function Testimonials({ t }) {
                     color: "#000", fontSize: 15, fontWeight: 700,
                   }}>{TESTI[ati].ini}</div>
                   <div style={{ textAlign: "left" }}>
-                    <div style={{ fontSize: 15, fontWeight: 600, color: "#f0f0f0" }}>{TESTI[ati].name}</div>
-                    <div style={{ fontSize: 13, color: "#888" }}>{TESTI[ati].role}</div>
+                    <div style={{ fontSize: 15, fontWeight: 600, color: "var(--tx)" }}>{TESTI[ati].name}</div>
+                    <div style={{ fontSize: 13, color: "var(--txM)" }}>{TESTI[ati].role}</div>
                   </div>
                 </div>
               </motion.div>
@@ -503,7 +503,7 @@ function Testimonials({ t }) {
                 transition={{ duration: 0.4 }}
                 style={{
                   height: 10, borderRadius: 100, border: "none", cursor: "pointer", padding: 0,
-                  background: i === ati ? "#fe2d2d" : "#1e1e1e",
+                  background: i === ati ? "#fe2d2d" : "var(--brd)",
                   boxShadow: i === ati ? "0 0 12px rgba(254,45,45,0.5)" : "none",
                 }}
                 aria-label={`Testimonial ${i + 1}`}

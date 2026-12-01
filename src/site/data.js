@@ -553,7 +553,7 @@ export function buildHead(route, { noindex = false } = {}) {
     `<meta name="description" content="${esc(route.description)}" />`,
     noindex ? "" : `<link rel="canonical" href="${url}" />`,
     `<meta name="robots" content="${robots}" />`,
-    `<meta name="theme-color" content="#050505" />`,
+    `<meta name="theme-color" content="#ffffff" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="Decypher Lab" />`,
     `<meta property="og:title" content="${esc(route.title)}" />`,

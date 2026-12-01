@@ -1,33 +1,64 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Sun, Moon } from "lucide-react";
 import { NAV, SERVICES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
 
 /* ══════════════════ THEME ══════════════════ */
-export function getTheme(dark) {
-  return dark ? {
-    bg: "#050505",
-    bg2: "#0d0d0d",
-    tx: "#f0f0f0",
-    txM: "#888888",
-    txF: "#3d3d3d",
-    ac: "#fe2d2d",
-    acS: "rgba(254,45,45,0.07)",
-    acSB: "rgba(254,45,45,0.2)",
-    brd: "#1e1e1e",
-    navBg: "rgba(5,5,5,0.88)",
-  } : {
-    bg: "#f8f8f8",
-    bg2: "#ffffff",
-    tx: "#0a0a0a",
-    txM: "#555555",
-    txF: "#aaaaaa",
-    ac: "#c41010",
-    acS: "rgba(196,16,16,0.07)",
-    acSB: "rgba(196,16,16,0.2)",
-    brd: "#e0e0e0",
-    navBg: "rgba(248,248,248,0.88)",
+// Colours are CSS variables (defined in index.css for light and dark), so switching theme is just
+// toggling <html data-theme>. No React re-render, and no hydration mismatch with the prerendered HTML.
+// eslint-disable-next-line no-unused-vars
+export function getTheme(_dark) {
+  return {
+    bg: "var(--bg)",
+    bg2: "var(--bg2)",
+    tx: "var(--tx)",
+    txM: "var(--txM)",
+    txF: "var(--txF)",
+    ac: "var(--ac)",
+    acS: "var(--acS)",
+    acSB: "var(--acSB)",
+    brd: "var(--brd)",
+    navBg: "var(--navBg)",
   };
+}
+
+export function toggleTheme() {
+  const root = document.documentElement;
+  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  if (next === "dark") root.setAttribute("data-theme", "dark");
+  else root.removeAttribute("data-theme");
+  try { localStorage.setItem("theme", next); } catch { /* storage blocked: theme still switches for this visit */ }
+}
+
+/* Two logo files: logo.svg has white "Lab" text (dark mode), logo-dark.svg has dark text (light mode). */
+export function Logo({ height, alt = "Decypher Lab" }) {
+  return (
+    <>
+      <img className="light-only" src="/logo-dark.svg" alt={alt} style={{ height, objectFit: "contain" }} />
+      <img className="dark-only" src="/logo.svg" alt={alt} style={{ height, objectFit: "contain" }} />
+    </>
+  );
+}
+
+export function ThemeToggle({ t }) {
+  return (
+    <button
+      type="button"
+      onClick={toggleTheme}
+      aria-label="Switch between light and dark mode"
+      title="Light / dark mode"
+      style={{
+        width: 40, height: 40, borderRadius: 12, cursor: "pointer",
+        display: "inline-flex", alignItems: "center", justifyContent: "center",
+        background: t.bg2, color: t.tx, border: `1px solid ${t.brd}`, transition: "all 0.3s",
+      }}
+      onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.5)"; e.currentTarget.style.color = "#fe2d2d"; }}
+      onMouseLeave={(e) => { e.currentTarget.style.borderColor = t.brd; e.currentTarget.style.color = t.tx; }}
+    >
+      <Moon className="light-only" size={18} strokeWidth={2} aria-hidden />
+      <Sun className="dark-only" size={18} strokeWidth={2} aria-hidden />
+    </button>
+  );
 }
 
 /* ══════════════════ ANIMATION PRIMITIVES ══════════════════ */
@@ -88,7 +119,7 @@ export function GridBg({ color }) {
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
         <defs>
           <pattern id="sitegrid" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke={color} strokeWidth="0.5" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" style={{ stroke: color }} strokeWidth="0.5" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#sitegrid)" />
@@ -159,7 +190,7 @@ export function SiteLink({ href, home, onNavigate, children, ...rest }) {
 }
 
 /* ══════════════════ NAVBAR ══════════════════ */
-export function Navbar({ isDark, t, home = false }) {
+export function Navbar({ t, home = false }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -236,9 +267,9 @@ export function Navbar({ isDark, t, home = false }) {
                   position: "absolute", top: "100%", left: 0,
                   width: 220, borderRadius: 16, marginTop: 8, marginLeft: 4,
                   padding: "14px 16px",
-                  background: isDark ? "#0d0d0d" : "#ffffff",
+                  background: t.bg2,
                   border: `1px solid ${t.brd}`,
-                  boxShadow: isDark ? "0 24px 64px rgba(0,0,0,0.9)" : "0 16px 48px rgba(0,0,0,0.12)",
+                  boxShadow: "var(--menu-shadow)",
                   transformOrigin: "top left",
                   zIndex: 200,
                 }}
@@ -276,11 +307,11 @@ export function Navbar({ isDark, t, home = false }) {
 
         {/* Logo center */}
         <SiteLink href="/" home={home} aria-label="Decypher Lab home" style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
-          <img src="/logo.svg" alt="Decypher Lab" style={{ height: 82, objectFit: "contain" }} />
+          <Logo height={82} />
         </SiteLink>
 
         {/* Right: desktop nav links */}
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
           <div className="hidden md:flex items-center gap-5">
             {NAV.filter((n) => n.top).map((item) => (
               <SiteLink
@@ -303,7 +334,7 @@ export function Navbar({ isDark, t, home = false }) {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                background: t.ac, color: "#000", padding: "9px 20px",
+                background: t.ac, color: "#fff", padding: "9px 20px",
                 borderRadius: 10, fontSize: 13, fontWeight: 700,
                 textDecoration: "none", display: "flex", alignItems: "center", gap: 6,
                 transition: "all 0.3s",
@@ -314,6 +345,7 @@ export function Navbar({ isDark, t, home = false }) {
               Let&apos;s Talk
             </a>
           </div>
+          <ThemeToggle t={t} />
         </div>
       </nav>
     </header>
@@ -325,7 +357,7 @@ export function CTA({ t, home = false }) {
   return (
     <section style={{
       position: "relative", padding: "120px 24px",
-      background: "linear-gradient(135deg, #020202 0%, #0d0d0d 50%, #020202 100%)",
+      background: "var(--cta-bg)",
       overflow: "hidden",
     }}>
       <div style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
@@ -346,12 +378,12 @@ export function CTA({ t, home = false }) {
             fontSize: "clamp(30px, 5vw, 52px)", fontWeight: 800,
             letterSpacing: "-0.035em", marginBottom: 20, lineHeight: 1.12,
           }}>
-            <span style={{ color: "#f0f0f0" }}>Let&apos;s build something that<br /></span>
+            <span style={{ color: t.tx }}>Let&apos;s build something that<br /></span>
             <span style={{ color: t.ac }}>grows your business</span>
           </h2>
         </FadeIn>
         <FadeIn delay={0.1}>
-          <p style={{ fontSize: 17, color: "#888", marginBottom: 42, lineHeight: 1.75 }}>
+          <p style={{ fontSize: 17, color: t.txM, marginBottom: 42, lineHeight: 1.75 }}>
             Ready to take your business to the next level? We&apos;re one message away.
           </p>
         </FadeIn>
@@ -361,7 +393,7 @@ export function CTA({ t, home = false }) {
               href="/#contact"
               home={home}
               style={{
-                background: t.ac, color: "#000", padding: "15px 34px",
+                background: t.ac, color: "#fff", padding: "15px 34px",
                 borderRadius: 12, fontSize: 14.5, fontWeight: 700,
                 textDecoration: "none", cursor: "pointer",
                 display: "inline-flex", alignItems: "center", gap: 8,
@@ -377,14 +409,14 @@ export function CTA({ t, home = false }) {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                background: "transparent", color: "#f0f0f0",
+                background: "transparent", color: t.tx,
                 padding: "15px 34px", borderRadius: 12, fontSize: 14.5, fontWeight: 500,
-                border: "1.5px solid #2a2a2a", cursor: "pointer",
+                border: `1.5px solid ${t.brd}`, cursor: "pointer",
                 display: "inline-flex", alignItems: "center", gap: 8,
                 textDecoration: "none", transition: "all 0.3s", backdropFilter: "blur(8px)",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.45)"; e.currentTarget.style.color = t.ac; e.currentTarget.style.transform = "translateY(-3px)"; }}
-              onMouseLeave={(e) => { e.currentTarget.style.borderColor = "#2a2a2a"; e.currentTarget.style.color = "#f0f0f0"; e.currentTarget.style.transform = "none"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.borderColor = t.brd; e.currentTarget.style.color = t.tx; e.currentTarget.style.transform = "none"; }}
             >
               <WAIcon size={20} /> WhatsApp Us
             </a>
@@ -411,7 +443,7 @@ export function Footer({ t, home = false }) {
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-start", gap: 36, marginBottom: 44 }}>
           <div>
             <div style={{ marginBottom: 14 }}>
-              <img src="/logo.svg" alt="Decypher Lab" style={{ height: 62, objectFit: "contain" }} />
+              <Logo height={62} />
             </div>
             <p style={{ fontSize: 14, color: t.txM, maxWidth: 280, lineHeight: 1.68 }}>
               Building digital systems that help businesses grow. Based in Bangalore.

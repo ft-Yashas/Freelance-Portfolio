@@ -55,18 +55,18 @@ function GhostLink({ t, href, children, external = true }) {
       style={{
         background: "transparent", color: t.tx, padding: "12px 24px", borderRadius: 12,
         fontSize: 13.5, fontWeight: 500, textDecoration: "none",
-        border: "1.5px solid rgba(255,255,255,0.18)",
+        border: "1.5px solid var(--line)",
         display: "inline-flex", alignItems: "center", gap: 8, transition: "all 0.3s",
       }}
       onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.5)"; e.currentTarget.style.color = t.ac; e.currentTarget.style.transform = "translateY(-3px)"; }}
-      onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.18)"; e.currentTarget.style.color = t.tx; e.currentTarget.style.transform = "none"; }}
+      onMouseLeave={(e) => { e.currentTarget.style.borderColor = "var(--line)"; e.currentTarget.style.color = t.tx; e.currentTarget.style.transform = "none"; }}
     >{children}</a>
   );
 }
 
 function Shot({ t, img, alt, eager = false }) {
   return (
-    <div style={{ borderRadius: 14, overflow: "hidden", border: `1px solid ${t.brd}`, aspectRatio: "16 / 9", background: "#111", boxShadow: "0 20px 60px rgba(0,0,0,0.55)" }}>
+    <div style={{ borderRadius: 14, overflow: "hidden", border: `1px solid ${t.brd}`, aspectRatio: "16 / 9", background: "var(--shot-bg)", boxShadow: "var(--shot-shadow)" }}>
       <img src={IMG[img]} alt={alt} width={1200} height={675} loading={eager ? "eager" : "lazy"} decoding="async" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
     </div>
   );
@@ -151,7 +151,7 @@ export function GrowthSection({ t }) {
       <div style={{ maxWidth: 1100, margin: "0 auto", position: "relative", zIndex: 1 }}>
         <FadeIn><Eyebrow t={t}>// SEO · AEO · GEO · Digital Marketing</Eyebrow></FadeIn>
         <FadeIn delay={0.06}>
-          <SectionTitle t={t}>Rank on Google. <span style={{ color: t.ac, textShadow: "0 0 40px rgba(254,45,45,0.35)" }}>Get recommended by AI.</span></SectionTitle>
+          <SectionTitle t={t}>Rank on Google. <span style={{ color: t.ac, textShadow: "var(--ac-glow)" }}>Get recommended by AI.</span></SectionTitle>
         </FadeIn>
         <FadeIn delay={0.12}>
           <p style={{ fontSize: 17, color: t.txM, maxWidth: 700, marginBottom: 56, lineHeight: 1.75 }}>
@@ -206,7 +206,7 @@ export function GrowthSection({ t }) {
         </div>
 
         <FadeIn delay={0.1}>
-          <div style={{ marginTop: 44, padding: "34px 32px", borderRadius: 22, background: "linear-gradient(135deg, rgba(254,45,45,0.12) 0%, rgba(13,13,13,0.9) 60%)", border: `1px solid ${t.acSB}`, display: "flex", flexWrap: "wrap", gap: 20, alignItems: "center", justifyContent: "space-between" }}>
+          <div style={{ marginTop: 44, padding: "34px 32px", borderRadius: 22, background: "var(--growth-cta)", border: `1px solid ${t.acSB}`, display: "flex", flexWrap: "wrap", gap: 20, alignItems: "center", justifyContent: "space-between" }}>
             <div style={{ maxWidth: 600 }}>
               <p style={{ fontSize: 22, fontWeight: 800, color: t.tx, letterSpacing: "-0.02em", marginBottom: 8 }}>Free Google + AI visibility check</p>
               <p style={{ fontSize: 15, color: t.txM, lineHeight: 1.7 }}>

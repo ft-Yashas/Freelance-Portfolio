@@ -1,5 +1,14 @@
 # Decypher Lab: SEO / AEO / GEO / AIXO / SXO work log
 
+## Update 2026-12-01 (later): light/dark theme, centred rail, brochure
+
+- **Theme:** every colour is a CSS variable in `src/index.css`. `:root` holds light (the default) and `:root[data-theme="dark"]` holds dark. `getTheme()` in `shared.jsx` returns `var(--…)` strings. The header button `ThemeToggle` sets `data-theme` and saves the choice in `localStorage.theme`. An inline script in `index.html` applies a saved "dark" before first paint, so there is no flash and no hydration mismatch.
+  - `.light-only` and `.dark-only` show the matching logo: `public/logo-dark.svg` (dark text) or `public/logo.svg` (white text).
+  - In light mode the hero shader is inverted with `--shader-filter`.
+  - **New colours:** add both a light and a dark value in `index.css`, never a hex code in a component.
+- **Tailwind gotcha:** the global `* { margin: 0; padding: 0 }` in `index.css` is unlayered, so Tailwind `m-*`, `p-*`, `mx-auto` and `space-*` utilities do nothing. Use inline styles for spacing. `FocusRail` and `SocialConnect` were fixed this way.
+- **Brochure:** `public/decypher-lab-brochure.pdf` (white theme). Its source and outreach scripts are in `D:\Decypher Labrochure\`. Re-render it with Playwright `page.pdf` from `brochure.html`.
+
 ## Update 2026-12-01: portfolio expansion + SEO/AEO/GEO + software (committed and pushed to `main`)
 
 The earlier 2026-10-23 work below was committed together with this update.

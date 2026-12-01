@@ -43,7 +43,7 @@ function Crumbs({ items }) {
 function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary }) {
   return (
     <section style={{ position: "relative", padding: "150px 24px 90px", background: t.bg, overflow: "hidden" }}>
-      <GridBg color="rgba(255,255,255,0.025)" />
+      <GridBg color="var(--grid-line)" />
       <FloatingOrbs dark />
       <div style={{ maxWidth: 1100, margin: "0 auto", position: "relative", zIndex: 1 }}>
         <Crumbs items={crumbs} />
@@ -63,12 +63,12 @@ function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary })
             style={{
               display: "flex", fontSize: "clamp(34px, 5.6vw, 64px)", fontWeight: 800,
               letterSpacing: "-0.04em", lineHeight: 1.08, color: t.ac,
-              textShadow: "0 0 40px rgba(254,45,45,0.35)",
+              textShadow: "var(--ac-glow)",
             }}
           />
         </h1>
         <FadeIn delay={0.3}>
-          <p style={{ fontSize: "clamp(16px, 2vw, 19px)", color: "#a0a0a0", lineHeight: 1.8, maxWidth: 760, marginBottom: 38 }}>{answer}</p>
+          <p style={{ fontSize: "clamp(16px, 2vw, 19px)", color: "var(--hero-sub)", lineHeight: 1.8, maxWidth: 760, marginBottom: 38 }}>{answer}</p>
         </FadeIn>
         <FadeIn delay={0.4}>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
@@ -92,11 +92,11 @@ function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary })
               style={{
                 background: "transparent", color: t.tx, padding: "14px 30px", borderRadius: 12,
                 fontSize: 14, fontWeight: 500, textDecoration: "none",
-                border: "1.5px solid rgba(255,255,255,0.18)",
+                border: "1.5px solid var(--line)",
                 display: "inline-flex", alignItems: "center", gap: 8, transition: "all 0.3s",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.5)"; e.currentTarget.style.color = t.ac; e.currentTarget.style.transform = "translateY(-3px)"; }}
-              onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.18)"; e.currentTarget.style.color = t.tx; e.currentTarget.style.transform = "none"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.borderColor = "var(--line)"; e.currentTarget.style.color = t.tx; e.currentTarget.style.transform = "none"; }}
             >
               {secondary.label} <ArrowRight size={15} />
             </a>
@@ -343,7 +343,7 @@ export function NotFoundPage() {
           <p style={{ fontSize: 17, color: t.txM, lineHeight: 1.8, marginBottom: 32 }}>
             The page you are looking for does not exist or has moved. Head back home or explore our services.
           </p>
-          <a href="/" style={{ background: t.ac, color: "#000", padding: "14px 30px", borderRadius: 12, fontSize: 14, fontWeight: 700, textDecoration: "none" }}>Back to home</a>
+          <a href="/" style={{ background: t.ac, color: "#fff", padding: "14px 30px", borderRadius: 12, fontSize: 14, fontWeight: 700, textDecoration: "none" }}>Back to home</a>
         </div>
       </section>
     </PageShell>

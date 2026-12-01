@@ -24,6 +24,93 @@
   80% { transform: translateX(5px) rotate(5deg); }
 }
 
+/* ══════════════ THEME TOKENS ══════════════
+   Light is the default. <html data-theme="dark"> switches to dark (set by the header toggle,
+   remembered in localStorage, applied before first paint by an inline script in index.html). */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg2: #f6f6f7;
+  --tx: #0b0b0c;
+  --txM: #52525b;
+  --txF: #a1a1aa;
+  --ac: #e0161c;
+  --acS: rgba(224,22,28,0.06);
+  --acSB: rgba(224,22,28,0.22);
+  --ac-glow: 0 0 28px rgba(224,22,28,0.16);
+  --brd: #e4e4e7;
+  --line: rgba(0,0,0,0.16);
+  --navBg: rgba(255,255,255,0.86);
+  --menu-shadow: 0 16px 48px rgba(0,0,0,0.12);
+  --hero-bg: #ffffff;
+  --hero-sub: #3f3f46;
+  --hero-faint: rgba(0,0,0,0.55);
+  --hero-faint-strong: rgba(0,0,0,0.8);
+  --hero-tshadow: 0 0 2px rgba(255,255,255,0.9), 0 0 18px rgba(255,255,255,0.95);
+  --hero-scrim: radial-gradient(ellipse 48% 42% at 50% 60%, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.45) 55%, transparent 80%);
+  --hero-vignette: linear-gradient(to bottom, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.6) 100%);
+  --shader-filter: invert(1) hue-rotate(180deg) saturate(1.3) opacity(0.7);
+  --rail-bg: #f4f4f5;
+  --overlay: rgba(255,255,255,0.94);
+  --glass: rgba(255,255,255,0.78);
+  --glass-strong: rgba(255,255,255,0.9);
+  --cta-bg: linear-gradient(135deg, #fafafa 0%, #f1f1f3 50%, #fafafa 100%);
+  --growth-cta: linear-gradient(135deg, rgba(224,22,28,0.08) 0%, rgba(255,255,255,0.96) 60%);
+  --shot-bg: #e9e9ec;
+  --shot-shadow: 0 18px 50px rgba(0,0,0,0.12);
+  --arrow-bg: rgba(255,255,255,0.85);
+  --arrow-brd: rgba(0,0,0,0.12);
+  --arrow-fg: #111111;
+  --social-bg: rgba(0,0,0,0.04);
+  --social-brd: rgba(0,0,0,0.1);
+  --social-fg: #18181b;
+  --grid-line: rgba(0,0,0,0.04);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #050505;
+  --bg2: #0d0d0d;
+  --tx: #f0f0f0;
+  --txM: #888888;
+  --txF: #3d3d3d;
+  --ac: #fe2d2d;
+  --acS: rgba(254,45,45,0.07);
+  --acSB: rgba(254,45,45,0.2);
+  --ac-glow: 0 0 40px rgba(254,45,45,0.4);
+  --brd: #1e1e1e;
+  --line: rgba(255,255,255,0.18);
+  --navBg: rgba(5,5,5,0.88);
+  --menu-shadow: 0 24px 64px rgba(0,0,0,0.9);
+  --hero-bg: #000000;
+  --hero-sub: #d6d6d6;
+  --hero-faint: rgba(255,255,255,0.6);
+  --hero-faint-strong: rgba(255,255,255,0.85);
+  --hero-tshadow: 0 1px 2px rgba(0,0,0,0.95), 0 0 18px rgba(0,0,0,0.9);
+  --hero-scrim: radial-gradient(ellipse 48% 42% at 50% 60%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 55%, transparent 80%);
+  --hero-vignette: linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.65) 100%);
+  --shader-filter: none;
+  --rail-bg: #050505;
+  --overlay: rgba(5,5,5,0.9);
+  --glass: rgba(10,10,10,0.65);
+  --glass-strong: rgba(13,13,13,0.8);
+  --cta-bg: linear-gradient(135deg, #020202 0%, #0d0d0d 50%, #020202 100%);
+  --growth-cta: linear-gradient(135deg, rgba(254,45,45,0.12) 0%, rgba(13,13,13,0.9) 60%);
+  --shot-bg: #111111;
+  --shot-shadow: 0 20px 60px rgba(0,0,0,0.55);
+  --arrow-bg: rgba(0,0,0,0.5);
+  --arrow-brd: rgba(255,255,255,0.15);
+  --arrow-fg: #ffffff;
+  --social-bg: rgba(255,255,255,0.05);
+  --social-brd: rgba(255,255,255,0.1);
+  --social-fg: #ffffff;
+  --grid-line: rgba(255,255,255,0.025);
+}
+
+/* Theme-specific elements (logo variants, toggle icons) */
+:root[data-theme="dark"] .light-only { display: none !important; }
+:root:not([data-theme="dark"]) .dark-only { display: none !important; }
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -36,6 +123,8 @@ html {
 
 body {
   overflow-x: hidden;
+  background: var(--bg);
+  color: var(--tx);
 }
 
 ::selection {

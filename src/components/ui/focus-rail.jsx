@@ -80,10 +80,10 @@ export function FocusRail({
   return (
     <div
       className={cn(
-        'group relative flex w-full flex-col overflow-hidden bg-neutral-950 text-white outline-none select-none',
+        'group relative flex w-full flex-col overflow-hidden outline-none select-none',
         className
       )}
-      style={{ minHeight: '640px' }}
+      style={{ minHeight: '640px', background: 'var(--rail-bg)', color: 'var(--tx)' }}
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
       tabIndex={0}
@@ -106,7 +106,7 @@ export function FocusRail({
               alt=""
               className="h-full w-full object-cover blur-3xl saturate-200"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/60 to-transparent" />
+            <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, var(--rail-bg), color-mix(in srgb, var(--rail-bg) 60%, transparent), transparent)' }} />
           </motion.div>
         </AnimatePresence>
       </div>
@@ -122,10 +122,10 @@ export function FocusRail({
           <button
             onClick={handlePrev}
             aria-label="Previous project"
-            className="absolute left-4 md:left-8 z-30 flex items-center justify-center w-14 h-14 rounded-full border border-white/15 text-white backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95"
-            style={{ background: 'rgba(0,0,0,0.5)' }}
-            onMouseEnter={(e) => { e.currentTarget.style.background = '#fe2d2d'; e.currentTarget.style.borderColor = '#fe2d2d'; e.currentTarget.style.boxShadow = '0 0 20px rgba(254,45,45,0.5)'; }}
-            onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(0,0,0,0.5)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.15)'; e.currentTarget.style.boxShadow = 'none'; }}
+            className="absolute left-4 md:left-8 z-30 flex items-center justify-center w-14 h-14 rounded-full border backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95"
+            style={{ background: 'var(--arrow-bg)', borderColor: 'var(--arrow-brd)', color: 'var(--arrow-fg)' }}
+            onMouseEnter={(e) => { e.currentTarget.style.background = '#fe2d2d'; e.currentTarget.style.color = '#fff'; e.currentTarget.style.borderColor = '#fe2d2d'; e.currentTarget.style.boxShadow = '0 0 20px rgba(254,45,45,0.5)'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.background = 'var(--arrow-bg)'; e.currentTarget.style.color = 'var(--arrow-fg)'; e.currentTarget.style.borderColor = 'var(--arrow-brd)'; e.currentTarget.style.boxShadow = 'none'; }}
           >
             <ChevronLeft className="h-7 w-7" />
           </button>
@@ -154,7 +154,7 @@ export function FocusRail({
                 <motion.div
                   key={absIndex}
                   className={cn(
-                    'absolute rounded-2xl border-t border-white/20 bg-neutral-900 shadow-2xl overflow-hidden',
+                    'absolute rounded-2xl border-t shadow-2xl overflow-hidden',
                     isCenter ? 'z-20' : 'z-10'
                   )}
                   style={{
@@ -162,6 +162,8 @@ export function FocusRail({
                     width: 'min(420px, calc(100vw - 40px))',
                     aspectRatio: '16 / 9',
                     transformStyle: 'preserve-3d',
+                    background: 'var(--shot-bg)',
+                    borderTopColor: 'var(--line)',
                   }}
                   initial={false}
                   animate={{
@@ -193,10 +195,10 @@ export function FocusRail({
           <button
             onClick={handleNext}
             aria-label="Next project"
-            className="absolute right-4 md:right-8 z-30 flex items-center justify-center w-14 h-14 rounded-full border border-white/15 text-white backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95"
-            style={{ background: 'rgba(0,0,0,0.5)' }}
-            onMouseEnter={(e) => { e.currentTarget.style.background = '#fe2d2d'; e.currentTarget.style.borderColor = '#fe2d2d'; e.currentTarget.style.boxShadow = '0 0 20px rgba(254,45,45,0.5)'; }}
-            onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(0,0,0,0.5)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.15)'; e.currentTarget.style.boxShadow = 'none'; }}
+            className="absolute right-4 md:right-8 z-30 flex items-center justify-center w-14 h-14 rounded-full border backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95"
+            style={{ background: 'var(--arrow-bg)', borderColor: 'var(--arrow-brd)', color: 'var(--arrow-fg)' }}
+            onMouseEnter={(e) => { e.currentTarget.style.background = '#fe2d2d'; e.currentTarget.style.color = '#fff'; e.currentTarget.style.borderColor = '#fe2d2d'; e.currentTarget.style.boxShadow = '0 0 20px rgba(254,45,45,0.5)'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.background = 'var(--arrow-bg)'; e.currentTarget.style.color = 'var(--arrow-fg)'; e.currentTarget.style.borderColor = 'var(--arrow-brd)'; e.currentTarget.style.boxShadow = 'none'; }}
           >
             <ChevronRight className="h-7 w-7" />
           </button>
@@ -220,16 +222,16 @@ export function FocusRail({
                 {activeItem.meta && (
                   <span
                     className="text-xs font-semibold uppercase tracking-widest"
-                    style={{ color: '#fe2d2d', fontFamily: "'JetBrains Mono', monospace", marginBottom: 10, display: 'block' }}
+                    style={{ color: 'var(--ac)', fontFamily: "'JetBrains Mono', monospace", marginBottom: 10, display: 'block' }}
                   >
                     {activeItem.meta}
                   </span>
                 )}
-                <h2 className="text-3xl font-bold tracking-tight md:text-4xl text-white" style={{ marginBottom: 12 }}>
+                <h2 className="text-3xl font-bold tracking-tight md:text-4xl" style={{ marginBottom: 12, color: 'var(--tx)' }}>
                   {activeItem.title}
                 </h2>
                 {activeItem.description && (
-                  <p className="leading-relaxed" style={{ color: '#9a9a9a', maxWidth: 640, fontSize: 15.5 }}>
+                  <p className="leading-relaxed" style={{ color: 'var(--txM)', maxWidth: 640, fontSize: 15.5 }}>
                     {activeItem.description}
                   </p>
                 )}
