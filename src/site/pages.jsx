@@ -1,6 +1,6 @@
 import { ArrowRight, Check, Monitor, Smartphone, Layers, Zap, Cpu, Search } from "lucide-react";
 import { PageShell, BlurText, FadeIn, FloatingOrbs, GridBg, WAIcon, getTheme } from "./shared";
-import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL } from "./data";
+import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB } from "./data";
 import { SoftwareShowcase, GrowthSection, WebsiteGrid } from "./sections";
 
 const ICONS = { Monitor, Smartphone, Layers, Zap, Cpu, Search };
@@ -132,24 +132,40 @@ function FaqList({ faqs }) {
 /* ══════════════════ SERVICE PAGE ══════════════════ */
 export function ServicePage({ slug }) {
   const svc = serviceBySlug(slug);
-  const related = svc.related.map(serviceBySlug);
+  const related = svc.related.map(serviceBySlug).filter(Boolean);
+  const crumb = KIND_CRUMB[svc.kind] || { label: "Services", path: "/#services" };
+  const heads = { includes: "What’s included", idealFor: "Built for businesses like yours", approach: "Our approach", ...(svc.heads || {}) };
+  const isStory = svc.kind === "case" || svc.kind === "guide";
 
   return (
     <PageShell>
       <PageHero
-        crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/#services" }, { label: svc.name }]}
-        eyebrow={`// ${svc.name}`}
+        crumbs={[{ label: "Home", href: "/" }, { label: crumb.label, href: crumb.path }, { label: svc.name }]}
+        eyebrow={`// ${svc.kind === "case" ? "Case study" : svc.kind === "guide" ? "Guide" : svc.name}`}
         lead={svc.h1Lead}
         accent={svc.h1Accent}
         answer={svc.answer}
         primary={{ label: "Get a fixed quote on WhatsApp", href: waLink(svc.name) }}
-        secondary={{ label: "See our work", href: "/#work" }}
+        secondary={{ label: "See our work", href: "/work" }}
       />
+
+      {svc.links && svc.links.length > 0 && (
+        <section style={{ padding: "36px 24px", background: t.bg, borderTop: `1px solid ${t.brd}` }}>
+          <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
+            {svc.links.map((l) => (
+              <a key={l.href} href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} style={{
+                display: "inline-flex", alignItems: "center", gap: 8, padding: "12px 20px", borderRadius: 999,
+                border: `1px solid ${t.acSB}`, background: t.acS, color: t.ac, fontSize: 14, fontWeight: 600, textDecoration: "none",
+              }}>{l.label} <ArrowRight size={14} /></a>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section style={{ padding: "100px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}`, borderBottom: `1px solid ${t.brd}` }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-          <FadeIn><Eyebrow>// What you get</Eyebrow></FadeIn>
-          <FadeIn delay={0.06}><H2 mb={48}>What&apos;s included</H2></FadeIn>
+          <FadeIn><Eyebrow>{isStory ? "// The details" : "// What you get"}</Eyebrow></FadeIn>
+          <FadeIn delay={0.06}><H2 mb={48}>{heads.includes}</H2></FadeIn>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 20 }}>
             {svc.includes.map((it, i) => (
               <FadeIn key={it.t} delay={i * 0.07} dir="scale">
@@ -172,8 +188,8 @@ export function ServicePage({ slug }) {
         <FloatingOrbs dark />
         <div style={{ maxWidth: 1100, margin: "0 auto", position: "relative", zIndex: 1, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: 56 }}>
           <div>
-            <FadeIn><Eyebrow>// Who it&apos;s for</Eyebrow></FadeIn>
-            <FadeIn delay={0.06}><H2 mb={28}>Built for businesses like yours</H2></FadeIn>
+            <FadeIn><Eyebrow>{isStory ? "// At a glance" : "// Who it’s for"}</Eyebrow></FadeIn>
+            <FadeIn delay={0.06}><H2 mb={28}>{heads.idealFor}</H2></FadeIn>
             <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 16 }}>
               {svc.idealFor.map((x, i) => (
                 <FadeIn key={x} delay={0.1 + i * 0.06}>
@@ -187,7 +203,7 @@ export function ServicePage({ slug }) {
           </div>
           <div>
             <FadeIn><Eyebrow>// How we do it</Eyebrow></FadeIn>
-            <FadeIn delay={0.06}><H2 mb={28}>Our approach</H2></FadeIn>
+            <FadeIn delay={0.06}><H2 mb={28}>{heads.approach}</H2></FadeIn>
             <ol style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 22 }}>
               {svc.approach.map((s, i) => (
                 <FadeIn key={s.t} delay={0.1 + i * 0.08}>
@@ -208,7 +224,7 @@ export function ServicePage({ slug }) {
       <section style={{ padding: "100px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
         <div style={{ maxWidth: 800, margin: "0 auto" }}>
           <FadeIn><Eyebrow>// FAQ</Eyebrow></FadeIn>
-          <FadeIn delay={0.06}><H2 mb={40}>{svc.name}: common questions</H2></FadeIn>
+          <FadeIn delay={0.06}><H2 mb={40}>{isStory ? "Common questions" : `${svc.name}: common questions`}</H2></FadeIn>
           <FaqList faqs={svc.faqs} />
         </div>
       </section>

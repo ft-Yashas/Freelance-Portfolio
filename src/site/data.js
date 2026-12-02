@@ -1,3 +1,4 @@
+import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB } from "./landing.js";
 /* Single source of truth for site content + SEO metadata.
    Plain JS (no JSX) so both the React app and the Node prerender script can import it. */
 
@@ -11,7 +12,7 @@ export const LOC = "Bangalore, India";
 
 export const ORG_ID = `${SITE}/#organization`;
 export const WEBSITE_ID = `${SITE}/#website`;
-export const LASTMOD = "2026-12-01";
+export const LASTMOD = "2026-12-02";
 
 // `top: true` items also appear in the desktop header bar.
 export const NAV = [
@@ -107,21 +108,21 @@ export const WEB_PROJECTS = [
 /* ══════════════ PORTFOLIO: SOFTWARE & AI ══════════════ */
 export const SOFTWARE_PROJECTS = [
   {
-    img: "kalpion", title: "Kalpion", cat: "Multi-tenant SaaS · AI scoring", accent: "#D4A84B",
+    img: "kalpion", caseStudy: "/case-studies/kalpion", title: "Kalpion", cat: "Multi-tenant SaaS · AI scoring", accent: "#D4A84B",
     link: "https://kalpion.ifqm.org.in/", code: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool",
     desc: "An employee ideation platform for Indian MSMEs. Shop-floor staff submit improvement ideas from any phone in 7 Indian languages, AI scores every idea from 0 to 100 and checks for duplicates, and each idea is routed through the company's own approval chain with SLA timers. Savings are tracked per idea, with points and leaderboards to keep people contributing.",
     highlights: ["Separate database per tenant", "OpenAI / Gemini idea scoring", "187 API routes · 34 screens", "Razorpay billing · audit log", "Docker + GitHub Actions CI/CD"],
     stack: ["React", "Node.js", "Express", "MySQL", "OpenAI", "Gemini", "Docker"],
   },
   {
-    img: "moments", title: "IFQM Moments", cat: "Computer Vision · Face Recognition", accent: "#4F46E5",
+    img: "moments", caseStudy: "/case-studies/ifqm-moments", title: "IFQM Moments", cat: "Computer Vision · Face Recognition", accent: "#4F46E5",
     link: "https://moments.ifqm.org.in/signin",
     desc: "A face-matching photo finder for large events. Attendees take a 10-second live selfie and instantly see only the event photos they appear in, ready to download as a zip. Faces are indexed once with Amazon Rekognition, liveness detection blocks spoofed selfies, and the selfie itself is never stored.",
     highlights: ["AWS Rekognition + Face Liveness", "Background job queue (pg-boss)", "Event-day waiting room for traffic spikes", "Load-tested with 1,000 simultaneous arrivals", "Privacy-first, DPDP-aware design"],
     stack: ["React 19", "TypeScript", "Express 5", "PostgreSQL", "Prisma", "AWS", "Docker"],
   },
   {
-    img: "vantage", title: "Vantage ERP", cat: "Custom ERP · Education", accent: "#1E3A8A",
+    img: "vantage", caseStudy: "/case-studies/vantage-erp", title: "Vantage ERP", cat: "Custom ERP · Education", accent: "#1E3A8A",
     link: null,
     desc: "An internal ERP that runs Scholar'sEdge Academy day to day: admissions, fee instalments and receipts, QR check-in attendance, payroll with payslips, the income and expense books, leads and certificates. Course fees sync live from the academy's website, so a price change online shows up in the ERP automatically.",
     highlights: ["43-table PostgreSQL schema", "~110 API routes, role-based access", "Serverless on Vercel + Neon", "2FA, audit log, month-close locks", "PDF payslips & Excel exports"],
@@ -244,8 +245,8 @@ export const SERVICES = [
     icon: "Smartphone",
     name: "Mobile Applications",
     cardDesc: "Native-quality apps for Android that your customers will genuinely enjoy using.",
-    title: "Android App Development for Businesses | Decypher Lab",
-    description: "Decypher Lab designs and builds Android apps for businesses: ordering, bookings, customer apps and internal tools. Based in Bangalore, working across India.",
+    title: "App Development Company in Bangalore: Android & Web Apps | Decypher Lab",
+    description: "Decypher Lab, an app development company in Bangalore, builds Android apps and web apps for businesses: ordering, bookings, member and customer apps, and internal tools.",
     h1Lead: "Android apps your customers",
     h1Accent: "keep using",
     answer: "Decypher Lab designs and builds Android mobile apps for businesses, including customer-facing apps for ordering and bookings and internal tools for teams. We handle design, development, testing, and Play Store publishing, and agree scope and timeline with you before work begins.",
@@ -398,7 +399,9 @@ export const SERVICES = [
   },
 ];
 
-export const serviceBySlug = (slug) => SERVICES.find((s) => s.slug === slug);
+export const ALL_PAGES = [...SERVICES, ...EXTRA_PAGES];
+export const serviceBySlug = (slug) => ALL_PAGES.find((s) => s.slug === slug);
+export { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB };
 
 /* ══════════════ ABOUT PAGE ══════════════ */
 export const ABOUT = {
@@ -525,6 +528,45 @@ export const ROUTES = [
       faqSchema(s.faqs),
     ],
   })),
+  ...EXTRA_PAGES.map((p) => {
+    const crumb = KIND_CRUMB[p.kind];
+    const main =
+      p.kind === "case" || p.kind === "guide"
+        ? {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: p.title.split(" | ")[0],
+            description: p.description,
+            url: `${SITE}${p.path}`,
+            mainEntityOfPage: `${SITE}${p.path}`,
+            author: { "@id": ORG_ID },
+            publisher: { "@id": ORG_ID },
+            datePublished: "2026-12-02",
+            dateModified: LASTMOD,
+            image: `${SITE}/og-image.png`,
+            inLanguage: "en-IN",
+          }
+        : {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: p.name,
+            serviceType: p.name,
+            description: p.description,
+            url: `${SITE}${p.path}`,
+            provider: { "@id": ORG_ID },
+            areaServed: [{ "@type": "City", name: "Bangalore" }, { "@type": "Country", name: "India" }],
+          };
+    return {
+      path: p.path,
+      title: p.title,
+      description: p.description,
+      schema: () => [
+        main,
+        breadcrumb([{ name: "Home", path: "/" }, { name: crumb.label, path: crumb.path }, { name: p.name, path: p.path }]),
+        faqSchema(p.faqs),
+      ],
+    };
+  }),
   {
     path: ABOUT.path,
     title: ABOUT.title,

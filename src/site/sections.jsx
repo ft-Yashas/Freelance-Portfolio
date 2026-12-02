@@ -119,6 +119,7 @@ export function SoftwareShowcase({ t, headingLevel = 3 }) {
                   <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: "auto", alignItems: "center" }}>
                     {p.link && <PrimaryLink t={t} href={p.link}>Visit live <ArrowUpRight size={16} /></PrimaryLink>}
                     {p.code && <GhostLink t={t} href={p.code}><CodeXml size={16} /> View code</GhostLink>}
+                    {p.caseStudy && <GhostLink t={t} href={p.caseStudy} external={false}>Read case study <ArrowUpRight size={15} /></GhostLink>}
                     {!p.link && <span style={{ fontSize: 12.5, color: t.txM, fontFamily: mono }}>Internal system · screenshot from a demo account</span>}
                   </div>
                 </div>

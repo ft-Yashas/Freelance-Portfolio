@@ -116,3 +116,15 @@ Each service page has an answer-first intro, a "what's included" grid, who it's 
 - Contact: hello@decypherlab.in, +91 7975495881 (WhatsApp), Instagram `decypherlab`. Location: Bangalore, remote-first, no public office. Studio started 2025.
 - Contact form uses Web3Forms (public access key in `App.jsx`, which is how that service is designed to work).
 - Related memory notes: `scholarsedge_*` and `soundarya_website_project.md` are separate projects and not related to this one.
+
+## 2026-12-02: industry, solution, case-study and guide pages
+- Added 16 prerendered pages, defined in `src/site/landing.js` and rendered by the shared `ServicePage` layout:
+  - industries: `/websites-for/{cafes-restaurants, gyms-fitness-studios, salons-makeup-artists, dietitians-health-coaches, coaching-centres, clinics-doctors}`
+  - solutions: `/services/{coaching-institute-management-software, saas-mvp-development, ai-computer-vision-development}`
+  - case studies: `/case-studies/{kalpion, vantage-erp, ifqm-moments, scholarsedge-academy}`
+  - guides: `/guides/{app-development-cost-india, website-cost-bangalore, get-recommended-by-chatgpt}`
+- Schema: Service (industries and solutions) or Article (case studies and guides), plus BreadcrumbList and FAQPage on every page.
+- Internal links: footer columns for Industries and Case studies & guides; "Read case study" buttons on the software projects; proof-link chips on pages.
+- The mobile-app page is retitled "App Development Company in Bangalore: Android & Web Apps". It still says iOS isn't a current focus.
+- No prices on any page. Cost guides explain cost drivers only. Case studies use only facts already on the site (no invented results).
+- To add a page of this kind: add an entry to the right array in `landing.js`; routes, sitemap and schema follow automatically. Add it to `public/llms.txt` by hand.

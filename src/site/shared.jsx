@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { Menu, X, Sun, Moon } from "lucide-react";
-import { NAV, SERVICES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
+import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
 
 /* ══════════════════ THEME ══════════════════ */
 // Colours are CSS variables (defined in index.css for light and dark), so switching theme is just
@@ -458,7 +458,23 @@ export function Footer({ t, home = false }) {
             </nav>
             <nav aria-label="Services">
               <p style={colHead}>Services</p>
-              {SERVICES.map((s) => (
+              {[...SERVICES, ...SOLUTIONS].map((s) => (
+                <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
+              ))}
+            </nav>
+            <nav aria-label="Industries">
+              <p style={colHead}>Industries</p>
+              {INDUSTRIES.map((s) => (
+                <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name.replace("Websites for ", "")}</a>
+              ))}
+            </nav>
+            <nav aria-label="Case studies and guides">
+              <p style={colHead}>Case studies</p>
+              {CASE_STUDIES.map((s) => (
+                <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name.replace("Case study: ", "")}</a>
+              ))}
+              <p style={{ ...colHead, marginTop: 24 }}>Guides</p>
+              {GUIDES.map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
               ))}
             </nav>

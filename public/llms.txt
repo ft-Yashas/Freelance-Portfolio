@@ -9,7 +9,10 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [Custom Software & SaaS](https://www.decypherlab.in/services/custom-software): scalable multi-tenant SaaS, ERPs, internal tools, AI and computer-vision systems
 - [AI Automation](https://www.decypherlab.in/services/ai-automation): AI-powered workflows for lead follow-up, enquiry replies, order handling and reporting
 - [SEO, AEO & GEO](https://www.decypherlab.in/services/seo-aeo-geo): ranking on Google plus visibility in ChatGPT, Gemini, Perplexity and AI Overviews, with digital marketing
-- [Mobile App Development](https://www.decypherlab.in/services/mobile-app-development): Android apps for ordering, bookings, customer engagement and internal tools
+- [App Development](https://www.decypherlab.in/services/mobile-app-development): Android apps and web apps for ordering, bookings, member and customer apps, and internal tools
+- [Coaching Institute & School ERP](https://www.decypherlab.in/services/coaching-institute-management-software): custom management software for admissions, fees, attendance, payroll, accounts and tests (built Vantage ERP)
+- [SaaS & MVP Development](https://www.decypherlab.in/services/saas-mvp-development): production-ready SaaS MVPs for founders, with multi-tenancy, billing, admin and AI (built Kalpion)
+- [AI & Computer Vision Development](https://www.decypherlab.in/services/ai-computer-vision-development): face recognition, liveness, image pipelines and LLM features in production (built IFQM Moments)
 - [Website Redesign & Performance](https://www.decypherlab.in/services/website-redesign): modernising slow or outdated websites while preserving search rankings
 
 ## Websites (live)
@@ -23,6 +26,25 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [Kalpion](https://kalpion.ifqm.org.in/): multi-tenant employee ideation SaaS for Indian MSMEs. AI (OpenAI/Gemini) scores ideas 0-100, approval workflows are configurable, it supports 7 Indian languages, uses a separate database per tenant and Razorpay billing. Built with React, Node.js, Express, MySQL, Docker and GitHub Actions. Source: https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool
 - [IFQM Moments](https://moments.ifqm.org.in/signin): computer-vision event photo finder. A live selfie with AWS Face Liveness, matched by Amazon Rekognition, shows each attendee only the photos they appear in. Background job queue, privacy-first design, load-tested with 1,000 simultaneous arrivals. Built with React, TypeScript, Express, PostgreSQL and Prisma.
 - Vantage ERP (internal): ERP for Scholar'sEdge Academy covering admissions, fees and receipts, QR attendance, payroll, accounts and leads, with fees synced live from the website. Serverless on Vercel with Neon PostgreSQL.
+
+## Industries
+- [Websites for Cafes & Restaurants](https://www.decypherlab.in/websites-for/cafes-restaurants): menu, table booking and direct ordering pages for independent cafes and restaurants in Bangalore
+- [Websites for Gyms & Fitness Studios](https://www.decypherlab.in/websites-for/gyms-fitness-studios): free-trial booking to WhatsApp, plans, trainers and local SEO
+- [Websites for Salons & Makeup Artists](https://www.decypherlab.in/websites-for/salons-makeup-artists): portfolio and booking websites for salons, bridal makeup artists, nail studios and spas
+- [Websites for Dietitians & Health Coaches](https://www.decypherlab.in/websites-for/dietitians-health-coaches): programme pages, consultation booking and payments
+- [Websites for Coaching Centres](https://www.decypherlab.in/websites-for/coaching-centres): admissions websites for coaching centres and institutes, plus ERP
+- [Websites for Clinics & Doctors](https://www.decypherlab.in/websites-for/clinics-doctors): treatment pages, appointment booking and local SEO for clinics
+
+## Case studies
+- [Kalpion](https://www.decypherlab.in/case-studies/kalpion): multi-tenant employee ideation SaaS with AI scoring
+- [Vantage ERP](https://www.decypherlab.in/case-studies/vantage-erp): the custom ERP that runs Scholar'sEdge Academy
+- [IFQM Moments](https://www.decypherlab.in/case-studies/ifqm-moments): face-recognition event photo finder on AWS
+- [Scholar'sEdge Academy](https://www.decypherlab.in/case-studies/scholarsedge-academy): institute website, SEO/AEO/GEO, marketing and ERP
+
+## Guides
+- [App development cost in India (2026)](https://www.decypherlab.in/guides/app-development-cost-india): what drives the cost of an app or custom software
+- [Website cost in Bangalore (2026)](https://www.decypherlab.in/guides/website-cost-bangalore): what decides the price of a business website
+- [How to get your business recommended by ChatGPT](https://www.decypherlab.in/guides/get-recommended-by-chatgpt): how AI assistants choose which businesses to recommend (GEO and AEO)
 
 ## Company
 - [Home](https://www.decypherlab.in/): overview, services, work, SEO/AEO/GEO, process, FAQ and contact form
