@@ -1,4 +1,6 @@
 import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB } from "./landing.js";
+import { KEYWORDS, LOCALITIES } from "./keywords.js";
+export { KEYWORDS, LOCALITIES };
 /* Single source of truth for site content + SEO metadata.
    Plain JS (no JSX) so both the React app and the Node prerender script can import it. */
 
@@ -167,6 +169,7 @@ export const SERVICES = [
     cardDesc: "High-converting websites that load fast, rank on Google and AI search, and turn visitors into paying customers.",
     title: "Website Development Company in Bangalore | Decypher Lab",
     description: "Custom, fast, SEO-ready business websites built in 2–4 weeks by Decypher Lab, a Bangalore web development studio serving clients across India.",
+    shot: { img: "scholarsedge", alt: "Scholar'sEdge Academy admissions website built by Decypher Lab" },
     h1Lead: "Website development that",
     h1Accent: "wins customers",
     answer: "Decypher Lab builds fast, mobile-first business websites for companies in Bangalore and across India. Every site is custom designed and coded for speed, ships with SEO fundamentals and structured data built in, and is shaped to turn visitors into enquiries. A focused business website typically takes two to four weeks.",
@@ -205,8 +208,9 @@ export const SERVICES = [
     icon: "Cpu",
     name: "Custom Software & SaaS",
     cardDesc: "Fully scalable, high-performing software: SaaS platforms, ERPs, dashboards and computer-vision systems built for real users.",
-    title: "Custom Software, SaaS & ERP Development in Bangalore | Decypher Lab",
-    description: "Scalable custom software, multi-tenant SaaS, ERPs and computer-vision apps built by Decypher Lab, Bangalore. Live work includes Kalpion, IFQM Moments and Vantage ERP.",
+    title: "Custom Software & SaaS Development Bangalore | Decypher Lab",
+    description: "Scalable custom software, multi-tenant SaaS, ERPs and computer-vision apps built in Bangalore. Live work: Kalpion, IFQM Moments and Vantage ERP.",
+    shot: { img: "kalpion", alt: "Kalpion, a multi-tenant SaaS built by Decypher Lab" },
     h1Lead: "Custom software built",
     h1Accent: "to scale",
     answer: "Decypher Lab designs and builds scalable, high-performance custom software: multi-tenant SaaS platforms, ERPs, internal tools, and AI and computer-vision systems. Our live work includes Kalpion, an AI-scored employee ideation SaaS with a separate database per tenant; IFQM Moments, a face-recognition event photo finder on AWS Rekognition; and Vantage, the ERP that runs Scholar'sEdge Academy.",
@@ -245,8 +249,9 @@ export const SERVICES = [
     icon: "Smartphone",
     name: "Mobile Applications",
     cardDesc: "Native-quality apps for Android that your customers will genuinely enjoy using.",
-    title: "App Development Company in Bangalore: Android & Web Apps | Decypher Lab",
-    description: "Decypher Lab, an app development company in Bangalore, builds Android apps and web apps for businesses: ordering, bookings, member and customer apps, and internal tools.",
+    title: "App Development Company in Bangalore | Decypher Lab",
+    description: "Android and web apps for businesses: ordering, bookings, member and customer apps, and internal tools. Built by Decypher Lab, Bangalore.",
+    shot: { img: "cafe", alt: "A cafe ordering app design by Decypher Lab" },
     h1Lead: "Android apps your customers",
     h1Accent: "keep using",
     answer: "Decypher Lab designs and builds Android mobile apps for businesses, including customer-facing apps for ordering and bookings and internal tools for teams. We handle design, development, testing, and Play Store publishing, and agree scope and timeline with you before work begins.",
@@ -286,6 +291,7 @@ export const SERVICES = [
     cardDesc: "Intelligent workflows and AI-powered tools that eliminate busywork and scale your operations.",
     title: "AI Automation for Small Business in India | Decypher Lab",
     description: "Automate lead follow-ups, enquiry replies, orders and reporting with AI workflows built by Decypher Lab, a Bangalore studio serving businesses across India.",
+    shot: { img: "moments", alt: "IFQM Moments, an AI face-recognition app built by Decypher Lab" },
     h1Lead: "AI automation that",
     h1Accent: "removes busywork",
     answer: "Decypher Lab builds AI-powered workflows and automation systems that handle repetitive business tasks such as lead follow-ups, enquiry replies, order handling, and reporting. The goal is simple: a small team serves more customers without extra hiring or manual effort.",
@@ -324,8 +330,9 @@ export const SERVICES = [
     icon: "Search",
     name: "SEO, AEO & GEO",
     cardDesc: "Rank on Google and get recommended by ChatGPT, Gemini, Perplexity and AI Overviews, backed by digital marketing that converts.",
-    title: "SEO, AEO & GEO Agency in Bangalore: Rank on Google & AI | Decypher Lab",
-    description: "SEO, Answer Engine Optimization and Generative Engine Optimization so your business ranks on Google and gets cited by ChatGPT, Gemini and Perplexity. Plus digital marketing.",
+    title: "SEO, AEO & GEO Agency in Bangalore | Decypher Lab",
+    description: "Rank on Google and get recommended by ChatGPT, Gemini and AI Overviews. Local SEO, AEO and GEO from a Bangalore studio that does it for live clients.",
+    shot: { img: "devisiddhidatryai", alt: "DeviSiddhiDatryai, a site Decypher Lab ranks on Google and AI search" },
     h1Lead: "Rank on Google.",
     h1Accent: "Get recommended by AI.",
     answer: "Decypher Lab runs SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) together with digital marketing, so your business ranks on Google and gets cited by AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews. We are currently doing ranking and marketing for Scholar'sEdge Academy and DeviSiddhiDatryai.",
@@ -366,6 +373,7 @@ export const SERVICES = [
     cardDesc: "Transform slow, outdated platforms into modern systems that drive measurable business growth.",
     title: "Website Redesign & Speed Optimization | Decypher Lab",
     description: "Replace a slow, outdated website with a fast modern one without losing search rankings. Redesign and performance optimization by Decypher Lab, Bangalore.",
+    shot: { img: "jaideep", alt: "Jaideep Enterprises B2B website built by Decypher Lab" },
     h1Lead: "Redesign and speed-up for",
     h1Accent: "slow websites",
     answer: "Decypher Lab redesigns slow or outdated websites into fast, modern ones while preserving the search visibility they have already earned. We audit what you have, rebuild it for speed and clarity, and map every old URL to its new home so rankings are protected.",
@@ -418,6 +426,15 @@ export const ABOUT = {
 };
 
 /* ══════════════ ROUTES + HEAD METADATA ══════════════ */
+// Bengaluru localities we serve (a service-area business: no public office), plus India for remote work.
+const AREA_SERVED = [
+  { "@type": "City", name: "Bengaluru", alternateName: "Bangalore" },
+  ...["JP Nagar", "Jayanagar", "BTM Layout", "Banashankari", "Basavanagudi", "HSR Layout", "Koramangala", "Bannerghatta Road",
+    "Electronic City", "Indiranagar", "Whitefield", "Rajarajeshwari Nagar", "Marathahalli", "Sarjapur Road"].map((n) => ({
+    "@type": "Place", name: `${n}, Bengaluru`,
+  })),
+  { "@type": "Country", name: "India" },
+];
 const orgSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -431,14 +448,14 @@ const orgSchema = () => ({
   email: EMAIL,
   telephone: "+917975495881",
   address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressRegion: "Karnataka", addressCountry: "IN" },
-  areaServed: [{ "@type": "City", name: "Bangalore" }, { "@type": "Country", name: "India" }],
+  areaServed: AREA_SERVED,
   contactPoint: { "@type": "ContactPoint", contactType: "sales", email: EMAIL, telephone: "+917975495881", url: WA_URL },
-  knowsAbout: ["Website development", "Conversion rate optimization", "Custom software development", "SaaS development", "ERP development", "Computer vision", "Face recognition", "AI automation", "Search engine optimization", "Answer engine optimization", "Generative engine optimization", "AI search visibility", "Local SEO", "Digital marketing", "Android app development", "Website redesign"],
+  knowsAbout: ["Website development", "Conversion rate optimization", "Custom software development", "SaaS development", "ERP development", "Computer vision", "Face recognition", "AI automation", "Search engine optimization", "Answer engine optimization", "Generative engine optimization", "AI search visibility", "Local SEO", "Digital marketing", "Android app development", "Website redesign", "Web app development", "MVP development", "Institute management software", "School ERP", "Restaurant website design", "Gym website design", "Salon website design", "Clinic website design", "Coaching centre website design", "Online booking systems", "Google Business Profile optimization", "Structured data", "llms.txt"],
   sameAs: [INSTA],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Services",
-    itemListElement: SERVICES.map((s) => ({
+    itemListElement: [...SERVICES, ...SOLUTIONS].map((s) => ({
       "@type": "Offer",
       itemOffered: { "@type": "Service", name: s.name, description: s.cardDesc, url: `${SITE}${s.path}` },
     })),
@@ -488,15 +505,52 @@ const portfolioSchema = () => ({
 export const WORK = {
   path: "/work",
   title: "Portfolio: Websites, SaaS, ERP & AI Projects | Decypher Lab",
-  description: "Live work by Decypher Lab: Scholar'sEdge Academy, DeviSiddhiDatryai, Kala Kriti, Well Fed by Soundarya, Kalpion SaaS, IFQM Moments face recognition and Vantage ERP.",
+  description: "Live work by Decypher Lab: Scholar'sEdge Academy, DeviSiddhiDatryai, Kala Kriti, Well Fed by Soundarya, Kalpion SaaS, IFQM Moments and Vantage ERP.",
   answer: "Every project here is live and was designed and built by Decypher Lab. They range from high-converting business websites to a multi-tenant SaaS platform, a face-recognition app on AWS and a full ERP. Two of them, Scholar'sEdge Academy and DeviSiddhiDatryai, are also clients we currently rank and market on Google and AI search.",
 };
+
+/* Hub pages: one per group, so breadcrumbs and internal links point to real, indexable pages. */
+export const HUBS = [
+  {
+    path: "/services", name: "Services",
+    title: "Web, App, Software & SEO Services in Bangalore | Decypher Lab",
+    description: "Every service Decypher Lab offers: website development, app and software development, institute ERP, SaaS MVPs, AI, and SEO, AEO and GEO in Bangalore.",
+    eyebrow: "// Services", lead: "Everything you need to", accent: "grow online",
+    answer: "Decypher Lab is a Bangalore web and software studio. We build websites, Android and web apps, custom software, ERPs and SaaS products, AI and computer-vision systems, and we run SEO, AEO and GEO so businesses rank on Google and get recommended by AI assistants. Pick a service below to see what is included, who it is for and how we work.",
+    items: () => [...SERVICES, ...SOLUTIONS],
+  },
+  {
+    path: "/industries", name: "Industries",
+    title: "Websites for Cafes, Gyms, Salons & Clinics | Decypher Lab",
+    description: "Website design for Bangalore businesses by industry: cafes and restaurants, gyms, salons, dietitians, coaching centres and clinics, with booking and local SEO.",
+    eyebrow: "// Industries", lead: "Websites built for", accent: "your kind of business",
+    answer: "Every kind of business wins customers differently. A cafe needs bookings and direct orders, a gym needs trial sign-ups, a coaching centre needs admissions, and a clinic needs appointments. Decypher Lab builds websites and software for each of these in Bangalore, with local SEO so nearby customers find you first.",
+    items: () => INDUSTRIES,
+  },
+  {
+    path: "/case-studies", name: "Case studies",
+    title: "Case Studies: SaaS, ERP, AI & Website Projects | Decypher Lab",
+    description: "How Decypher Lab built Kalpion (multi-tenant SaaS), Vantage ERP, IFQM Moments (face recognition on AWS) and Scholar'sEdge Academy's website, SEO and ERP.",
+    eyebrow: "// Case studies", lead: "Real projects,", accent: "built and running",
+    answer: "These are live systems Decypher Lab designed and built: a multi-tenant SaaS with AI scoring, a custom ERP that runs a training institute, a face-recognition photo finder on AWS, and an institute website we also rank and market. Each case study covers the problem, what we built, the technology and how we built it.",
+    items: () => CASE_STUDIES,
+  },
+  {
+    path: "/guides", name: "Guides",
+    title: "Guides: Website Cost, App Cost & AI Search | Decypher Lab",
+    description: "Plain answers to common questions: how much a website costs in Bangalore, what drives app development cost in India, and how to get recommended by ChatGPT.",
+    eyebrow: "// Guides", lead: "Straight answers", accent: "before you spend",
+    answer: "Short, practical guides from Decypher Lab on what websites and apps cost and why, and how businesses get found on Google and recommended by AI assistants like ChatGPT, Gemini and Perplexity.",
+    items: () => GUIDES,
+  },
+];
+export const hubByPath = (p) => HUBS.find((h) => h.path === p);
 
 export const ROUTES = [
   {
     path: "/",
-    title: "Decypher Lab | Websites, Custom Software, AI & SEO/AEO/GEO Agency in Bangalore",
-    description: "Bangalore studio building high-converting websites, scalable SaaS, ERP and computer-vision software, AI automation, and SEO, AEO and GEO that rank you on Google and AI search.",
+    title: "Decypher Lab | Web, Software, AI & SEO Agency in Bangalore",
+    description: "Bangalore studio building high-converting websites, SaaS, ERP and AI software, and running SEO, AEO and GEO that rank you on Google and in AI answers.",
     schema: () => [orgSchema(), websiteSchema(), portfolioSchema(), faqSchema(FAQS)],
   },
   {
@@ -513,6 +567,7 @@ export const ROUTES = [
     path: s.path,
     title: s.title,
     description: s.description,
+    ogImage: s.shot ? `${SITE}/og/${s.shot.img}.jpg` : undefined,
     schema: () => [
       {
         "@context": "https://schema.org",
@@ -522,9 +577,10 @@ export const ROUTES = [
         description: s.description,
         url: `${SITE}${s.path}`,
         provider: { "@id": ORG_ID },
-        areaServed: [{ "@type": "City", name: "Bangalore" }, { "@type": "Country", name: "India" }],
+        areaServed: AREA_SERVED,
+        ...(s.shot ? { image: `${SITE}/screens/${s.shot.img}.webp` } : {}),
       },
-      breadcrumb([{ name: "Home", path: "/" }, { name: "Services", path: "/#services" }, { name: s.name, path: s.path }]),
+      breadcrumb([{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: s.name, path: s.path }]),
       faqSchema(s.faqs),
     ],
   })),
@@ -543,8 +599,9 @@ export const ROUTES = [
             publisher: { "@id": ORG_ID },
             datePublished: "2026-12-02",
             dateModified: LASTMOD,
-            image: `${SITE}/og-image.png`,
+            image: p.shot ? `${SITE}/screens/${p.shot.img}.webp` : `${SITE}/og-image.png`,
             inLanguage: "en-IN",
+            about: p.name,
           }
         : {
             "@context": "https://schema.org",
@@ -554,12 +611,14 @@ export const ROUTES = [
             description: p.description,
             url: `${SITE}${p.path}`,
             provider: { "@id": ORG_ID },
-            areaServed: [{ "@type": "City", name: "Bangalore" }, { "@type": "Country", name: "India" }],
+            areaServed: AREA_SERVED,
+            ...(p.shot ? { image: `${SITE}/screens/${p.shot.img}.webp` } : {}),
           };
     return {
       path: p.path,
       title: p.title,
       description: p.description,
+      ogImage: p.shot ? `${SITE}/og/${p.shot.img}.jpg` : undefined,
       schema: () => [
         main,
         breadcrumb([{ name: "Home", path: "/" }, { name: crumb.label, path: crumb.path }, { name: p.name, path: p.path }]),
@@ -567,6 +626,21 @@ export const ROUTES = [
       ],
     };
   }),
+  ...HUBS.map((h) => ({
+    path: h.path,
+    title: h.title,
+    description: h.description,
+    schema: () => [
+      { "@context": "https://schema.org", "@type": "CollectionPage", url: `${SITE}${h.path}`, name: h.title, description: h.description, about: { "@id": ORG_ID }, isPartOf: { "@id": WEBSITE_ID } },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: h.name,
+        itemListElement: h.items().map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}${p.path}`, name: p.name })),
+      },
+      breadcrumb([{ name: "Home", path: "/" }, { name: h.name, path: h.path }]),
+    ],
+  })),
   {
     path: ABOUT.path,
     title: ABOUT.title,
@@ -588,11 +662,12 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g
 
 export function buildHead(route, { noindex = false } = {}) {
   const url = route.path === "/" ? `${SITE}/` : `${SITE}${route.path}`;
-  const img = `${SITE}/og-image.png`;
+  const img = route.ogImage || `${SITE}/og-image.png`;
   const robots = noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1";
   const lines = [
     `<title>${esc(route.title)}</title>`,
     `<meta name="description" content="${esc(route.description)}" />`,
+    KEYWORDS[route.path] ? `<meta name="keywords" content="${esc(KEYWORDS[route.path].kw.join(", "))}" />` : "",
     noindex ? "" : `<link rel="canonical" href="${url}" />`,
     `<meta name="robots" content="${robots}" />`,
     `<meta name="theme-color" content="#ffffff" />`,
@@ -604,7 +679,7 @@ export function buildHead(route, { noindex = false } = {}) {
     `<meta property="og:image" content="${img}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="Decypher Lab — websites, apps and AI automation" />`,
+    `<meta property="og:image:alt" content="${esc(route.title)}" />`,
     `<meta property="og:locale" content="en_IN" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(route.title)}" />`,

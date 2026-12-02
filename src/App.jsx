@@ -86,8 +86,12 @@ function Hero({ t }) {
           // decypher.lab &nbsp;—&nbsp; since 2025
         </motion.p>
 
-        {/* Main headline */}
+        {/* Main headline. The small first line carries the search phrase; the big lines are the brand promise. */}
         <h1 style={{ margin: "0 0 10px", padding: 0 }}>
+          <span style={{
+            display: "block", fontSize: 13, fontWeight: 600, color: "var(--hero-faint)", letterSpacing: "0.12em",
+            textTransform: "uppercase", fontFamily: "'JetBrains Mono', monospace", marginBottom: 18,
+          }}>Website, app &amp; software development company in Bangalore</span>
           <BlurText
             text="We build digital systems"
             delay={55}

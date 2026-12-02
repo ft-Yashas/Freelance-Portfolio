@@ -457,23 +457,23 @@ export function Footer({ t, home = false }) {
               ))}
             </nav>
             <nav aria-label="Services">
-              <p style={colHead}>Services</p>
+              <a href="/services" style={{ ...colHead, display: "block", textDecoration: "none" }}>Services</a>
               {[...SERVICES, ...SOLUTIONS].map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
               ))}
             </nav>
             <nav aria-label="Industries">
-              <p style={colHead}>Industries</p>
+              <a href="/industries" style={{ ...colHead, display: "block", textDecoration: "none" }}>Industries</a>
               {INDUSTRIES.map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name.replace("Websites for ", "")}</a>
               ))}
             </nav>
             <nav aria-label="Case studies and guides">
-              <p style={colHead}>Case studies</p>
+              <a href="/case-studies" style={{ ...colHead, display: "block", textDecoration: "none" }}>Case studies</a>
               {CASE_STUDIES.map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name.replace("Case study: ", "")}</a>
               ))}
-              <p style={{ ...colHead, marginTop: 24 }}>Guides</p>
+              <a href="/guides" style={{ ...colHead, display: "block", textDecoration: "none", marginTop: 24 }}>Guides</a>
               {GUIDES.map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
               ))}

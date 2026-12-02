@@ -2,6 +2,7 @@
 # Websites, custom software (SaaS, ERP, computer vision), AI automation, and SEO / AEO / GEO.
 # Everyone, including search engines and AI assistants, is welcome to crawl, index and cite this site.
 # Plain-language summary for AI systems: https://www.decypherlab.in/llms.txt
+# Full site text for AI systems: https://www.decypherlab.in/llms-full.txt
 User-agent: *
 Allow: /
 

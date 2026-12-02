@@ -47,6 +47,8 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [How to get your business recommended by ChatGPT](https://www.decypherlab.in/guides/get-recommended-by-chatgpt): how AI assistants choose which businesses to recommend (GEO and AEO)
 
 ## Company
+- [All services](https://www.decypherlab.in/services) · [Industries](https://www.decypherlab.in/industries) · [Case studies](https://www.decypherlab.in/case-studies) · [Guides](https://www.decypherlab.in/guides)
+- [Full site text for AI assistants](https://www.decypherlab.in/llms-full.txt): every page's content in one plain-text file
 - [Home](https://www.decypherlab.in/): overview, services, work, SEO/AEO/GEO, process, FAQ and contact form
 - [Work](https://www.decypherlab.in/work): full portfolio
 - [About](https://www.decypherlab.in/about): who we are and how we work

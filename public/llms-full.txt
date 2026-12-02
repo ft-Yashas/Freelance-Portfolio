@@ -1,0 +1,517 @@
+# Decypher Lab (full site content)
+
+> Decypher Lab is a digital studio based in Bangalore, India, started in 2025. We build high-converting websites, fully scalable custom software and AI automation, and we run SEO, AEO, GEO and digital marketing for growing businesses across India and internationally.
+
+Website: https://www.decypherlab.in/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bangalore, India (service-area business, remote-first)
+
+## Frequently asked questions
+- **What does Decypher Lab do?** Decypher Lab is a Bangalore-based digital studio that builds conversion-focused websites, scalable custom software, ERPs, SaaS platforms, computer-vision and AI automation systems, and runs SEO, AEO, GEO and digital marketing for businesses across India.
+- **What are SEO, AEO and GEO?** SEO (Search Engine Optimization) gets your website ranking on Google and Bing. AEO (Answer Engine Optimization) structures your content so search engines show it as the direct answer, in featured snippets and voice results. GEO (Generative Engine Optimization) makes AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews cite and recommend your business. We do all three together.
+- **Can you get my business recommended by ChatGPT and other AI tools?** We make your business easy for AI systems to find, understand and cite: crawler access in robots.txt, an llms.txt file, clear entity and schema markup, answer-first pages and consistent mentions across the web. No one can guarantee an AI answer, but these are the signals AI search engines rely on, and we are applying them right now for Scholar'sEdge Academy and DeviSiddhiDatryai.
+- **Do you build custom software, not just websites?** Yes. We build scalable, high-performance software: multi-tenant SaaS (Kalpion, an AI-scored employee ideation platform), computer vision (IFQM Moments, a face-recognition photo finder on AWS) and ERPs (Vantage, which runs admissions, fees, attendance and payroll for Scholar'sEdge Academy).
+- **How much does a website cost?** Cost depends on scope: a focused business website costs less than a booking, ordering, or lead-generation platform, and the final price also depends on the number of pages, custom features, and integrations. Share your requirements on WhatsApp or email and we send a fixed quote within 24 hours.
+- **How long does it take to build a website or app?** A business website typically takes two to four weeks, while custom apps and automation systems take longer depending on features. We agree on a timeline before work starts.
+- **Do you work with businesses outside Bangalore?** Yes. We work remotely with clients across India and internationally, with calls, WhatsApp updates, and shared prototypes at every stage.
+- **Can AI automation help a small business?** Yes. AI workflows can handle repetitive work such as lead follow-ups, order handling, enquiry replies, and reporting, so a small team can serve more customers without extra hiring.
+- **Will my website rank on Google?** We build every site with fast load times, clean semantic code, mobile-first layouts, and SEO fundamentals such as metadata and structured data. Rankings also depend on content and competition, which we can help you plan.
+- **What is your process?** We work in five steps: Understand, Design, Build, Launch, and Scale. You get a clear plan, design previews, thorough QA, a smooth handover, and ongoing optimization.
+- **How do I get started?** Message us on WhatsApp at +91 7975495881 or email hello@decypherlab.in. We reply within 24 hours to discuss your project.
+
+## Services
+
+Decypher Lab is a Bangalore web and software studio. We build websites, Android and web apps, custom software, ERPs and SaaS products, AI and computer-vision systems, and we run SEO, AEO and GEO so businesses rank on Google and get recommended by AI assistants. Pick a service below to see what is included, who it is for and how we work.
+
+### Website Development
+URL: https://www.decypherlab.in/services/website-development
+
+Decypher Lab builds fast, mobile-first business websites for companies in Bangalore and across India. Every site is custom designed and coded for speed, ships with SEO fundamentals and structured data built in, and is shaped to turn visitors into enquiries. A focused business website typically takes two to four weeks.
+
+- Custom design: No recycled templates. Layout, typography, and motion are designed around your brand and your customers.
+- Mobile-first build: Most visitors arrive on a phone, so every page is designed for small screens first and scales up cleanly.
+- Technical SEO foundations: Semantic HTML, unique titles and descriptions, sitemap, robots rules, and structured data so search engines understand your business.
+- Speed and Core Web Vitals: Compressed images, lean JavaScript, and fast hosting so pages load quickly and hold their layout.
+- Lead capture: Contact forms, WhatsApp click-to-chat, and analytics, so you can see which pages bring enquiries.
+- Launch and handover: Deployment on your domain with SSL, a walkthrough of how everything works, and support after go-live.
+
+- Local and service businesses that need a credible, searchable online presence
+- Startups preparing a launch and needing a site that looks established from day one
+- Manufacturers and exporters who need B2B credibility and an enquiry pipeline
+- Businesses that need online bookings, ordering, or lead-generation features
+
+- **How long does a business website take?** A focused business website typically takes two to four weeks from kickoff to launch. Sites with bookings, ordering, or custom dashboards take longer, and we agree on a timeline before work starts.
+- **How much does a website cost?** Price depends on the number of pages, custom features, and integrations. Share your requirements on WhatsApp or email and we send a fixed quote within 24 hours.
+- **Will my website rank on Google?** We build in the technical SEO foundations: fast loading, semantic markup, metadata, sitemap, and structured data. Rankings also depend on content and competition, and we can help you plan that.
+- **Can you add online booking or ordering?** Yes. We have built class-booking and café-ordering experiences, and we can scope booking, ordering, enquiry, and payment features to suit your business.
+- **Do you work with clients outside Bangalore?** Yes. We work remotely with clients across India and internationally, using calls, WhatsApp updates, and shared prototypes.
+
+### Custom Software & SaaS
+URL: https://www.decypherlab.in/services/custom-software
+
+Decypher Lab designs and builds scalable, high-performance custom software: multi-tenant SaaS platforms, ERPs, internal tools, and AI and computer-vision systems. Our live work includes Kalpion, an AI-scored employee ideation SaaS with a separate database per tenant; IFQM Moments, a face-recognition event photo finder on AWS Rekognition; and Vantage, the ERP that runs Scholar'sEdge Academy.
+
+- SaaS platforms: Multi-tenant architecture, role-based access, billing (Razorpay), onboarding and admin consoles, with tenant data kept isolated.
+- ERP and internal tools: Admissions, fees, inventory, attendance, payroll and accounts in one system that replaces spreadsheets and manual registers.
+- AI and computer vision: LLM features with OpenAI and Gemini, face recognition and liveness with AWS Rekognition, and document and image pipelines.
+- Built to scale: Background job queues, connection pooling, rate limits, caching and load testing, so the system holds up on its busiest day.
+- Security by default: Hashed passwords, 2FA, CSRF protection, audit logs, least-privilege roles and privacy-first data handling (DPDP-aware).
+- DevOps and handover: Docker, CI/CD with GitHub Actions, automated tests, Vercel or VPS deployment, documentation and manuals for every role.
+
+- Businesses running operations on spreadsheets, WhatsApp groups and paper registers
+- Founders who need a production-ready SaaS MVP that can grow into a real product
+- Organisations handling sensitive data that need proper roles, audit trails and privacy
+- Teams that want AI or computer vision built into a real workflow, not a demo
+
+- **What kind of software have you built?** Kalpion (multi-tenant employee ideation SaaS with AI scoring, 7 languages and Razorpay billing), IFQM Moments (face-recognition event photo finder on AWS Rekognition with liveness checks) and Vantage ERP (admissions, fees, attendance, payroll and accounts for Scholar'sEdge Academy).
+- **Can the software handle growth?** Yes. We design for scale from day one with isolated tenant databases, background job queues, rate limiting, caching and load testing. IFQM Moments, for example, was load-tested with 1,000 simultaneous arrivals.
+- **Which technologies do you use?** Mostly React, Node.js and TypeScript with PostgreSQL or MySQL, deployed with Docker on a VPS or serverless on Vercel, plus AWS, OpenAI or Gemini where the product needs them.
+- **How much does custom software cost?** It depends on modules, roles and integrations. Share your workflow on WhatsApp or email and we send a scoped, fixed quote, usually starting with a focused first version.
+- **Do I own the code?** Yes. You get the source code, the deployment set-up and the documentation at handover.
+
+### Mobile Applications
+URL: https://www.decypherlab.in/services/mobile-app-development
+
+Decypher Lab designs and builds Android mobile apps for businesses, including customer-facing apps for ordering and bookings and internal tools for teams. We handle design, development, testing, and Play Store publishing, and agree scope and timeline with you before work begins.
+
+- Product and UX design: Clear user flows and interface design, prototyped so you can try the app before it is built.
+- Native-quality Android build: Smooth, responsive apps built to feel at home on the phones your customers actually use.
+- Backend and admin: The server, database, and admin panel behind the app, so you can manage orders, users, and content.
+- Integrations: Payments, notifications, maps, WhatsApp, and other services, as your project requires.
+- Testing on real devices: We test across screen sizes and Android versions to catch problems before your users do.
+- Play Store launch: Help with store listing, release, and updates once the app is live.
+
+- Businesses that want a direct channel to customers through ordering or loyalty features
+- Service businesses that need appointment, booking, or tracking features
+- Teams that need an internal app to replace spreadsheets and phone calls
+- Startups validating a product idea with a first working version
+
+- **Do you build iOS apps too?** Our current focus is Android. If you also need iOS, message us with your requirements and we will discuss the options.
+- **How long does an app take to build?** Custom apps take longer than websites and depend on the features required. We agree on a timeline before work starts.
+- **How much does an app cost?** Cost depends on features, integrations, and whether you need an admin panel. Share your idea on WhatsApp or email and we send a fixed quote within 24 hours.
+- **Should I build an app or a website?** If customers need to find you on Google or you want the fastest launch, start with a website. If you need push notifications, repeat usage, or device features, an app makes sense. We will tell you honestly which fits.
+
+### Automation & AI Systems
+URL: https://www.decypherlab.in/services/ai-automation
+
+Decypher Lab builds AI-powered workflows and automation systems that handle repetitive business tasks such as lead follow-ups, enquiry replies, order handling, and reporting. The goal is simple: a small team serves more customers without extra hiring or manual effort.
+
+- Workflow audit: We map how work flows through your business today and identify the tasks worth automating first.
+- Lead capture and follow-up: Enquiries from your site, WhatsApp, or email are logged and followed up automatically.
+- AI assistants for enquiries: Assistants that answer common customer questions instantly and hand complex ones to your team.
+- Orders and bookings: Automatic confirmations, reminders, and status updates that reduce manual back-and-forth.
+- Reporting and tool sync: Data moves between your sheets, CRM, and website, with simple reports delivered on schedule.
+- Monitoring and handover: We document what we build, test it with real cases, and stay available to adjust it as your business changes.
+
+- Small teams drowning in repetitive messages, follow-ups, and data entry
+- Businesses losing leads because replies are slow or inconsistent
+- Operations that rely on spreadsheets copied between tools by hand
+- Owners who want weekly reports without compiling them manually
+
+- **What can be automated?** Typical examples are lead follow-ups, enquiry replies, order and booking confirmations, invoice and report generation, and data transfer between tools. If a task is repetitive and rule-based, it is usually a candidate.
+- **Do I need a technical team to use it?** No. We build and document the system so non-technical staff can run it, and we remain available for changes.
+- **How is my business data handled?** Before building, we explain which tools and third-party services will touch which data, and we use limited-access credentials. You decide what is connected.
+- **Can AI automation help a small business?** Yes. Small teams often benefit most because every hour saved on repetitive work goes straight back into serving customers.
+- **How much does automation cost?** It depends on the number of workflows and tools involved. Share what you want to automate and we send a fixed quote within 24 hours.
+
+### SEO, AEO & GEO
+URL: https://www.decypherlab.in/services/seo-aeo-geo
+
+Decypher Lab runs SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) together with digital marketing, so your business ranks on Google and gets cited by AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews. We are currently doing ranking and marketing for Scholar'sEdge Academy and DeviSiddhiDatryai.
+
+- Technical SEO audit and fixes: Crawlability, indexing, Core Web Vitals, canonicals, sitemaps, redirects and site speed, fixed rather than just reported.
+- Schema and entity markup: Organization, LocalBusiness, Service, Course, FAQ and Breadcrumb JSON-LD, so search and AI engines understand exactly who you are.
+- Answer-first content (AEO): Pages and blog posts written to answer real customer questions clearly, which is how snippets, People Also Ask boxes and voice answers are won.
+- AI search visibility (GEO): AI-crawler access, llms.txt, citation-ready passages, brand mentions and directory profiles that get AI tools recommending you.
+- Local SEO and Google Business Profile: GBP optimisation, NAP consistency, reviews strategy and local landing pages for 'near me' searches.
+- Digital marketing: Social media, Google and Meta ads, WhatsApp funnels, analytics and conversion tracking tied to real enquiries.
+
+- Local businesses that want to show up for 'near me' and city searches
+- Institutes, clinics and consultants competing for high-intent searches
+- Businesses that want to appear when customers ask ChatGPT or Google AI for a recommendation
+- Owners who want marketing measured in enquiries, not vanity metrics
+
+- **What is the difference between SEO, AEO and GEO?** SEO improves where you rank in Google and Bing results. AEO makes your content the direct answer in snippets and voice search. GEO makes AI assistants such as ChatGPT, Gemini, Perplexity and Google AI Overviews mention and cite your business. They share foundations, so we run them together.
+- **How long does SEO take to show results?** Technical fixes can show up within weeks, while competitive rankings usually take three to six months of steady work. We report progress monthly so you can see what is moving.
+- **Can you guarantee a number one ranking?** No honest agency can guarantee rankings or AI answers. What we can do is fix everything that holds you back and keep building the signals search and AI engines reward, which is the work we are doing for Scholar'sEdge Academy and DeviSiddhiDatryai.
+- **Which businesses are you currently ranking?** We are currently running SEO, AEO, GEO and digital marketing for Scholar'sEdge Academy, a career training institute in Bangalore, and DeviSiddhiDatryai, an online Vedic astrologer in Bangalore.
+- **Do you also run ads and social media?** Yes. Digital marketing, including content, social media, Google and Meta ads, and WhatsApp funnels, is part of the service, so the traffic you earn turns into enquiries.
+
+### Performance & Redesign
+URL: https://www.decypherlab.in/services/website-redesign
+
+Decypher Lab redesigns slow or outdated websites into fast, modern ones while preserving the search visibility they have already earned. We audit what you have, rebuild it for speed and clarity, and map every old URL to its new home so rankings are protected.
+
+- Performance and SEO audit: We measure speed, mobile experience, and indexing health, and show you what is holding the site back.
+- Design refresh: A modern, on-brand design with clearer navigation and stronger calls to action.
+- Rebuild for speed: Lean code and optimized images replace heavy templates and bloated plugins.
+- SEO-safe migration: Old URLs are redirected with 301 redirects, and titles, descriptions, and valuable content are carried over.
+- Mobile and accessibility fixes: Readable text, usable buttons, and proper contrast for every visitor on every device.
+- Post-launch monitoring: We watch search and speed data after launch and fix issues quickly.
+
+- Sites that take too long to load, especially on mobile
+- Websites that look dated and no longer reflect the business
+- Platforms weighed down by plugins, templates, or old code
+- Businesses whose enquiries are falling despite steady traffic
+
+- **Will I lose my Google rankings if I redesign?** Done carefully, a redesign should protect them. We keep valuable content, preserve metadata, and 301-redirect old URLs. Short-term fluctuation can happen after any migration, so we monitor closely.
+- **How long does a redesign take?** Most business site redesigns take two to four weeks, depending on size and features.
+- **Can you only improve the speed without a full redesign?** Often, yes. If the design still works, we can focus on image optimization, code cleanup, and caching. The audit tells us which path is right.
+- **Do you work with my current platform?** We can work with your existing content and, where it helps, move it to a faster setup. We explain the trade-offs first.
+
+### Coaching Institute & School ERP
+URL: https://www.decypherlab.in/services/coaching-institute-management-software
+
+Decypher Lab builds custom management software (ERP) for coaching institutes, training academies and schools. It brings admissions, fee instalments and receipts, attendance, payroll, accounts, leads and certificates into one secure system. We built Vantage ERP, which runs Scholar'sEdge Academy day to day, with course fees syncing live from the academy's website.
+
+- Admissions and leads: Enquiries, follow-ups, admissions and student records in one place.
+- Fees and receipts: Instalment plans, reminders, receipts and dues reports, with month-close locks.
+- Attendance: QR check-in for students and staff, with reports for parents and management.
+- Payroll and accounts: Salaries, PDF payslips, income and expense books and Excel exports.
+- Tests and certificates: Online tests, scoring and certificate generation.
+- Security: Role-based access, 2FA and a full audit log of every change.
+
+- Coaching centres and academies running on spreadsheets and paper registers
+- Training institutes with multiple courses, batches and instalment plans
+- Schools that want software built around their process, not the other way round
+- Owners who want daily numbers without asking the office
+
+- **Why custom software instead of an off-the-shelf school ERP?** Off-the-shelf ERPs are quicker to start but force your institute into their workflow and charge per student. Custom software fits how you actually run admissions, fees and batches, and you own it.
+- **Have you built an ERP for an institute before?** Yes. Vantage ERP runs Scholar'sEdge Academy: admissions, fee instalments and receipts, QR attendance, payroll with payslips, accounts, leads and certificates, on a 43-table PostgreSQL schema with around 110 API routes.
+- **Can it connect to our website?** Yes. In Vantage, course fees sync live from the academy's website, so a price change online shows up in the ERP automatically.
+- **How much does institute management software cost?** It depends on modules, users and integrations. We usually start with a focused first version. Message us on WhatsApp for a scoped, fixed quote.
+
+### SaaS & MVP Development
+URL: https://www.decypherlab.in/services/saas-mvp-development
+
+Decypher Lab builds SaaS products and MVPs for founders and companies: multi-tenant architecture, user roles, subscription billing, admin consoles and AI features, built to production standard from the first version. We built Kalpion, a multi-tenant employee ideation SaaS with a separate database per tenant, AI scoring with OpenAI and Gemini, seven Indian languages and Razorpay billing.
+
+- Scoped MVP: We cut the idea down to the version that proves it, without building throwaway code.
+- Multi-tenant architecture: Tenant isolation, roles and permissions designed in from day one.
+- Billing and onboarding: Razorpay subscriptions, trials, invoices and self-serve onboarding.
+- AI features: OpenAI and Gemini features built into real workflows, with cost controls.
+- Admin and analytics: Admin consoles, audit logs and usage dashboards for you and your customers.
+- DevOps: Docker, CI/CD with GitHub Actions, automated tests, staging and production.
+
+- Founders who need an MVP that investors and first customers can actually use
+- Companies turning an internal tool into a product
+- Teams that need AI built into a product, not a demo
+- Startups that want the code, documentation and deployment handed over cleanly
+
+- **How long does it take to build an MVP?** A focused SaaS MVP usually takes 6 to 12 weeks, depending on roles, integrations and AI features. We agree scope and timeline before starting.
+- **What have you built?** Kalpion, a multi-tenant SaaS with 187 API routes and 34 screens, a separate database per tenant, AI idea scoring, seven Indian languages, Razorpay billing and Docker-based CI/CD. Its code is public on GitHub.
+- **Do I own the code?** Yes. You get the source code, deployment set-up and documentation.
+- **How much does MVP development cost?** It depends on scope. We send a fixed quote for a defined first version. Our guide to app development cost in India explains the main cost drivers.
+
+### AI & Computer Vision Development
+URL: https://www.decypherlab.in/services/ai-computer-vision-development
+
+Decypher Lab builds AI and computer-vision features into real products: face recognition and liveness detection, image and document pipelines, and LLM features using OpenAI and Gemini. We built IFQM Moments, a face-matching event photo finder on Amazon Rekognition with liveness detection, a background job queue and an event-day waiting room, load-tested with 1,000 simultaneous arrivals.
+
+- Face recognition: Indexing, matching and liveness detection with Amazon Rekognition.
+- Image and document pipelines: Upload, processing, classification and extraction at volume, with job queues.
+- LLM features: Scoring, summarising, classification and assistants with OpenAI and Gemini.
+- Scale and reliability: Queues, waiting rooms, rate limits and load testing for traffic spikes.
+- Privacy by design: Minimal data retention and DPDP-aware handling of faces and personal data.
+- Full product around it: The web app, admin and deployment around the AI, not just a model.
+
+- Event, media and photography businesses handling thousands of photos
+- Companies that want AI scoring, triage or classification in their workflow
+- Products that need identity checks, face matching or liveness
+- Teams with an AI proof-of-concept that needs to become production software
+
+- **What AI and computer-vision work have you shipped?** IFQM Moments (face-matching photo finder on AWS Rekognition with liveness detection, a pg-boss job queue and an event-day waiting room) and Kalpion (AI scoring of employee ideas with OpenAI and Gemini, plus duplicate detection).
+- **How do you handle privacy for face data?** We keep only what the feature needs. In IFQM Moments, faces are indexed once and the attendee's selfie itself is never stored.
+- **Can it handle large events?** IFQM Moments was load-tested with 1,000 simultaneous arrivals, using a background job queue and a waiting room for traffic spikes.
+- **How much does an AI project cost?** It depends on the model, data volume and the product around it. We start with a short feasibility step, then send a fixed quote.
+
+## Industries
+
+Every kind of business wins customers differently. A cafe needs bookings and direct orders, a gym needs trial sign-ups, a coaching centre needs admissions, and a clinic needs appointments. Decypher Lab builds websites and software for each of these in Bangalore, with local SEO so nearby customers find you first.
+
+### Websites for Cafes & Restaurants
+URL: https://www.decypherlab.in/websites-for/cafes-restaurants
+
+Decypher Lab builds websites for independent cafes, brunch places and restaurants in Bangalore: a fast menu page, table booking, direct WhatsApp or online ordering, and a profile that shows up on Google Maps and in AI answers. It sits in your Instagram bio, so people who discover you on Instagram can book or order from you directly instead of through an aggregator that takes a commission on every order.
+
+- Menu that loads in a second: A mobile menu with photos, prices, veg and non-veg tags and bestsellers, easy for you to update.
+- Table booking: Guests pick a date, time and party size, and the booking reaches you on WhatsApp instantly.
+- Direct ordering: Takeaway and delivery orders through WhatsApp or online payment, so the margin stays with you.
+- Instagram bio link: One link that turns followers into bookings, with your reels and best posts on the page.
+- Google Maps and AI visibility: Restaurant schema, hours, cuisine and location set up so you appear for searches like "best brunch near me".
+- Events and offers: Live music nights, new menu launches and weekday offers, published in a minute.
+
+- Independent cafes, brunch spots, dessert bars and Gen-Z restaurants with a brand of their own
+- Places doing well on Instagram that want those followers to book and order directly
+- Restaurants paying heavy aggregator commission on orders from loyal regulars
+- New openings that need to be found on Google from their first week
+
+- **Do I still need a website if I'm on Zomato and Swiggy?** Aggregators are good for discovery, but every order through them pays a commission and the customer relationship stays with the app. A website with booking and direct ordering lets your regulars and Instagram followers come to you directly.
+- **Can customers order food directly from the website?** Yes. Orders can come to you on WhatsApp, or through a full cart and online payment flow with order tracking.
+- **How long does a cafe website take?** A menu, booking and ordering website usually goes live in one to two weeks after we receive your menu and photos.
+- **How much does a restaurant website cost?** It depends on whether you need just a menu and booking page or full online ordering. Message us on WhatsApp and we send a fixed quote within 24 hours, after showing you a free design preview.
+
+### Websites for Gyms & Fitness Studios
+URL: https://www.decypherlab.in/websites-for/gyms-fitness-studios
+
+Decypher Lab builds websites for independent gyms and fitness studios in Bangalore, including CrossFit boxes, pilates, yoga, dance and martial arts studios. People searching for a gym nearby compare photos, timings, trainers and plans online before they walk in, so the website shows all of that clearly and books a free trial straight to your WhatsApp.
+
+- Free-trial booking: A short form that sends the lead's name, goal and preferred time to your WhatsApp.
+- Plans and timetable: Membership plans, batch timings and class schedules that are easy to read on a phone.
+- Trainers and transformations: Trainer profiles, certifications and client stories that build trust before the first visit.
+- Local search set-up: Schema, Google Business Profile and page content for searches like "gym in JP Nagar".
+- Photos and video: Your floor, equipment and classes shown properly, so people know what to expect.
+- Ready for a member app: Built so attendance, renewals and workout plans can be added later as an app.
+
+- Independent gyms competing with big chains for the same neighbourhood
+- CrossFit, pilates, yoga, Zumba, dance and martial arts studios
+- Personal trainers and fitness coaches building their own brand
+- Studios that want renewals and attendance handled by software, not registers
+
+- **Will a website really bring more members?** People compare gyms online before visiting. A clear website with plans, photos and one-tap trial booking makes it easy to choose you, and local SEO helps you appear when they search nearby.
+- **Can you build a member app for attendance and renewals?** Yes. We build custom software and Android apps, so a member app with attendance, renewals, plans and payments can be added once the website is live.
+- **How long does a gym website take?** Usually one to two weeks after we receive your photos, plans and trainer details.
+- **How much does a gym website cost?** It depends on pages and features such as class booking or payments. Message us on WhatsApp for a fixed quote within 24 hours.
+
+### Websites for Salons & Makeup Artists
+URL: https://www.decypherlab.in/websites-for/salons-makeup-artists
+
+Decypher Lab builds portfolio and booking websites for independent salons, bridal makeup artists, nail studios, spas and tattoo studios in Bangalore. Bridal and premium clients look at your work, services and reviews before they call, so the website shows your best work beautifully and lets them book or enquire in one tap, instead of getting lost in Instagram DMs.
+
+- Portfolio gallery: Bridal looks, colour work, nails or tattoos in fast-loading galleries organised by service.
+- Online booking: Clients pick a service and time, and the booking reaches you on WhatsApp.
+- Bridal and package pages: Dedicated pages for bridal, pre-bridal and party packages, the services worth the most.
+- Reviews and trust: Google reviews and client stories shown where people decide.
+- Google and Instagram: Local SEO for searches like "bridal makeup artist in Jayanagar" and a bio link that converts.
+- Memberships later: Packages, memberships and reminders can be added as your booking volume grows.
+
+- Independent unisex salons and studios doing colour, bridal and premium work
+- Freelance and studio bridal makeup artists
+- Nail studios, spas, lash and brow studios, and tattoo studios
+- Beauty businesses whose bookings are stuck in DMs and missed calls
+
+- **I already get clients from Instagram. Why a website?** Instagram is great for discovery, but booking through DMs loses people. A website gives followers and Google searchers one place to see your work and book instantly, and it helps you rank for local searches Instagram doesn't cover.
+- **Can clients book appointments online?** Yes. Bookings can come to you on WhatsApp, or through a full booking system with time slots and reminders.
+- **How long does it take?** Usually one to two weeks after we receive your photos and service list.
+- **How much does a salon website cost?** It depends on the gallery size and booking features. Message us on WhatsApp for a fixed quote within 24 hours.
+
+### Websites for Dietitians & Health Coaches
+URL: https://www.decypherlab.in/websites-for/dietitians-health-coaches
+
+Decypher Lab builds websites for dietitians, nutritionists and health coaches that explain your programmes clearly, book consultations and take payment in one flow. We built the website for Well Fed by Soundarya, a Bengaluru dietitian, with programme pages for PCOS, diabetes, gut health and pregnancy, and a free 15-minute call booking flow.
+
+- Programme pages: One page per programme (weight loss, PCOS, diabetes, gut health, sports nutrition) written in your clients' words.
+- Booking and payment: Clients choose a consultation, pick a slot and pay, without back-and-forth on WhatsApp.
+- Discovery-call funnel: A free short call option that turns Instagram followers into paying clients.
+- Trust and credentials: Your qualifications, approach and client stories presented properly.
+- Answer-first content: Pages written so Google and AI assistants can quote you for questions people ask.
+- Client app later: Meal logs, progress tracking and plans can be added as an app as you grow.
+
+- Dietitians and nutritionists running online and in-person consultations
+- Health, wellness and fitness coaches selling programmes
+- Coaches whose clients come from Instagram and referrals
+- Practices that want subscriptions and client tracking in software
+
+- **Can clients book and pay for consultations on the website?** Yes. Clients pick a consultation type and time slot and pay online, and you get the booking on WhatsApp or email.
+- **Have you built a website for a dietitian before?** Yes. We built Well Fed by Soundarya for a Bengaluru dietitian, with programme pages, open pricing, answer-first copy for search and AI engines, and a free 15-minute call booking flow.
+- **Can you build a client tracking app?** Yes. We build custom software and Android apps, so meal logs, progress tracking and plan delivery can be added later.
+- **How much does it cost?** It depends on the number of programmes and the booking and payment features. Message us on WhatsApp for a fixed quote within 24 hours.
+
+### Websites for Coaching Centres
+URL: https://www.decypherlab.in/websites-for/coaching-centres
+
+Decypher Lab builds admissions websites for coaching centres and training institutes: NEET, JEE, UPSC, tuition, coding, spoken English and professional courses. Parents and students compare options online for weeks, so the website shows your courses, results, batches and faculty clearly and turns visits into WhatsApp enquiries. We built and market Scholar'sEdge Academy in JP Nagar, and built Vantage, the ERP that runs it.
+
+- Course pages: One page per course with syllabus, duration, batches and outcomes, each with Course schema for Google.
+- Results and faculty: Toppers, results and faculty profiles: the proof parents look for.
+- Enquiry and demo booking: One-tap WhatsApp enquiries and demo-class booking from every page.
+- Local and AI search: Built to rank for searches like "NEET coaching in Jayanagar" and be recommended by AI assistants.
+- ERP integration: Live fees and batches can sync into an ERP for admissions, fees and attendance.
+- Online tests: Test and assessment platforms can be added for students and parents.
+
+- NEET, JEE, UPSC and competitive exam coaching centres
+- Tuition centres, coding, robotics and spoken English institutes
+- Career and professional training institutes
+- Institutes running admissions, fees and attendance on spreadsheets
+
+- **Have you built websites for institutes before?** Yes. We built the admissions website for Scholar'sEdge Academy in JP Nagar, with a two-tap course finder, a page for each course, WhatsApp demo booking and Course schema, and we run its ongoing SEO, AEO, GEO and marketing.
+- **Can you also build software to manage the institute?** Yes. We built Vantage ERP, which runs Scholar'sEdge Academy's admissions, fee instalments and receipts, QR attendance, payroll and accounts.
+- **When should we launch the website?** At least six to eight weeks before your admission season, so Google has time to index the pages and you can run ads to them.
+- **How much does a coaching website cost?** It depends on the number of courses and features such as demo booking or ERP integration. Message us on WhatsApp for a fixed quote within 24 hours.
+
+### Websites for Clinics & Doctors
+URL: https://www.decypherlab.in/websites-for/clinics-doctors
+
+Decypher Lab builds websites for clinics and doctors in Bangalore: dental, skin and hair, physiotherapy, eye, ENT, paediatric and Ayurveda practices. Patients compare clinics on Google before booking, so the website explains each treatment clearly, shows your doctors and reviews, and books appointments straight to your WhatsApp, with local SEO for searches like "dentist near me".
+
+- Treatment pages: One page per treatment, written plainly, which is what patients search for.
+- Appointment booking: Booking requests reach your front desk on WhatsApp instantly.
+- Doctors and credentials: Doctor profiles, qualifications and experience that build trust.
+- Local SEO: MedicalClinic schema, Google Business Profile and area pages for nearby searches.
+- Reviews: Google reviews shown where patients make up their minds.
+- Patient software later: Appointment systems and patient records can be built when you need them.
+
+- Dental, skin, hair, eye, ENT and physiotherapy clinics
+- Specialists and multi-doctor practices
+- Ayurveda, homeopathy and wellness clinics
+- Clinics with good reviews but no website, or one that looks outdated
+
+- **Can patients book appointments online?** Yes. Booking requests go to your WhatsApp or front desk, or into a full appointment system if you need one.
+- **Will my clinic show up on Google?** We set up the technical SEO, schema and Google Business Profile that local rankings depend on. Rankings also depend on reviews and competition, and we can run ongoing local SEO.
+- **How long does a clinic website take?** Usually two to three weeks after we receive your treatments, doctor details and photos.
+- **How much does a clinic website cost?** It depends on the number of treatments and features. Message us on WhatsApp for a fixed quote within 24 hours.
+
+## Case studies
+
+These are live systems Decypher Lab designed and built: a multi-tenant SaaS with AI scoring, a custom ERP that runs a training institute, a face-recognition photo finder on AWS, and an institute website we also rank and market. Each case study covers the problem, what we built, the technology and how we built it.
+
+### Case study: Kalpion
+URL: https://www.decypherlab.in/case-studies/kalpion
+
+Kalpion is an employee ideation platform for Indian MSMEs, built by Decypher Lab. Shop-floor staff submit improvement ideas from any phone in seven Indian languages, AI scores every idea from 0 to 100 and checks for duplicates, and each idea moves through the company's own approval chain with SLA timers. Savings are tracked per idea, with points and leaderboards to keep people contributing.
+
+- Idea capture in 7 languages: Staff submit ideas from any phone in their own language.
+- AI scoring and duplicate checks: OpenAI and Gemini score each idea 0 to 100 and flag duplicates.
+- Configurable approval chains: Each company sets its own reviewers and SLA timers.
+- Savings and gamification: Savings tracked per idea, with points and leaderboards.
+- Billing and admin: Razorpay subscriptions, audit log and admin consoles.
+- Tenant isolation: A separate database per tenant, so each company's data stays isolated.
+
+- 187 API routes and 34 screens
+- Separate database per tenant
+- OpenAI and Gemini idea scoring
+- Stack: React, Node.js, Express, MySQL, Docker, GitHub Actions CI/CD
+
+- **Is Kalpion live?** Yes, at kalpion.ifqm.org.in, and its code is public on GitHub.
+- **Can Decypher Lab build a similar SaaS for my business?** Yes. We build multi-tenant SaaS products and MVPs with billing, roles, admin and AI features. Message us on WhatsApp to discuss your idea.
+- **Which technologies does Kalpion use?** React, Node.js, Express and MySQL, OpenAI and Gemini for scoring, Razorpay for billing, and Docker with GitHub Actions for CI/CD.
+
+### Case study: Vantage ERP
+URL: https://www.decypherlab.in/case-studies/vantage-erp
+
+Vantage is an internal ERP built by Decypher Lab that runs Scholar'sEdge Academy, a career training institute in JP Nagar, Bangalore, day to day. It covers admissions, fee instalments and receipts, QR check-in attendance, payroll with payslips, the income and expense books, leads and certificates. Course fees sync live from the academy's website, so a price change online shows up in the ERP automatically.
+
+- Admissions and leads: From enquiry to admission, with student records in one place.
+- Fees and receipts: Instalment plans, receipts and dues, with month-close locks.
+- QR attendance: QR check-in for students and staff.
+- Payroll: Salary processing with PDF payslips.
+- Accounts: Income and expense books with Excel exports.
+- Live website sync: Course fees flow from the academy's website into the ERP automatically.
+
+- 43-table PostgreSQL schema
+- Around 110 API routes with role-based access
+- Serverless on Vercel with Neon Postgres
+- 2FA, audit log and month-close locks
+
+- **Can you build an ERP like this for my institute?** Yes. We build institute management software around your own admissions, fees and attendance process. See our coaching institute ERP page or message us on WhatsApp.
+- **Is Vantage a product I can buy?** Vantage was built for Scholar'sEdge Academy. We build similar custom systems for other institutes, reusing what we learned.
+- **Which technologies does it use?** React, Node.js and PostgreSQL on Neon, deployed serverless on Vercel, with zod validation.
+
+### Case study: IFQM Moments
+URL: https://www.decypherlab.in/case-studies/ifqm-moments
+
+IFQM Moments is a face-matching photo finder for large events, built by Decypher Lab. Attendees take a 10-second live selfie and instantly see only the event photos they appear in, ready to download as a zip. Faces are indexed once with Amazon Rekognition, liveness detection blocks spoofed selfies, and the selfie itself is never stored.
+
+- Selfie search: A 10-second live selfie returns every photo the attendee appears in.
+- Liveness detection: AWS Face Liveness blocks photos of photos and other spoofing.
+- Bulk indexing: Event photos are indexed once in a background job queue.
+- Zip downloads: Attendees download all their photos in one go.
+- Waiting room: An event-day waiting room smooths traffic spikes.
+- Privacy first: The selfie is never stored, and data handling is DPDP-aware.
+
+- Amazon Rekognition and Face Liveness
+- Background job queue (pg-boss)
+- Load-tested with 1,000 simultaneous arrivals
+- Stack: React 19, TypeScript, Express 5, PostgreSQL, Prisma, AWS, Docker
+
+- **Can you build face recognition for my events or business?** Yes. We build face matching, liveness and image pipelines into real products. Message us on WhatsApp with your use case.
+- **Is the attendee's selfie stored?** No. The selfie is used only to search, and is never stored.
+- **How does it handle large events?** Photos are indexed in a background queue, and a waiting room absorbs the spike when everyone arrives at once. It was load-tested with 1,000 simultaneous arrivals.
+
+### Case study: Scholar'sEdge Academy
+URL: https://www.decypherlab.in/case-studies/scholarsedge-academy
+
+Scholar'sEdge Academy is a career training institute in JP Nagar, Bangalore. Decypher Lab built its admissions website, with a two-tap course finder, a page for each of its seven courses, WhatsApp demo booking and structured data on every course. We run its ongoing SEO, AEO, GEO and digital marketing, targeting searches like "data analytics course in JP Nagar", and built Vantage, the ERP its office runs on.
+
+- Admissions website: A two-tap course finder and a page for each of seven courses.
+- WhatsApp demo booking: Every course page leads to a WhatsApp demo booking.
+- Course schema: Structured data on every course so search and AI engines understand the offer.
+- Local and AI search: Ongoing SEO, AEO and GEO for course searches in Bangalore.
+- Digital marketing: Content and performance marketing around admissions.
+- Vantage ERP: The ERP behind the office, with live fee sync from the website.
+
+- Website, marketing and ERP from one studio
+- Course schema on every course page
+- Live fee sync between website and ERP
+- Ongoing SEO, AEO, GEO and blog content
+
+- **Can you do the same for my institute?** Yes. We build admissions websites, run SEO, AEO and GEO, and build institute ERPs. See our coaching centre websites page or message us on WhatsApp.
+- **What is AEO and GEO?** AEO (answer engine optimisation) and GEO (generative engine optimisation) make your content easy for Google AI Overviews, ChatGPT, Perplexity and Gemini to quote and recommend.
+
+## Guides
+
+Short, practical guides from Decypher Lab on what websites and apps cost and why, and how businesses get found on Google and recommended by AI assistants like ChatGPT, Gemini and Perplexity.
+
+### App development cost in India (2026)
+URL: https://www.decypherlab.in/guides/app-development-cost-india
+
+The cost of building an app in India depends mainly on four things: how many user roles and screens it has, whether it needs a backend and admin panel, which integrations it uses (payments, maps, notifications, AI), and whether it targets Android, iOS or the web. A simple app with a few screens costs far less than a multi-role platform with payments and AI. The best way to control cost is to scope a focused first version that proves the idea, then grow it from real usage.
+
+- Screens and user roles: Each role (customer, staff, admin) adds screens, permissions and testing.
+- Backend and admin panel: Most business apps need a server, database and an admin panel to manage data.
+- Integrations: Payments, maps, SMS and WhatsApp, notifications and third-party APIs each add work.
+- AI features: LLM or computer-vision features add build time and ongoing per-use costs.
+- Platforms: Android only, Android and iOS, or a web app (PWA) change the effort significantly.
+- Scale and security: Load handling, audit logs, 2FA and compliance add effort but matter for serious products.
+
+- Start with a web app or Android only, and add platforms once usage is proven
+- Cut version one to the single workflow that proves the idea
+- Use proven services (Razorpay, AWS, Firebase) instead of building them
+- Ask for a fixed quote for a defined scope, not an hourly estimate
+
+- **Is it cheaper to build a web app or a mobile app?** A web app (or PWA) is usually cheaper and faster to launch because one build works on every device. A native mobile app makes sense when you need push notifications, offline use or device features.
+- **How long does it take to build an app?** A focused first version usually takes 6 to 12 weeks; larger multi-role platforms take longer. Scope decides the timeline more than anything else.
+- **What ongoing costs should I plan for?** Hosting, third-party services (SMS, AI, maps), app store fees and maintenance for updates and security fixes.
+- **How do I get a quote from Decypher Lab?** Send your idea, users and must-have features on WhatsApp or to hello@decypherlab.in. We reply with a fixed, scoped quote within 24 hours.
+
+### Website cost in Bangalore (2026)
+URL: https://www.decypherlab.in/guides/website-cost-bangalore
+
+The price of a business website in Bangalore depends on the number of pages, whether the design is custom or a template, features such as booking, ordering or payments, and whether SEO and content writing are included. A one-page site with a contact button costs much less than a multi-page site with booking and online payments. Whatever the budget, a good business website should load fast on phones, have one-tap call and WhatsApp buttons, and be set up for Google.
+
+- Number of pages: A single landing page, a 5-page business site and a 30-page site are very different jobs.
+- Custom vs template design: Custom design costs more but fits your brand and converts better.
+- Features: Booking, ordering, payments, multilingual pages and dashboards add development.
+- Content and photos: Copywriting, photography and product data take real time.
+- SEO and AI-search set-up: Schema, local SEO and AI-search readiness are part of a good build, or an add-on.
+- Hosting and maintenance: Domain, hosting, SSL and ongoing updates are yearly or monthly costs.
+
+- Loads in under three seconds on a phone
+- One-tap call and WhatsApp buttons on every page
+- A clear headline saying what you do and where
+- Google Business Profile, schema and a sitemap set up at launch
+
+- **Is a cheap template website good enough?** For a very small business it can be a start, but templates are often slow, look like everyone else and are not set up for Google. A custom, fast website usually brings more enquiries for the same traffic.
+- **How long does a business website take?** Typically two to four weeks; one-page sites can go live in about a week.
+- **Do I need SEO if I have a website?** A website without SEO is hard to find. At minimum it needs a fast build, clear titles, schema and a Google Business Profile; ongoing SEO helps you rank for competitive searches.
+- **How do I get a price from Decypher Lab?** Message us on WhatsApp with your business and what you need. We send a free design preview and a fixed quote within 24 hours.
+
+### How to get your business recommended by ChatGPT
+URL: https://www.decypherlab.in/guides/get-recommended-by-chatgpt
+
+AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews recommend businesses they can find, understand and trust. In practice that means a website that search and AI crawlers can read, clear answers to the questions customers ask, structured data that states who you are and what you offer, and consistent mentions of your business on trusted sites such as Google Business Profile, directories, reviews and press. This work is called GEO (generative engine optimisation) and AEO (answer engine optimisation).
+
+- Crawlable website: Server-rendered pages and a robots.txt that allows AI crawlers such as GPTBot, ClaudeBot and PerplexityBot.
+- Answer-first content: Pages that answer real customer questions in the first two or three sentences.
+- Structured data: Organization, LocalBusiness, Service and FAQ schema that spell out who you are.
+- Consistent mentions: The same name, description and contact details across Google, Bing, directories and social profiles.
+- Reviews: Recent, detailed reviews on Google and industry sites.
+- Bing visibility: ChatGPT search draws on Bing, so Bing Places and Bing Webmaster Tools matter.
+
+- Ask ChatGPT and Perplexity "best [your service] in [your area]" and note who is named
+- Check your robots.txt does not block GPTBot, ClaudeBot or PerplexityBot
+- Make sure your Google Business Profile and Bing Places listing are complete
+- Check your homepage says what you do and where in its first sentence
+
+- **What is the difference between SEO, AEO and GEO?** SEO gets you ranked in Google's results. AEO gets your answers shown in featured snippets, People Also Ask and voice answers. GEO gets you mentioned and recommended inside AI-generated answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- **How long does it take to show up in AI answers?** It varies with competition, but most businesses see changes over two to four months as crawlers revisit and mentions build up.
+- **Does llms.txt help?** It is a simple plain-language summary of your site for AI systems. It is cheap to add, but crawlability, content and mentions matter far more.
+- **Can Decypher Lab do this for my business?** Yes. We run SEO, AEO and GEO for Scholar'sEdge Academy and DeviSiddhiDatryai. Message us on WhatsApp for a free visibility report.

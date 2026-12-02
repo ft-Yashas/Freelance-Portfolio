@@ -1,6 +1,6 @@
 import { ArrowRight, Check, Monitor, Smartphone, Layers, Zap, Cpu, Search } from "lucide-react";
 import { PageShell, BlurText, FadeIn, FloatingOrbs, GridBg, WAIcon, getTheme } from "./shared";
-import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB } from "./data";
+import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES } from "./data";
 import { SoftwareShowcase, GrowthSection, WebsiteGrid } from "./sections";
 
 const ICONS = { Monitor, Smartphone, Layers, Zap, Cpu, Search };
@@ -133,7 +133,8 @@ function FaqList({ faqs }) {
 export function ServicePage({ slug }) {
   const svc = serviceBySlug(slug);
   const related = svc.related.map(serviceBySlug).filter(Boolean);
-  const crumb = KIND_CRUMB[svc.kind] || { label: "Services", path: "/#services" };
+  const crumb = KIND_CRUMB[svc.kind] || KIND_CRUMB.service;
+  const near = KEYWORDS[svc.path]?.near;
   const heads = { includes: "What’s included", idealFor: "Built for businesses like yours", approach: "Our approach", ...(svc.heads || {}) };
   const isStory = svc.kind === "case" || svc.kind === "guide";
 
@@ -159,6 +160,27 @@ export function ServicePage({ slug }) {
               }}>{l.label} <ArrowRight size={14} /></a>
             ))}
           </div>
+        </section>
+      )}
+
+      {svc.shot && (
+        <section style={{ padding: "0 24px 72px", background: t.bg }}>
+          <figure style={{ maxWidth: 1000, margin: "0 auto" }}>
+            <div style={{ borderRadius: 18, overflow: "hidden", border: `1px solid ${t.brd}`, boxShadow: "0 24px 60px -30px rgba(0,0,0,0.35)", background: t.bg2 }}>
+              <img
+                src={`/screens/${svc.shot.img}.webp`}
+                alt={svc.shot.alt}
+                width={1200}
+                height={675}
+                loading="lazy"
+                decoding="async"
+                style={{ display: "block", width: "100%", height: "auto" }}
+              />
+            </div>
+            <figcaption style={{ marginTop: 14, textAlign: "center", fontSize: 13, color: t.txM, fontFamily: "'JetBrains Mono', monospace" }}>
+              {svc.shot.alt}
+            </figcaption>
+          </figure>
         </section>
       )}
 
@@ -229,6 +251,21 @@ export function ServicePage({ slug }) {
         </div>
       </section>
 
+      {near && (
+        <section style={{ padding: "72px 24px", background: t.bg, borderTop: `1px solid ${t.brd}` }}>
+          <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center" }}>
+            <FadeIn><Eyebrow>// Areas we serve</Eyebrow></FadeIn>
+            <FadeIn delay={0.06}><H2 mb={18}>{`Looking for ${near} near you?`}</H2></FadeIn>
+            <FadeIn delay={0.1}>
+              <p style={{ fontSize: 15.5, color: t.txM, lineHeight: 1.8 }}>
+                Decypher Lab works with businesses across Bengaluru, including {LOCALITIES.slice(0, -1).join(", ")} and {LOCALITIES[LOCALITIES.length - 1]}. We meet in person
+                in South Bengaluru and work remotely with clients across India, with calls, WhatsApp updates and shared previews at every stage.
+              </p>
+            </FadeIn>
+          </div>
+        </section>
+      )}
+
       <section style={{ padding: "100px 24px", background: t.bg, borderTop: `1px solid ${t.brd}` }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <FadeIn><Eyebrow>// Related</Eyebrow></FadeIn>
@@ -249,6 +286,51 @@ export function ServicePage({ slug }) {
                       <p style={{ fontSize: 14.5, color: t.txM, lineHeight: 1.72, marginBottom: 18 }}>{r.cardDesc}</p>
                       <span style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 600, color: t.ac }}>
                         Learn more <ArrowRight size={13} />
+                      </span>
+                    </Card>
+                  </a>
+                </FadeIn>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    </PageShell>
+  );
+}
+
+/* ══════════════════ HUB PAGES (services, industries, case studies, guides) ══════════════════ */
+export function HubPage({ hub }) {
+  const items = hub.items();
+  return (
+    <PageShell>
+      <PageHero
+        crumbs={[{ label: "Home", href: "/" }, { label: hub.name }]}
+        eyebrow={hub.eyebrow}
+        lead={hub.lead}
+        accent={hub.accent}
+        answer={hub.answer}
+        primary={{ label: "Get a fixed quote on WhatsApp", href: waLink(hub.name) }}
+        secondary={{ label: "See our work", href: "/work" }}
+      />
+      <section style={{ padding: "100px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 20 }}>
+            {items.map((r, i) => {
+              const Icon = ICONS[r.icon] || Layers;
+              return (
+                <FadeIn key={r.slug} delay={Math.min(i, 6) * 0.06} dir="scale">
+                  <a href={r.path} style={{ display: "block", textDecoration: "none", height: "100%" }}>
+                    <Card style={{ background: t.bg }}>
+                      <div style={{
+                        width: 52, height: 52, borderRadius: 14, marginBottom: 20,
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        color: t.ac, background: t.acS, border: `1px solid ${t.acSB}`,
+                      }}><Icon size={26} strokeWidth={1.5} /></div>
+                      <h2 style={{ fontSize: 19, fontWeight: 700, marginBottom: 10, color: t.tx }}>{r.name}</h2>
+                      <p style={{ fontSize: 14.5, color: t.txM, lineHeight: 1.72, marginBottom: 18 }}>{r.cardDesc}</p>
+                      <span style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 600, color: t.ac }}>
+                        Read more <ArrowRight size={13} />
                       </span>
                     </Card>
                   </a>
