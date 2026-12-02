@@ -543,6 +543,7 @@ function Contact({ t, isDark }) {
       });
       const data = await res.json();
       if (data.success) {
+        if (typeof window !== "undefined" && window.gtag) window.gtag("event", "generate_lead", { form: "contact" });
         setStatus("sent");
         setForm({ name: "", contact: "", message: "" });
         setTimeout(() => setStatus("idle"), 5000);

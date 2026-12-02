@@ -9,6 +9,18 @@
     <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
     <!-- Title, description, canonical, Open Graph and JSON-LD are generated per page by scripts/prerender.mjs from src/site/data.js -->
     <!--seo:start--><title>Decypher Lab</title><!--seo:end-->
+    <!-- Google Analytics 4 (G-LYK7X3R7XD) + lead events: whatsapp_click, phone_click, email_click, brochure_download -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LYK7X3R7XD"></script>
+    <script>
+      window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+      gtag("js",new Date());gtag("config","G-LYK7X3R7XD");
+      document.addEventListener("click",function(e){
+        var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;
+        if(/wa\.me|api\.whatsapp\.com/.test(h))ev="whatsapp_click";else if(h.indexOf("tel:")===0)ev="phone_click";
+        else if(h.indexOf("mailto:")===0)ev="email_click";else if(/brochure\.pdf/.test(h))ev="brochure_download";
+        if(ev)gtag("event",ev,{link_url:h,page_path:location.pathname});
+      },true);
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
