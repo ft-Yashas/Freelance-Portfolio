@@ -141,7 +141,7 @@ SEO vs AEO vs GEO: what each one does:
 | --- | --- | --- | --- |
 | Goal | Rank in search results | Be the direct answer | Be named and cited in AI answers |
 | Where you appear | Google and Bing results | Featured snippets, People Also Ask, voice answers | ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews |
-| What it needs | Fast crawlable pages, relevant content, links, Google Business Profile | Question-led headings, short direct answers, FAQ markup | AI crawler access, quotable facts with sources, consistent third-party mentions |
+| What it needs | Fast crawlable pages, relevant content, links, Google Business Profile | Question-led headings, short direct answers near the top of the page | AI crawler access, quotable facts with sources, consistent third-party mentions |
 | How it is measured | Rankings and clicks in Search Console | Snippet and People Also Ask ownership | How often AI assistants mention or cite the business |
 
 - **What is the difference between SEO, AEO and GEO?** SEO improves where you rank in Google and Bing results. AEO makes your content the direct answer in snippets and voice search. GEO makes AI assistants such as ChatGPT, Gemini, Perplexity and Google AI Overviews mention and cite your business. They share foundations, so we run them together.
