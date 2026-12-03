@@ -394,6 +394,7 @@ export const CASE_STUDIES = [
   {
     kind: "case",
     slug: "case-study-kalpion",
+    software: { name: "Kalpion", category: "BusinessApplication", url: "https://kalpion.ifqm.org.in/", repo: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool", description: "Multi-tenant employee ideation SaaS for Indian MSMEs with AI idea scoring, 7 Indian languages and configurable approval chains." },
     path: "/case-studies/kalpion",
     icon: "Cpu",
     name: "Case study: Kalpion",
@@ -436,6 +437,7 @@ export const CASE_STUDIES = [
   {
     kind: "case",
     slug: "case-study-vantage-erp",
+    software: { name: "Vantage ERP", category: "BusinessApplication", description: "Custom ERP for a training institute: admissions, fee instalments and receipts, QR attendance, payroll, accounts, leads and certificates." },
     path: "/case-studies/vantage-erp",
     icon: "Layers",
     name: "Case study: Vantage ERP",
@@ -478,6 +480,7 @@ export const CASE_STUDIES = [
   {
     kind: "case",
     slug: "case-study-ifqm-moments",
+    software: { name: "IFQM Moments", category: "MultimediaApplication", url: "https://moments.ifqm.org.in/signin", description: "Face-matching event photo finder: a live selfie with liveness detection returns only the photos an attendee appears in." },
     path: "/case-studies/ifqm-moments",
     icon: "Zap",
     name: "Case study: IFQM Moments",

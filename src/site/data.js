@@ -449,7 +449,7 @@ const orgSchema = () => ({
   "@id": ORG_ID,
   name: "Decypher Lab",
   url: `${SITE}/`,
-  logo: `${SITE}/logo.svg`,
+  logo: { "@type": "ImageObject", "@id": `${SITE}/#logo`, url: `${SITE}/logo-icon.png`, contentUrl: `${SITE}/logo-icon.png`, width: 720, height: 720, caption: "Decypher Lab" },
   image: `${SITE}/og-image.jpg`,
   description: "Bangalore-based digital studio building high-converting websites, scalable custom software (SaaS, ERP, computer vision), AI automation, and SEO, AEO and GEO services that help businesses rank on Google and AI search.",
   foundingDate: "2025",
@@ -612,7 +612,20 @@ export const ROUTES = [
             dateModified: LASTMOD,
             image: p.shot ? `${SITE}/screens/${p.shot.img}.webp` : `${SITE}/og-image.jpg`,
             inLanguage: "en-IN",
-            about: p.name,
+            about: p.software
+              ? {
+                  "@type": p.software.type || "WebApplication",
+                  name: p.software.name,
+                  description: p.software.description,
+                  applicationCategory: p.software.category,
+                  operatingSystem: "Web",
+                  ...(p.software.url ? { url: p.software.url } : {}),
+                  creator: { "@id": ORG_ID },
+                }
+              : p.name,
+            ...(p.software && p.software.repo
+              ? { mentions: { "@type": "SoftwareSourceCode", name: `${p.software.name} source code`, codeRepository: p.software.repo, programmingLanguage: "JavaScript", author: { "@id": ORG_ID } } }
+              : {}),
           }
         : {
             "@context": "https://schema.org",
