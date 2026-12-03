@@ -68,6 +68,12 @@ const md = [
         "",
         ...full.idealFor.map((i) => `- ${i}`),
         "",
+        ...(full.takeaways ? ["Key takeaways:", ...full.takeaways.map((x) => `- ${x}`), ""] : []),
+        ...(full.table ? [
+          `${full.table.title}:`, "",
+          `| ${full.table.cols.join(" | ")} |`, `|${full.table.cols.map(() => " --- ").join("|")}|`,
+          ...full.table.rows.map((r) => `| ${r.join(" | ")} |`), "",
+        ] : []),
         ...(full.stats || []).map((s) => `- ${s.v}: ${s.d} (Source: ${s.src}, ${s.url})`),
         ...full.faqs.map((f) => `- **${f.q}** ${f.a}`),
         "",

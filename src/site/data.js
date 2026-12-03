@@ -331,6 +331,8 @@ export const SERVICES = [
   {
     slug: "seo-aeo-geo",
     path: "/services/seo-aeo-geo",
+    takeaways: ["SEO gets a business ranked in Google's results; AEO gets its answer shown directly (snippets, People Also Ask, voice); GEO gets it named and cited inside AI answers from ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews.", "All three start from the same base: a fast, crawlable website with clear answers, structured data and an accurate Google Business Profile.", "GEO adds one thing SEO alone does not: consistent mentions of the business on other trusted sites, because AI assistants recommend what many sources agree on."],
+    table: {"title": "SEO vs AEO vs GEO: what each one does", "cols": ["", "SEO", "AEO", "GEO"], "rows": [["Goal", "Rank in search results", "Be the direct answer", "Be named and cited in AI answers"], ["Where you appear", "Google and Bing results", "Featured snippets, People Also Ask, voice answers", "ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews"], ["What it needs", "Fast crawlable pages, relevant content, links, Google Business Profile", "Question-led headings, short direct answers, FAQ markup", "AI crawler access, quotable facts with sources, consistent third-party mentions"], ["How it is measured", "Rankings and clicks in Search Console", "Snippet and People Also Ask ownership", "How often AI assistants mention or cite the business"]]},
     icon: "Search",
     name: "SEO, AEO & GEO",
     cardDesc: "Rank on Google and get recommended by ChatGPT, Gemini, Perplexity and AI Overviews, backed by digital marketing that converts.",

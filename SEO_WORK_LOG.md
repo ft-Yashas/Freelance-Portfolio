@@ -172,3 +172,18 @@ Each service page has an answer-first intro, a "what's included" grid, who it's 
   - The lasting fix is consistent off-site entity signals: the verified Google Business Profile, a LinkedIn company page, Crunchbase, Clutch and GoodFirms, all using the same description, all in `sameAs`.
 - Guides now have a "By the numbers" section. Each figure was checked against its primary source; one figure that could not be verified on its source page was dropped. The figures are also included in `llms-full.txt`.
 - Re-run the baseline monthly: the same 8 queries in Google, plus ChatGPT and Perplexity, 3 runs each.
+
+## 2026-12-03: GEO content pass (comparison tables and key takeaways)
+- Added comparison tables (real HTML `<table>`, row/column headers, scrollable on mobile; also written out as Markdown tables in llms-full.txt):
+  - SEO vs AEO vs GEO (`/services/seo-aeo-geo`)
+  - Custom ERP vs off-the-shelf (institute ERP page)
+  - Own website vs aggregator app vs Instagram (cafes)
+  - Web app vs Android vs iOS (app cost guide)
+  - Website types and timelines (website cost guide)
+  - AI crawlers and their purposes (ChatGPT guide)
+- Added "Key takeaways" boxes (3 standalone sentences each) on the SEO/AEO/GEO page and the 3 guides.
+- Every fact is checkable: store fees from Google and Apple; crawler purposes from vendor documentation; timelines consistent with the site's existing claims. No invented results or prices.
+- Biggest remaining GEO gaps (need the owner):
+  1. Price ranges on the cost guides. "How much" queries get answered with numbers, and pages without numbers are rarely cited. This is the owner's call.
+  2. First-party results data from clients (enquiries, rankings, time saved).
+  3. Off-site mentions: Clutch, GoodFirms, LinkedIn, Google reviews.

@@ -130,6 +130,20 @@ Decypher Lab runs SEO, AEO (Answer Engine Optimization) and GEO (Generative Engi
 - Businesses that want to appear when customers ask ChatGPT or Google AI for a recommendation
 - Owners who want marketing measured in enquiries, not vanity metrics
 
+Key takeaways:
+- SEO gets a business ranked in Google's results; AEO gets its answer shown directly (snippets, People Also Ask, voice); GEO gets it named and cited inside AI answers from ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews.
+- All three start from the same base: a fast, crawlable website with clear answers, structured data and an accurate Google Business Profile.
+- GEO adds one thing SEO alone does not: consistent mentions of the business on other trusted sites, because AI assistants recommend what many sources agree on.
+
+SEO vs AEO vs GEO: what each one does:
+
+|  | SEO | AEO | GEO |
+| --- | --- | --- | --- |
+| Goal | Rank in search results | Be the direct answer | Be named and cited in AI answers |
+| Where you appear | Google and Bing results | Featured snippets, People Also Ask, voice answers | ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews |
+| What it needs | Fast crawlable pages, relevant content, links, Google Business Profile | Question-led headings, short direct answers, FAQ markup | AI crawler access, quotable facts with sources, consistent third-party mentions |
+| How it is measured | Rankings and clicks in Search Console | Snippet and People Also Ask ownership | How often AI assistants mention or cite the business |
+
 - **What is the difference between SEO, AEO and GEO?** SEO improves where you rank in Google and Bing results. AEO makes your content the direct answer in snippets and voice search. GEO makes AI assistants such as ChatGPT, Gemini, Perplexity and Google AI Overviews mention and cite your business. They share foundations, so we run them together.
 - **How long does SEO take to show results?** Technical fixes can show up within weeks, while competitive rankings usually take three to six months of steady work. We report progress monthly so you can see what is moving.
 - **Can you guarantee a number one ranking?** No honest agency can guarantee rankings or AI answers. What we can do is fix everything that holds you back and keep building the signals search and AI engines reward, which is the work we are doing for Scholar'sEdge Academy and DeviSiddhiDatryai.
@@ -174,6 +188,17 @@ Decypher Lab builds custom management software (ERP) for coaching institutes, tr
 - Training institutes with multiple courses, batches and instalment plans
 - Schools that want software built around their process, not the other way round
 - Owners who want daily numbers without asking the office
+
+Custom institute ERP vs off-the-shelf school software:
+
+|  | Custom ERP (built for you) | Off-the-shelf software |
+| --- | --- | --- |
+| Fit with your process | Built around how you run admissions, fees and batches | You adapt your process to the product |
+| Upfront cost | Higher: a one-time build | Lower: start on a plan |
+| Ongoing cost | Hosting and maintenance; no per-student licence | Usually a subscription per student or per user |
+| Time to start | Weeks to a few months | Days |
+| Code and data | You own the code and the data | Held in the vendor's system; export options vary |
+| Website integration | Built to fit, e.g. Vantage syncs fees live from the academy website | Limited to the vendor's integrations |
 
 - **Why custom software instead of an off-the-shelf school ERP?** Off-the-shelf ERPs are quicker to start but force your institute into their workflow and charge per student. Custom software fits how you actually run admissions, fees and batches, and you own it.
 - **Have you built an ERP for an institute before?** Yes. Vantage ERP runs Scholar'sEdge Academy: admissions, fee instalments and receipts, QR attendance, payroll with payslips, accounts, leads and certificates, on a 43-table PostgreSQL schema with around 110 API routes.
@@ -244,6 +269,16 @@ Decypher Lab builds websites for independent cafes, brunch places and restaurant
 - Places doing well on Instagram that want those followers to book and order directly
 - Restaurants paying heavy aggregator commission on orders from loyal regulars
 - New openings that need to be found on Google from their first week
+
+Own website vs aggregator app vs Instagram only:
+
+|  | Your own website | Zomato / Swiggy only | Instagram only |
+| --- | --- | --- | --- |
+| Who owns the customer | You: name and number come to you | The app | Partly: DMs, no booking record |
+| Cost per order | No commission | Commission on every order | None, but orders are manual |
+| Table bookings | Built in, to WhatsApp | Depends on the app | By DM only |
+| Found on Google searches | Yes, with local SEO | Through the app's listing | Rarely |
+| Menu and offers | You update them any time | Inside the app | Posts and stories |
 
 - **Do I still need a website if I'm on Zomato and Swiggy?** Aggregators are good for discovery, but every order through them pays a commission and the customer relationship stays with the app. A website with booking and direct ordering lets your regulars and Instagram followers come to you directly.
 - **Can customers order food directly from the website?** Yes. Orders can come to you on WhatsApp, or through a full cart and online payment flow with order tracking.
@@ -468,6 +503,21 @@ The cost of building an app in India depends mainly on four things: how many use
 - Use proven services (Razorpay, AWS, Firebase) instead of building them
 - Ask for a fixed quote for a defined scope, not an hourly estimate
 
+Key takeaways:
+- App cost in India is driven mostly by the number of user roles and screens, the backend and admin panel, integrations (payments, maps, notifications, AI) and the platforms targeted.
+- A web app (PWA) is usually the cheapest way to launch: one codebase runs on Android, iOS and desktop with no store fees.
+- The surest way to control cost is a fixed quote for a focused first version, then growing the app from real usage.
+
+Web app (PWA) vs Android app vs iOS app:
+
+|  | Web app (PWA) | Android app | iOS app |
+| --- | --- | --- | --- |
+| Codebase | One, runs in the browser everywhere | Android build | iOS build |
+| Store fee | None | US$25 one-time (Google Play) | US$99 per year (Apple Developer Program) |
+| Install | From the browser, add to home screen | Google Play Store | Apple App Store |
+| Push notifications | Yes on Android; on iOS for web apps added to the home screen (iOS 16.4+) | Yes | Yes |
+| Best for | Fast, low-cost launch and internal tools | Most Indian consumers | Premium and international audiences |
+
 - US$25: One-time fee to register a Google Play developer account, needed to publish an Android app. (Source: Google Play Console Help, https://support.google.com/googleplay/android-developer/answer/6112435)
 - US$99/yr: Annual Apple Developer Program membership, needed to publish an iOS app on the App Store. (Source: Apple Developer Program, https://developer.apple.com/programs/)
 - 1 build: A progressive web app runs from one codebase in the browser on Android, iOS and desktop, with no store fees. (Source: web.dev: Progressive Web Apps, https://web.dev/explore/progressive-web-apps)
@@ -493,6 +543,20 @@ The price of a business website in Bangalore depends on the number of pages, whe
 - A clear headline saying what you do and where
 - Google Business Profile, schema and a sitemap set up at launch
 
+Key takeaways:
+- A business website's price in Bangalore depends on the number of pages, custom versus template design, features like booking, ordering or payments, and whether SEO and content are included.
+- Every business website, at any budget, should load fast on phones, have one-tap call and WhatsApp buttons, and be set up for Google.
+- Ask for a design preview and a fixed quote for a defined scope before paying in full.
+
+Types of business website and typical timelines:
+
+| Type | What it includes | Typical timeline |
+| --- | --- | --- |
+| One-page site | One scrolling page, call and WhatsApp buttons, Google set-up | About 1 week |
+| Business website | 5-10 pages: services, about, work, contact, SEO foundations | 2-4 weeks |
+| Booking or ordering site | Business site plus bookings, orders or payments | 3-6 weeks |
+| E-commerce store | Catalogue, cart, payments, order management | 4-8 weeks |
+
 - Mobile-first: Google indexes and ranks sites using the mobile version of their pages, so a site that is weak on phones is weak on Google. (Source: Google Search Central: mobile-first indexing, https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
 - **Is a cheap template website good enough?** For a very small business it can be a start, but templates are often slow, look like everyone else and are not set up for Google. A custom, fast website usually brings more enquiries for the same traffic.
 - **How long does a business website take?** Typically two to four weeks; one-page sites can go live in about a week.
@@ -515,6 +579,23 @@ AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews recommend
 - Check your robots.txt does not block GPTBot, ClaudeBot or PerplexityBot
 - Make sure your Google Business Profile and Bing Places listing are complete
 - Check your homepage says what you do and where in its first sentence
+
+Key takeaways:
+- AI assistants recommend businesses they can find, understand and trust: a crawlable website, clear answers, structured data and consistent mentions on trusted sites.
+- Blocking AI search crawlers in robots.txt can keep a business out of AI answers; training crawlers and search crawlers are separate controls.
+- Google says no special files or markup are needed for its AI features; other assistants such as ChatGPT and Perplexity reward clear, quotable, well-sourced content.
+
+AI crawlers and what they do:
+
+| Crawler | Company | Purpose |
+| --- | --- | --- |
+| OAI-SearchBot | OpenAI | Finds pages for ChatGPT search answers |
+| ChatGPT-User | OpenAI | Fetches a page when a ChatGPT user asks about it |
+| GPTBot | OpenAI | Collects content that may be used to train models |
+| Claude-SearchBot | Anthropic | Indexes pages for Claude's search results |
+| ClaudeBot | Anthropic | Collects content that may be used to train models |
+| PerplexityBot | Perplexity | Indexes pages for Perplexity answers |
+| Google-Extended | Google | Controls Gemini training and grounding use; does not affect Google Search ranking |
 
 - Up to 40%: Boost in a source's visibility in generative engine answers from optimisations such as adding citations, quotations and statistics, in a controlled study. (Source: Aggarwal et al., "GEO: Generative Engine Optimization", KDD 2024, https://arxiv.org/abs/2311.09735)
 - No special files: Google says you don't need new machine-readable files, AI text files or special markup to appear in Google Search, including its AI features; Google Search itself doesn't use them. (Source: Google Search Central: AI features guide, https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)

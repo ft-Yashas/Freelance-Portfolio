@@ -153,6 +153,25 @@ export function ServicePage({ slug }) {
         secondary={{ label: "See our work", href: "/work" }}
       />
 
+      {svc.takeaways && (
+        <section style={{ padding: "0 24px 56px", background: t.bg }}>
+          <aside aria-label="Key takeaways" style={{
+            maxWidth: 1100, margin: "0 auto", padding: "26px 28px", borderRadius: 18,
+            border: `1px solid ${t.acSB}`, background: t.acS,
+          }}>
+            <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 14, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>Key takeaways</p>
+            <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 12 }}>
+              {svc.takeaways.map((x) => (
+                <li key={x} style={{ display: "flex", gap: 12, fontSize: 15.5, color: t.tx, lineHeight: 1.7 }}>
+                  <span style={{ color: t.ac, flexShrink: 0, marginTop: 4 }}><Check size={17} strokeWidth={2.4} /></span>
+                  {x}
+                </li>
+              ))}
+            </ul>
+          </aside>
+        </section>
+      )}
+
       {svc.links && svc.links.length > 0 && (
         <section style={{ padding: "36px 24px", background: t.bg, borderTop: `1px solid ${t.brd}` }}>
           <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
@@ -181,6 +200,36 @@ export function ServicePage({ slug }) {
                   </p>
                 </Card>
               ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {svc.table && (
+        <section style={{ padding: "80px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
+          <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+            <FadeIn><Eyebrow>// Compare</Eyebrow></FadeIn>
+            <FadeIn delay={0.06}><H2 mb={32}>{svc.table.title}</H2></FadeIn>
+            <div style={{ overflowX: "auto", borderRadius: 16, border: `1px solid ${t.brd}`, background: t.bg }}>
+              <table style={{ width: "100%", minWidth: 640, borderCollapse: "collapse", fontSize: 14.5, lineHeight: 1.6 }}>
+                <caption style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0 0 0 0)" }}>{svc.table.title}</caption>
+                <thead>
+                  <tr>
+                    {svc.table.cols.map((c, i) => (
+                      <th key={i} scope="col" style={{ textAlign: "left", padding: "14px 18px", color: t.tx, fontWeight: 700, background: t.bg2, borderBottom: `1px solid ${t.brd}` }}>{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {svc.table.rows.map((r) => (
+                    <tr key={r[0]}>
+                      {r.map((cell, i) => i === 0
+                        ? <th key={i} scope="row" style={{ textAlign: "left", padding: "14px 18px", color: t.tx, fontWeight: 600, borderBottom: `1px solid ${t.brd}`, verticalAlign: "top" }}>{cell}</th>
+                        : <td key={i} style={{ padding: "14px 18px", color: t.txM, borderBottom: `1px solid ${t.brd}`, verticalAlign: "top" }}>{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </section>
