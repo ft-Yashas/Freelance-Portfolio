@@ -14,7 +14,10 @@ export const LOC = "Bangalore, India";
 
 export const ORG_ID = `${SITE}/#organization`;
 export const WEBSITE_ID = `${SITE}/#website`;
-export const LASTMOD = "2026-12-02";
+export const LASTMOD = "2026-12-03";
+export const UPDATED_LABEL = "3 Dec 2026";
+export const FOUNDER = { name: "Yashas R", role: "Founder, Decypher Lab" };
+const PERSON_ID = "https://www.decypherlab.in/about#founder";
 
 // `top: true` items also appear in the desktop header bar.
 export const NAV = [
@@ -418,6 +421,7 @@ export const ABOUT = {
   description: "Decypher Lab is a Bangalore-based digital studio building websites, Android apps and AI automation for businesses across India. Meet the studio and how we work.",
   answer: "Decypher Lab is a digital studio based in Bangalore, India, started in 2025. We build high-converting websites, fully scalable custom software and AI automation, and we run SEO, AEO, GEO and digital marketing for growing businesses across India and internationally.",
   blocks: [
+    { t: "Who runs it", d: "Decypher Lab was founded in 2025 by Yashas R, who leads design and engineering on every project, from business websites to multi-tenant SaaS, ERP and computer-vision systems such as Kalpion, Vantage ERP and IFQM Moments, and who runs the SEO, AEO and GEO work for clients like Scholar'sEdge Academy and DeviSiddhiDatryai." },
     { t: "What we do", d: "We design and build conversion-focused websites, scalable custom software (SaaS, ERPs, computer vision), Android apps and AI automation, and we run SEO, AEO, GEO and digital marketing so businesses rank on Google and get recommended by AI. Everything we ship is built for speed, clarity and measurable business results." },
     { t: "How we work", d: "We work remotely, so you get the same experience whether you are in Bangalore or abroad: discovery calls, design previews before development, WhatsApp updates during the build, and a clear handover at launch. You get a fixed quote within 24 hours of sharing your requirements." },
     { t: "What we care about", d: "Fast load times, clean semantic code, mobile-first layouts, and honest advice. If a simpler solution fits your business better than the one you asked for, we say so." },
@@ -445,6 +449,7 @@ const orgSchema = () => ({
   image: `${SITE}/og-image.png`,
   description: "Bangalore-based digital studio building high-converting websites, scalable custom software (SaaS, ERP, computer vision), AI automation, and SEO, AEO and GEO services that help businesses rank on Google and AI search.",
   foundingDate: "2025",
+  founder: { "@type": "Person", "@id": PERSON_ID, name: FOUNDER.name, jobTitle: "Founder", worksFor: { "@id": ORG_ID }, url: `${SITE}/about` },
   email: EMAIL,
   telephone: "+917975495881",
   address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressRegion: "Karnataka", addressCountry: "IN" },
@@ -595,7 +600,7 @@ export const ROUTES = [
             description: p.description,
             url: `${SITE}${p.path}`,
             mainEntityOfPage: `${SITE}${p.path}`,
-            author: { "@id": ORG_ID },
+            author: { "@type": "Person", "@id": PERSON_ID, name: FOUNDER.name, jobTitle: "Founder", url: `${SITE}/about`, worksFor: { "@id": ORG_ID } },
             publisher: { "@id": ORG_ID },
             datePublished: "2026-12-02",
             dateModified: LASTMOD,

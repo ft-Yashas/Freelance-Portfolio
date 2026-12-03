@@ -80,7 +80,7 @@ function Hero({ t }) {
           style={{
             fontSize: 11, fontWeight: 600, color: "var(--hero-faint)",
             letterSpacing: "0.18em", textTransform: "uppercase",
-            fontFamily: "'JetBrains Mono', monospace", marginBottom: 20,
+            fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", marginBottom: 20,
           }}
         >
           // decypher.lab &nbsp;—&nbsp; since 2025
@@ -90,7 +90,7 @@ function Hero({ t }) {
         <h1 style={{ margin: "0 0 10px", padding: 0 }}>
           <span style={{
             display: "block", fontSize: 13, fontWeight: 600, color: "var(--hero-faint)", letterSpacing: "0.12em",
-            textTransform: "uppercase", fontFamily: "'JetBrains Mono', monospace", marginBottom: 18,
+            textTransform: "uppercase", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", marginBottom: 18,
           }}>Website, app &amp; software development company in Bangalore</span>
           <BlurText
             text="We build digital systems"
@@ -100,7 +100,7 @@ function Hero({ t }) {
               fontSize: "clamp(36px, 6.5vw, 74px)",
               fontWeight: 800, color: "var(--tx)",
               letterSpacing: "-0.04em", lineHeight: 1.06,
-              fontFamily: "'Sora', sans-serif",
+              fontFamily: "'Sora', 'Sora Fallback', sans-serif",
             }}
           />
           <span style={{ display: "block", fontSize: "clamp(36px, 6.5vw, 74px)", fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1.06 }}>
@@ -127,21 +127,20 @@ function Hero({ t }) {
         />
 
         {/* Subtitle */}
-        <FadeIn delay={0.55}>
-          <p style={{
-            fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "var(--hero-sub)", textShadow: "var(--hero-tshadow)",
-            lineHeight: 1.78, maxWidth: 600, margin: "0 auto 18px", fontWeight: 400,
-          }}>
-            High-converting websites, fully scalable software and AI automation, plus
-            SEO, AEO &amp; GEO that rank you on Google and get you recommended by AI.
-          </p>
-        </FadeIn>
+        {/* Painted immediately: this paragraph is the page's largest element (LCP), so it must not wait for an animation */}
+        <p style={{
+          fontSize: "clamp(16px, 2.1vw, 18.5px)", color: "var(--hero-sub)", textShadow: "var(--hero-tshadow)",
+          lineHeight: 1.78, maxWidth: 600, margin: "0 auto 18px", fontWeight: 400,
+        }}>
+          High-converting websites, fully scalable software and AI automation, plus
+          SEO, AEO &amp; GEO that rank you on Google and get you recommended by AI.
+        </p>
 
         {/* Location / team line */}
         <FadeIn delay={0.65}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10, marginBottom: 48 }}>
             <span style={{ display: "inline-block", width: 24, height: 1, background: "var(--line)", flexShrink: 0 }} />
-            <p style={{ fontSize: 13, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em" }}>
+            <p style={{ fontSize: 13, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", letterSpacing: "0.04em" }}>
               A dedicated team from Bangalore, building for businesses worldwide.
             </p>
             <span style={{ display: "inline-block", width: 24, height: 1, background: "var(--line)", flexShrink: 0 }} />
@@ -158,7 +157,7 @@ function Hero({ t }) {
                 padding: "14px 32px", borderRadius: 12,
                 fontSize: 14, fontWeight: 700, border: "none", cursor: "pointer",
                 display: "inline-flex", alignItems: "center", gap: 8,
-                transition: "all 0.3s", fontFamily: "'Sora', sans-serif",
+                transition: "all 0.3s", fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                 boxShadow: "0 4px 20px rgba(254,45,45,0.28)",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-3px)"; e.currentTarget.style.boxShadow = "0 14px 40px rgba(254,45,45,0.48)"; }}
@@ -175,7 +174,7 @@ function Hero({ t }) {
                 border: "1.5px solid var(--line)",
                 display: "inline-flex", alignItems: "center", gap: 8,
                 cursor: "pointer", transition: "all 0.3s",
-                fontFamily: "'Sora', sans-serif",
+                fontFamily: "'Sora', 'Sora Fallback', sans-serif",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(254,45,45,0.5)"; e.currentTarget.style.color = "#fe2d2d"; e.currentTarget.style.transform = "translateY(-3px)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.borderColor = "var(--line)"; e.currentTarget.style.color = "var(--tx)"; e.currentTarget.style.transform = "none"; }}
@@ -187,7 +186,7 @@ function Hero({ t }) {
 
         {/* Proof line: real, live projects */}
         <FadeIn delay={0.9}>
-          <p style={{ marginTop: 40, fontSize: 12, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
+          <p style={{ marginTop: 40, fontSize: 12, color: "var(--hero-faint)", textShadow: "var(--hero-tshadow)", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", letterSpacing: "0.04em", lineHeight: 1.9 }}>
             Live work: <a href="/work" style={{ color: "var(--hero-faint-strong)", textDecoration: "none" }}>Scholar&apos;sEdge · DeviSiddhiDatryai · Kala Kriti · Kalpion · IFQM Moments · Vantage</a>
           </p>
         </FadeIn>
@@ -270,7 +269,7 @@ function Services({ t, isDark }) {
           <p style={{
             fontSize: 11, fontWeight: 600, color: t.ac,
             textTransform: "uppercase", letterSpacing: "0.15em",
-            marginBottom: 12, fontFamily: "'JetBrains Mono', monospace",
+            marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace",
           }}>// Services</p>
         </FadeIn>
         <FadeIn delay={0.06}>
@@ -350,7 +349,7 @@ function Portfolio({ t }) {
       {/* Section header */}
       <div style={{ maxWidth: 1100, margin: "0 auto", padding: "110px 24px 48px" }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Portfolio</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Portfolio</p>
         </FadeIn>
         <FadeIn delay={0.06}>
           <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 16, lineHeight: 1.1, color: "var(--tx)" }}>Websites that win customers</h2>
@@ -360,7 +359,7 @@ function Portfolio({ t }) {
             <p style={{ fontSize: 17, color: "var(--txM)", maxWidth: 560, lineHeight: 1.75 }}>
               Live websites for an academy, an astrologer, a handmade art brand, a dietitian and an exporter, each built to turn visitors into enquiries.
             </p>
-            <a href="/work" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "var(--ac)", fontWeight: 600, fontSize: 14, textDecoration: "none", fontFamily: "'Sora', sans-serif" }}>
+            <a href="/work" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "var(--ac)", fontWeight: 600, fontSize: 14, textDecoration: "none", fontFamily: "'Sora', 'Sora Fallback', sans-serif" }}>
               See all projects <ArrowRight size={15} />
             </a>
           </div>
@@ -388,7 +387,7 @@ function Process({ t }) {
     }}>
       <div style={{ maxWidth: 1100, margin: "0 auto", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Process</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Process</p>
         </FadeIn>
         <FadeIn delay={0.06}>
           <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 16, lineHeight: 1.1, color: t.tx }}>How we work</h2>
@@ -423,7 +422,7 @@ function Process({ t }) {
                   background: t.acS, border: `1.5px solid ${t.acSB}`,
                   display: "flex", alignItems: "center", justifyContent: "center",
                 }}>
-                  <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 14, color: t.ac, fontWeight: 600 }}>{step.n}</span>
+                  <span style={{ fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", fontSize: 14, color: t.ac, fontWeight: 600 }}>{step.n}</span>
                 </div>
                 <h3 style={{ fontSize: 18, fontWeight: 700, marginBottom: 8, color: t.tx }}>{step.t}</h3>
                 <p style={{ fontSize: 13.5, color: t.txM, lineHeight: 1.68 }}>{step.d}</p>
@@ -454,7 +453,7 @@ function Testimonials({ t }) {
       <div style={{ position: "absolute", inset: 0, background: "var(--overlay)" }} />
       <div style={{ maxWidth: 760, margin: "0 auto", textAlign: "center", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Testimonials</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Testimonials</p>
         </FadeIn>
         <FadeIn delay={0.06}>
           <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: "var(--tx)" }}>What clients say</h2>
@@ -565,7 +564,7 @@ function Contact({ t, isDark }) {
     width: "100%", padding: "14px 18px",
     border: `1.5px solid ${t.brd}`, borderRadius: 10,
     background: t.bg, color: t.tx,
-    fontSize: 14.5, fontFamily: "'Sora', sans-serif",
+    fontSize: 14.5, fontFamily: "'Sora', 'Sora Fallback', sans-serif",
     outline: "none", transition: "border-color 0.3s",
   };
 
@@ -577,7 +576,7 @@ function Contact({ t, isDark }) {
       <FloatingOrbs dark={isDark} />
       <div style={{ maxWidth: 1100, margin: "0 auto", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// Contact</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Contact</p>
         </FadeIn>
         <FadeIn delay={0.06}>
           <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: t.tx }}>Get in touch</h2>
@@ -608,7 +607,7 @@ function Contact({ t, isDark }) {
                 { key: "contact", label: "Email or Phone", placeholder: "you@company.com" },
               ].map((f) => (
                 <div key={f.key}>
-                  <label style={{ display: "block", fontSize: 11, fontWeight: 600, color: t.txM, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontFamily: "'JetBrains Mono', monospace" }}>{f.label}</label>
+                  <label style={{ display: "block", fontSize: 11, fontWeight: 600, color: t.txM, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>{f.label}</label>
                   <input
                     type="text"
                     placeholder={f.placeholder}
@@ -622,7 +621,7 @@ function Contact({ t, isDark }) {
                 </div>
               ))}
               <div>
-                <label style={{ display: "block", fontSize: 11, fontWeight: 600, color: t.txM, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontFamily: "'JetBrains Mono', monospace" }}>Message</label>
+                <label style={{ display: "block", fontSize: 11, fontWeight: 600, color: t.txM, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>Message</label>
                 <textarea
                   placeholder="Tell us about your project..."
                   required
@@ -643,7 +642,7 @@ function Contact({ t, isDark }) {
                   border: "none", cursor: status === "sending" ? "not-allowed" : "pointer",
                   display: "flex", alignItems: "center", justifyContent: "center", gap: 8,
                   transition: "all 0.3s", marginTop: 6,
-                  fontFamily: "'Sora', sans-serif",
+                  fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                   opacity: status === "sending" ? 0.7 : 1,
                 }}
                 onMouseEnter={(e) => { if (status === "idle") { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 8px 28px rgba(254,45,45,0.35)"; } }}
@@ -671,7 +670,7 @@ function FAQ({ t }) {
     }}>
       <div style={{ maxWidth: 800, margin: "0 auto", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace" }}>// FAQ</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: t.ac, textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// FAQ</p>
         </FadeIn>
         <FadeIn delay={0.06}>
           <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 40, lineHeight: 1.1, color: t.tx }}>Frequently asked questions</h2>
@@ -694,7 +693,7 @@ export default function DecypherLab() {
   return (
     <div style={{
       background: t.bg, color: t.tx,
-      fontFamily: "'Sora', system-ui, sans-serif",
+      fontFamily: "'Sora', 'Sora Fallback', system-ui, sans-serif",
       minHeight: "100vh",
       overflowX: "hidden",
     }}>

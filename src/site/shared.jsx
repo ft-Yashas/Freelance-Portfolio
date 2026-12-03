@@ -34,8 +34,8 @@ export function toggleTheme() {
 export function Logo({ height, alt = "Decypher Lab" }) {
   return (
     <>
-      <img className="light-only" src="/logo-dark.svg" alt={alt} style={{ height, objectFit: "contain" }} />
-      <img className="dark-only" src="/logo.svg" alt={alt} style={{ height, objectFit: "contain" }} />
+      <img className="light-only" src="/logo-dark.svg" alt={alt} width={Math.round(height * 3.106)} height={height} style={{ height, width: "auto", objectFit: "contain" }} />
+      <img className="dark-only" src="/logo.svg" alt={alt} width={Math.round(height * 3.106)} height={height} style={{ height, width: "auto", objectFit: "contain" }} />
     </>
   );
 }
@@ -137,17 +137,18 @@ export function FloatingOrbs({ dark }) {
   return (
     <div style={{ position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 0 }}>
       {orbs.map((orb, i) => (
-        <motion.div
-          key={i}
-          style={{
-            position: "absolute", left: orb.x, top: orb.y,
-            width: orb.size, height: orb.size, borderRadius: "50%",
-            background: `radial-gradient(circle, ${orb.color} 0%, transparent 70%)`,
-            filter: "blur(40px)", transform: "translate(-50%, -50%)",
-          }}
-          animate={{ x: [0, 25, -15, 20, 0], y: [0, -18, 22, -12, 0] }}
-          transition={{ duration: orb.dur, repeat: Infinity, ease: "easeInOut", delay: orb.delay }}
-        />
+        // Outer div holds the centring translate; framer animates only the inner div, so the translate is never lost (that caused a layout shift).
+        <div key={i} style={{ position: "absolute", left: orb.x, top: orb.y, width: orb.size, height: orb.size, transform: "translate(-50%, -50%)" }}>
+          <motion.div
+            style={{
+              width: "100%", height: "100%", borderRadius: "50%",
+              background: `radial-gradient(circle, ${orb.color} 0%, transparent 70%)`,
+              filter: "blur(40px)",
+            }}
+            animate={{ x: [0, 25, -15, 20, 0], y: [0, -18, 22, -12, 0] }}
+            transition={{ duration: orb.dur, repeat: Infinity, ease: "easeInOut", delay: orb.delay }}
+          />
+        </div>
       ))}
     </div>
   );
@@ -290,7 +291,7 @@ export function Navbar({ t, home = false }) {
                         fontSize: 17, fontWeight: 700, letterSpacing: "-0.01em",
                         padding: "8px 10px", borderRadius: 8,
                         color: i === 0 ? t.ac : t.tx,
-                        fontFamily: "'Sora', sans-serif",
+                        fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                         transition: "color 0.2s",
                       }}
                       onMouseEnter={(e) => { e.currentTarget.style.color = t.ac; }}
@@ -320,7 +321,7 @@ export function Navbar({ t, home = false }) {
                 home={home}
                 style={{
                   color: t.txM, fontSize: 12.5, fontWeight: 500, textDecoration: "none",
-                  letterSpacing: "0.06em", fontFamily: "'Sora', sans-serif",
+                  letterSpacing: "0.06em", fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                   transition: "color 0.25s",
                 }}
                 onMouseEnter={hoverOn}
@@ -397,7 +398,7 @@ export function CTA({ t, home = false }) {
                 borderRadius: 12, fontSize: 14.5, fontWeight: 700,
                 textDecoration: "none", cursor: "pointer",
                 display: "inline-flex", alignItems: "center", gap: 8,
-                transition: "all 0.3s", fontFamily: "'Sora', sans-serif",
+                transition: "all 0.3s", fontFamily: "'Sora', 'Sora Fallback', sans-serif",
               }}
               onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-3px)"; e.currentTarget.style.boxShadow = "0 12px 36px rgba(254,45,45,0.4)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.transform = "none"; e.currentTarget.style.boxShadow = "none"; }}
@@ -429,8 +430,8 @@ export function CTA({ t, home = false }) {
 
 /* ══════════════════ FOOTER ══════════════════ */
 export function Footer({ t, home = false }) {
-  const colHead = { fontSize: 11, fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: t.txM, marginBottom: 16, fontFamily: "'JetBrains Mono', monospace" };
-  const linkStyle = { display: "block", marginBottom: 12, fontSize: 14, color: t.txM, textDecoration: "none", transition: "color 0.25s", fontFamily: "'Sora', sans-serif" };
+  const colHead = { fontSize: 11, fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: t.txM, marginBottom: 16, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" };
+  const linkStyle = { display: "block", marginBottom: 12, fontSize: 14, color: t.txM, textDecoration: "none", transition: "color 0.25s", fontFamily: "'Sora', 'Sora Fallback', sans-serif" };
   const hoverOn = (e) => { e.currentTarget.style.color = t.ac; };
   const hoverOff = (e) => { e.currentTarget.style.color = t.txM; };
 
@@ -502,7 +503,7 @@ export function Footer({ t, home = false }) {
         </div>
         <div style={{ borderTop: `1px solid ${t.brd}`, paddingTop: 24, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
           <p style={{ fontSize: 13, color: t.txM }}>© {new Date().getFullYear()} Decypher Lab. All rights reserved.</p>
-          <p style={{ fontSize: 13, color: t.txM, fontFamily: "'JetBrains Mono', monospace" }}>Crafted with precision in Bangalore</p>
+          <p style={{ fontSize: 13, color: t.txM, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>Crafted with precision in Bangalore</p>
         </div>
       </div>
     </footer>
@@ -546,7 +547,7 @@ export function PageShell({ children }) {
   return (
     <div style={{
       background: t.bg, color: t.tx,
-      fontFamily: "'Sora', system-ui, sans-serif",
+      fontFamily: "'Sora', 'Sora Fallback', system-ui, sans-serif",
       minHeight: "100vh", overflowX: "hidden",
     }}>
       <Navbar isDark t={t} home={false} />

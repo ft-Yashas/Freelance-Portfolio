@@ -222,7 +222,7 @@ export default function PortfolioHero() {
               style={{
                 fontSize: "clamp(14px, 2vw, 20px)",
                 color: "rgb(120,120,120)",
-                fontFamily: "'Sora', sans-serif",
+                fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                 display: "flex",
                 justifyContent: "center",
               }}

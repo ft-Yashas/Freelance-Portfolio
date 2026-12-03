@@ -10,10 +10,11 @@
     <!-- Title, description, canonical, Open Graph and JSON-LD are generated per page by scripts/prerender.mjs from src/site/data.js -->
     <!--seo:start--><title>Decypher Lab</title><!--seo:end-->
     <!-- Google Analytics 4 (G-LYK7X3R7XD) + lead events: whatsapp_click, phone_click, email_click, brochure_download -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LYK7X3R7XD"></script>
     <script>
       window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
       gtag("js",new Date());gtag("config","G-LYK7X3R7XD");
+      // load the GA library after the page has loaded, so it never competes with the first paint
+      window.addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-LYK7X3R7XD";document.head.appendChild(s)},1200)});
       document.addEventListener("click",function(e){
         var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;
         if(/wa\.me|api\.whatsapp\.com/.test(h))ev="whatsapp_click";else if(h.indexOf("tel:")===0)ev="phone_click";
@@ -23,7 +24,10 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <!-- Fonts load without blocking the first paint (display=swap shows text immediately in a fallback font) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
   </head>
   <body>
     <div id="root"></div>

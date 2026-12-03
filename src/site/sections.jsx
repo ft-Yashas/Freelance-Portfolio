@@ -4,7 +4,7 @@ import { SOFTWARE_PROJECTS, WEB_PROJECTS, GROWTH_PILLARS, GROWTH_CLIENTS, waLink
 import { IMG } from "./images";
 
 const PILLAR_ICONS = { Search, Bot, Megaphone, MessageSquareText };
-const mono = "'JetBrains Mono', monospace";
+const mono = "'JetBrains Mono', 'JetBrains Mono Fallback', monospace";
 
 /* ══════════════════ SMALL PIECES ══════════════════ */
 export function Eyebrow({ t, children, color }) {

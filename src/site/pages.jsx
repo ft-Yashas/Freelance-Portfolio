@@ -1,6 +1,6 @@
 import { ArrowRight, Check, Monitor, Smartphone, Layers, Zap, Cpu, Search } from "lucide-react";
 import { PageShell, BlurText, FadeIn, FloatingOrbs, GridBg, WAIcon, getTheme } from "./shared";
-import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES } from "./data";
+import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES, FOUNDER, UPDATED_LABEL } from "./data";
 import { SoftwareShowcase, GrowthSection, WebsiteGrid } from "./sections";
 
 const ICONS = { Monitor, Smartphone, Layers, Zap, Cpu, Search };
@@ -11,7 +11,7 @@ function Eyebrow({ children, color = t.ac }) {
   return (
     <p style={{
       fontSize: 11, fontWeight: 600, color, textTransform: "uppercase",
-      letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', monospace",
+      letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace",
     }}>{children}</p>
   );
 }
@@ -28,7 +28,7 @@ function H2({ children, mb = 16 }) {
 function Crumbs({ items }) {
   return (
     <nav aria-label="Breadcrumb" style={{ marginBottom: 28 }}>
-      <ol style={{ display: "flex", flexWrap: "wrap", gap: 8, listStyle: "none", fontSize: 12.5, fontFamily: "'JetBrains Mono', monospace", color: t.txM }}>
+      <ol style={{ display: "flex", flexWrap: "wrap", gap: 8, listStyle: "none", fontSize: 12.5, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", color: t.txM }}>
         {items.map((it, i) => (
           <li key={it.label} style={{ display: "flex", gap: 8 }}>
             {it.href ? <a href={it.href} style={{ color: t.txM, textDecoration: "none" }}>{it.label}</a> : <span aria-current="page" style={{ color: t.tx }}>{it.label}</span>}
@@ -40,7 +40,7 @@ function Crumbs({ items }) {
   );
 }
 
-function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary }) {
+function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary, byline }) {
   return (
     <section style={{ position: "relative", padding: "150px 24px 90px", background: t.bg, overflow: "hidden" }}>
       <GridBg color="var(--grid-line)" />
@@ -67,9 +67,11 @@ function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary })
             }}
           />
         </h1>
-        <FadeIn delay={0.3}>
-          <p style={{ fontSize: "clamp(16px, 2vw, 19px)", color: "var(--hero-sub)", lineHeight: 1.8, maxWidth: 760, marginBottom: 38 }}>{answer}</p>
-        </FadeIn>
+        {byline && (
+          <p style={{ fontSize: 13, color: t.txM, marginBottom: 18, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>{byline}</p>
+        )}
+        {/* Painted immediately: this paragraph is the page's largest element (LCP), so it must not wait for an animation */}
+        <p style={{ fontSize: "clamp(16px, 2vw, 19px)", color: "var(--hero-sub)", lineHeight: 1.8, maxWidth: 760, marginBottom: 38 }}>{answer}</p>
         <FadeIn delay={0.4}>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
             <a
@@ -146,6 +148,7 @@ export function ServicePage({ slug }) {
         lead={svc.h1Lead}
         accent={svc.h1Accent}
         answer={svc.answer}
+        byline={isStory ? `By ${FOUNDER.name}, ${FOUNDER.role} · Updated ${UPDATED_LABEL}` : null}
         primary={{ label: "Get a fixed quote on WhatsApp", href: waLink(svc.name) }}
         secondary={{ label: "See our work", href: "/work" }}
       />
@@ -156,7 +159,7 @@ export function ServicePage({ slug }) {
             {svc.links.map((l) => (
               <a key={l.href} href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} style={{
                 display: "inline-flex", alignItems: "center", gap: 8, padding: "12px 20px", borderRadius: 999,
-                border: `1px solid ${t.acSB}`, background: t.acS, color: t.ac, fontSize: 14, fontWeight: 600, textDecoration: "none",
+                border: `1px solid ${t.acSB}`, background: t.acS, color: t.tx, fontSize: 14, fontWeight: 600, textDecoration: "none",
               }}>{l.label} <ArrowRight size={14} /></a>
             ))}
           </div>
@@ -177,7 +180,7 @@ export function ServicePage({ slug }) {
                 style={{ display: "block", width: "100%", height: "auto" }}
               />
             </div>
-            <figcaption style={{ marginTop: 14, textAlign: "center", fontSize: 13, color: t.txM, fontFamily: "'JetBrains Mono', monospace" }}>
+            <figcaption style={{ marginTop: 14, textAlign: "center", fontSize: 13, color: t.txM, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>
               {svc.shot.alt}
             </figcaption>
           </figure>
@@ -214,12 +217,12 @@ export function ServicePage({ slug }) {
             <FadeIn delay={0.06}><H2 mb={28}>{heads.idealFor}</H2></FadeIn>
             <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 16 }}>
               {svc.idealFor.map((x, i) => (
-                <FadeIn key={x} delay={0.1 + i * 0.06}>
-                  <li style={{ display: "flex", gap: 14, color: t.txM, fontSize: 16, lineHeight: 1.7 }}>
+                <li key={x}>
+                  <FadeIn delay={0.1 + i * 0.06} style={{ display: "flex", gap: 14, color: t.txM, fontSize: 16, lineHeight: 1.7 }}>
                     <span style={{ color: t.ac, flexShrink: 0, marginTop: 4 }}><Check size={18} strokeWidth={2.2} /></span>
                     {x}
-                  </li>
-                </FadeIn>
+                  </FadeIn>
+                </li>
               ))}
             </ul>
           </div>
@@ -228,15 +231,15 @@ export function ServicePage({ slug }) {
             <FadeIn delay={0.06}><H2 mb={28}>{heads.approach}</H2></FadeIn>
             <ol style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 22 }}>
               {svc.approach.map((s, i) => (
-                <FadeIn key={s.t} delay={0.1 + i * 0.08}>
-                  <li style={{ display: "flex", gap: 18 }}>
+                <li key={s.t}>
+                  <FadeIn delay={0.1 + i * 0.08} style={{ display: "flex", gap: 18 }}>
                     <span style={{ fontFamily: "'Fira Code', monospace", fontSize: 22, fontWeight: 700, color: t.ac, opacity: 0.8, minWidth: 34 }}>{String(i + 1).padStart(2, "0")}</span>
                     <div>
                       <h3 style={{ fontSize: 17, fontWeight: 700, color: t.tx, marginBottom: 6 }}>{s.t}</h3>
                       <p style={{ fontSize: 15, color: t.txM, lineHeight: 1.7 }}>{s.d}</p>
                     </div>
-                  </li>
-                </FadeIn>
+                  </FadeIn>
+                </li>
               ))}
             </ol>
           </div>

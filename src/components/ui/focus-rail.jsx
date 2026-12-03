@@ -222,7 +222,7 @@ export function FocusRail({
                 {activeItem.meta && (
                   <span
                     className="text-xs font-semibold uppercase tracking-widest"
-                    style={{ color: 'var(--ac)', fontFamily: "'JetBrains Mono', monospace", marginBottom: 10, display: 'block' }}
+                    style={{ color: 'var(--ac)', fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", marginBottom: 10, display: 'block' }}
                   >
                     {activeItem.meta}
                   </span>
@@ -249,7 +249,7 @@ export function FocusRail({
               style={{
                 background: '#fe2d2d',
                 boxShadow: '0 8px 32px rgba(254,45,45,0.4)',
-                fontFamily: "'Sora', sans-serif",
+                fontFamily: "'Sora', 'Sora Fallback', sans-serif",
                 fontWeight: 700,
                 fontSize: '1.05rem',
                 padding: '16px 42px',
