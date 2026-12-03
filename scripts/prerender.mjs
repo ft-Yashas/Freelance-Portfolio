@@ -1,6 +1,7 @@
 // Post-build step: renders every route to static HTML so crawlers (including AI crawlers that don't run JS)
 // get real content, and writes sitemap.xml. Runs after `vite build` (client) and `vite build --ssr` (server bundle).
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { ROUTES, NOT_FOUND, SITE, LASTMOD, buildHead, ALL_PAGES, HUBS, ABOUT, FAQS } from "../src/site/data.js";
@@ -19,12 +20,23 @@ function page(route, opts) {
   return html;
 }
 
+// Per-page lastmod: a page's date only moves when its own rendered content or head metadata changes.
+// scripts/lastmod.json is committed, so dates survive rebuilds (bundle hashes are excluded on purpose).
+const LASTMOD_FILE = resolve("scripts/lastmod.json");
+const prevMod = existsSync(LASTMOD_FILE) ? JSON.parse(readFileSync(LASTMOD_FILE, "utf-8")) : {};
+const today = new Date().toISOString().slice(0, 10);
+const nextMod = {};
+
 for (const route of ROUTES) {
   const out = route.path === "/" ? join(dist, "index.html") : join(dist, route.path, "index.html");
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, page(route));
-  console.log("prerendered", route.path);
+  const hash = createHash("sha256").update(render(route.path) + buildHead(route)).digest("hex").slice(0, 16);
+  const prev = prevMod[route.path];
+  nextMod[route.path] = prev && prev.hash === hash ? prev : { hash, date: today };
+  console.log("prerendered", route.path, nextMod[route.path].date);
 }
+writeFileSync(LASTMOD_FILE, JSON.stringify(nextMod, null, 2) + "\n");
 
 writeFileSync(join(dist, "404.html"), page(NOT_FOUND, { noindex: true }));
 console.log("prerendered 404.html");
@@ -33,8 +45,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${ROUTES.map((r) => `  <url>
     <loc>${SITE}${r.path === "/" ? "/" : r.path}</loc>
-    <lastmod>${LASTMOD}</lastmod>
-    <priority>${r.path === "/" ? "1.0" : r.path.startsWith("/services") || r.path === "/work" ? "0.8" : "0.6"}</priority>${r.ogImage ? `
+    <lastmod>${(nextMod[r.path] || {}).date || LASTMOD}</lastmod>${r.ogImage ? `
     <image:image><image:loc>${r.ogImage.replace("/og/", "/screens/").replace(".jpg", ".webp")}</image:loc></image:image>` : ""}
   </url>`).join("\n")}
 </urlset>
