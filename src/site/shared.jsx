@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef, useMemo, Fragment } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
@@ -72,16 +72,19 @@ export function BlurText({ text, delay = 50, animateBy = "words", direction = "t
   return (
     <span ref={ref} className={`inline-flex flex-wrap ${className}`} style={style}>
       {segments.map((seg, i) => (
-        <motion.span
-          key={i}
-          style={{ display: "inline-block" }}
-          initial={{ filter: "blur(10px)", opacity: 0, y: direction === "top" ? -20 : 20 }}
-          animate={inView ? { filter: "blur(0px)", opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5, delay: i * (delay / 1000), ease: "easeOut" }}
-        >
-          {seg}
-          {animateBy === "words" && i < segments.length - 1 ? "\u00A0" : ""}
-        </motion.span>
+        <Fragment key={i}>
+          <motion.span
+            style={{ display: "inline-block" }}
+            initial={{ filter: "blur(10px)", opacity: 0, y: direction === "top" ? -20 : 20 }}
+            animate={inView ? { filter: "blur(0px)", opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.5, delay: i * (delay / 1000), ease: "easeOut" }}
+          >
+            {seg}
+            {animateBy === "words" && i < segments.length - 1 ? "\u00A0" : ""}
+          </motion.span>
+          {/* zero-width ordinary space: invisible, but text extractors that drop &nbsp; still read separate words */}
+          {animateBy === "words" && i < segments.length - 1 ? <span style={{ fontSize: 0 }}> </span> : null}
+        </Fragment>
       ))}
     </span>
   );
