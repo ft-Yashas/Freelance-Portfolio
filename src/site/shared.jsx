@@ -487,6 +487,7 @@ export function Footer({ t, home = false }) {
                 { label: "Instagram", href: INSTA },
                 { label: "WhatsApp", href: WA_URL },
                 { label: "Brochure (PDF)", href: "/decypher-lab-brochure.pdf" },
+                { label: "Privacy Policy", href: "/privacy" },
               ].map((c) => (
                 <a
                   key={c.label}

@@ -433,6 +433,26 @@ export const ABOUT = {
   ],
 };
 
+/* ══════════════ PRIVACY POLICY ══════════════ */
+export const PRIVACY = {
+  path: "/privacy",
+  title: "Privacy Policy | Decypher Lab",
+  description: "How Decypher Lab handles information from visitors and enquiries: what we collect through the contact form, WhatsApp and Google Analytics, why, and your choices.",
+  updated: "3 December 2026",
+  answer: "Decypher Lab collects only what you choose to send us (through the contact form, WhatsApp, email or phone) and anonymous usage statistics from Google Analytics. We use it to reply to you and to improve this website. We do not sell your information. Email hello@decypherlab.in to see, correct or delete anything we hold about you.",
+  blocks: [
+    { t: "Who we are", d: "Decypher Lab is a web and software studio in Bengaluru, India, founded by Yashas R. For any privacy question or request, email hello@decypherlab.in or call/WhatsApp +91 7975495881." },
+    { t: "What you send us", d: "If you use the contact form, we receive your name, your email address or phone number, and your message. The form is delivered to our inbox by Web3Forms. If you message us on WhatsApp, email or call us, we receive what you share there. We use this only to reply to you and to discuss your project." },
+    { t: "Analytics", d: "We use Google Analytics 4 to understand how visitors use the site: pages viewed, approximate location (city level), device and browser, and clicks on our WhatsApp, phone, email and brochure links. Google Analytics uses cookies. This data helps us improve the site; we do not use it to identify you personally." },
+    { t: "Services that load on this site", d: "The site is hosted on Vercel, which keeps standard server logs (such as IP address and request time) for security and reliability. Fonts are loaded from Google Fonts. Each of these providers processes data under its own privacy policy." },
+    { t: "On your device", d: "We store one setting in your browser, your light or dark theme choice, so the site remembers it. It never leaves your device." },
+    { t: "Sharing and selling", d: "We do not sell or rent your information. We share it only with the service providers named above, to run the site, or when the law requires it." },
+    { t: "How long we keep it", d: "Enquiries are kept for as long as needed to respond and to manage any project that follows, and for records the law requires. You can ask us to delete your enquiry at any time." },
+    { t: "Your choices and rights", d: "You can ask to see, correct or delete the personal data we hold about you, and withdraw consent, by emailing hello@decypherlab.in. We respond within 30 days. You can block or delete cookies in your browser settings, or use Google's opt-out add-on for Analytics. We aim to follow India's Digital Personal Data Protection Act, 2023." },
+    { t: "Changes", d: "If this policy changes, we will update this page and the date at the top." },
+  ],
+};
+
 /* ══════════════ ROUTES + HEAD METADATA ══════════════ */
 // Bengaluru localities we serve (a service-area business: no public office), plus India for remote work.
 const AREA_SERVED = [
@@ -665,6 +685,15 @@ export const ROUTES = [
       breadcrumb([{ name: "Home", path: "/" }, { name: h.name, path: h.path }]),
     ],
   })),
+  {
+    path: PRIVACY.path,
+    title: PRIVACY.title,
+    description: PRIVACY.description,
+    schema: () => [
+      { "@context": "https://schema.org", "@type": "WebPage", url: `${SITE}${PRIVACY.path}`, name: PRIVACY.title, description: PRIVACY.description, about: { "@id": ORG_ID }, dateModified: "2026-12-03" },
+      breadcrumb([{ name: "Home", path: "/" }, { name: "Privacy Policy", path: PRIVACY.path }]),
+    ],
+  },
   {
     path: ABOUT.path,
     title: ABOUT.title,

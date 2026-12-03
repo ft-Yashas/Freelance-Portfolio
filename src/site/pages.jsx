@@ -1,6 +1,6 @@
 import { ArrowRight, Check, Monitor, Smartphone, Layers, Zap, Cpu, Search } from "lucide-react";
 import { PageShell, BlurText, FadeIn, FloatingOrbs, GridBg, WAIcon, getTheme } from "./shared";
-import { SERVICES, ABOUT, WORK, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES, FOUNDER, UPDATED_LABEL } from "./data";
+import { SERVICES, ABOUT, WORK, PRIVACY, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES, FOUNDER, UPDATED_LABEL } from "./data";
 import { SoftwareShowcase, GrowthSection, WebsiteGrid } from "./sections";
 
 const ICONS = { Monitor, Smartphone, Layers, Zap, Cpu, Search };
@@ -503,6 +503,34 @@ export function WorkPage() {
 }
 
 /* ══════════════════ 404 ══════════════════ */
+/* ══════════════════ PRIVACY POLICY ══════════════════ */
+export function PrivacyPage() {
+  return (
+    <PageShell>
+      <PageHero
+        crumbs={[{ label: "Home", href: "/" }, { label: "Privacy Policy" }]}
+        eyebrow="// Privacy"
+        lead="Privacy policy,"
+        accent="in plain language"
+        byline={`Last updated ${PRIVACY.updated}`}
+        answer={PRIVACY.answer}
+        primary={{ label: "Ask us on WhatsApp", href: WA_URL }}
+        secondary={{ label: "Back to home", href: "/" }}
+      />
+      <section style={{ padding: "80px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
+        <div style={{ maxWidth: 820, margin: "0 auto", display: "flex", flexDirection: "column", gap: 34 }}>
+          {PRIVACY.blocks.map((b) => (
+            <div key={b.t}>
+              <h2 style={{ fontSize: 21, fontWeight: 700, marginBottom: 10, color: t.tx, letterSpacing: "-0.01em" }}>{b.t}</h2>
+              <p style={{ fontSize: 15.5, color: t.txM, lineHeight: 1.8 }}>{b.d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </PageShell>
+  );
+}
+
 export function NotFoundPage() {
   return (
     <PageShell>
