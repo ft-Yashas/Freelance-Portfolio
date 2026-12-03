@@ -268,8 +268,8 @@ export const SOLUTIONS = [
     icon: "Layers",
     name: "Coaching Institute & School ERP",
     cardDesc: "Admissions, fees, attendance, payroll, tests and accounts in one system built for your institute.",
-    title: "Coaching Institute & School ERP Software | Decypher Lab",
-    description: "Custom ERP for coaching institutes and schools: admissions, fee instalments, QR attendance, payroll, accounts and tests. Built by the team behind Vantage ERP.",
+    title: "Custom Coaching Institute ERP Software | Decypher Lab",
+    description: "Coaching institute ERP built around your own process, not a one-size product: admissions, fees, QR attendance, payroll, accounts and tests. Makers of Vantage ERP.",
     shot: { img: "vantage", alt: "Vantage ERP dashboard built by Decypher Lab" },
     h1Lead: "Institute management software that",
     h1Accent: "runs the whole academy",
@@ -296,6 +296,7 @@ export const SOLUTIONS = [
     ],
     faqs: [
       { q: "Why custom software instead of an off-the-shelf school ERP?", a: "Off-the-shelf ERPs are quicker to start but force your institute into their workflow and charge per student. Custom software fits how you actually run admissions, fees and batches, and you own it." },
+      { q: "When is ready-made coaching software enough, and when is custom better?", a: "Ready-made coaching class software is the quicker, cheaper start when your admissions, fees and batches follow a standard pattern. Custom software pays off when you have several branches, unusual fee or batch rules, your own website or app to connect, or you want to own the code and data without per-student licences." },
       { q: "Have you built an ERP for an institute before?", a: "Yes. Vantage ERP runs Scholar'sEdge Academy: admissions, fee instalments and receipts, QR attendance, payroll with payslips, accounts, leads and certificates, on a 43-table PostgreSQL schema with around 110 API routes." },
       { q: "Can it connect to our website?", a: "Yes. In Vantage, course fees sync live from the academy's website, so a price change online shows up in the ERP automatically." },
       { q: "How much does institute management software cost?", a: "It depends on modules, users and integrations. We usually start with a focused first version. Message us on WhatsApp for a scoped, fixed quote." },

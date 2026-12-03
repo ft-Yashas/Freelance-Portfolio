@@ -201,6 +201,7 @@ Custom institute ERP vs off-the-shelf school software:
 | Website integration | Built to fit, e.g. Vantage syncs fees live from the academy website | Limited to the vendor's integrations |
 
 - **Why custom software instead of an off-the-shelf school ERP?** Off-the-shelf ERPs are quicker to start but force your institute into their workflow and charge per student. Custom software fits how you actually run admissions, fees and batches, and you own it.
+- **When is ready-made coaching software enough, and when is custom better?** Ready-made coaching class software is the quicker, cheaper start when your admissions, fees and batches follow a standard pattern. Custom software pays off when you have several branches, unusual fee or batch rules, your own website or app to connect, or you want to own the code and data without per-student licences.
 - **Have you built an ERP for an institute before?** Yes. Vantage ERP runs Scholar'sEdge Academy: admissions, fee instalments and receipts, QR attendance, payroll with payslips, accounts, leads and certificates, on a 43-table PostgreSQL schema with around 110 API routes.
 - **Can it connect to our website?** Yes. In Vantage, course fees sync live from the academy's website, so a price change online shows up in the ERP automatically.
 - **How much does institute management software cost?** It depends on modules, users and integrations. We usually start with a focused first version. Message us on WhatsApp for a scoped, fixed quote.
