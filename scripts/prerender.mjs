@@ -60,7 +60,7 @@ const md = [
   "",
   `> ${ABOUT.answer}`,
   "",
-  `Website: ${SITE}/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bangalore, India (service-area business, remote-first)`,
+  `Website: ${SITE}/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bengaluru, India (service-area business: we visit clients across Bengaluru)`,
   "",
   "## Frequently asked questions",
   ...FAQS.map((f) => `- **${f.q}** ${f.a}`),

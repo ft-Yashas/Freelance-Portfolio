@@ -2,7 +2,7 @@
 
 > Decypher Lab is a digital studio based in Bangalore, India, started in 2025. We build high-converting websites, fully scalable custom software and AI automation, and we run SEO, AEO, GEO and digital marketing for growing businesses across India and internationally.
 
-Website: https://www.decypherlab.in/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bangalore, India (service-area business, remote-first)
+Website: https://www.decypherlab.in/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bengaluru, India (service-area business: we visit clients across Bengaluru)
 
 ## Frequently asked questions
 - **Is Decypher Lab the same as Decipher Labs Limited?** No. Decypher Lab (spelled with a "y", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE. Decypher Lab builds websites, custom software, ERPs, SaaS products and apps, and runs SEO, AEO and GEO for businesses across India.
@@ -12,7 +12,7 @@ Website: https://www.decypherlab.in/ · Email: hello@decypherlab.in · Phone/Wha
 - **Do you build custom software, not just websites?** Yes. We build scalable, high-performance software: multi-tenant SaaS (Kalpion, an AI-scored employee ideation platform), computer vision (IFQM Moments, a face-recognition photo finder on AWS) and ERPs (Vantage, which runs admissions, fees, attendance and payroll for Scholar'sEdge Academy).
 - **How much does a website cost?** Cost depends on scope: a focused business website costs less than a booking, ordering, or lead-generation platform, and the final price also depends on the number of pages, custom features, and integrations. Share your requirements on WhatsApp or email and we send a fixed quote within 24 hours.
 - **How long does it take to build a website or app?** A business website typically takes two to four weeks, while custom apps and automation systems take longer depending on features. We agree on a timeline before work starts.
-- **Do you work with businesses outside Bangalore?** Yes. We work remotely with clients across India and internationally, with calls, WhatsApp updates, and shared prototypes at every stage.
+- **Do you work with businesses outside Bangalore?** Yes. In Bengaluru we visit clients at their premises; clients elsewhere in India and abroad work with us over calls, WhatsApp updates and shared prototypes at every stage.
 - **Can AI automation help a small business?** Yes. AI workflows can handle repetitive work such as lead follow-ups, order handling, enquiry replies, and reporting, so a small team can serve more customers without extra hiring.
 - **Will my website rank on Google?** We build every site with fast load times, clean semantic code, mobile-first layouts, and SEO fundamentals such as metadata and structured data. Rankings also depend on content and competition, which we can help you plan.
 - **What is your process?** We work in five steps: Understand, Design, Build, Launch, and Scale. You get a clear plan, design previews, thorough QA, a smooth handover, and ongoing optimization.

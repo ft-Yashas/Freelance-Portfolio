@@ -158,7 +158,7 @@ export const FAQS = [
   { q: "Do you build custom software, not just websites?", a: "Yes. We build scalable, high-performance software: multi-tenant SaaS (Kalpion, an AI-scored employee ideation platform), computer vision (IFQM Moments, a face-recognition photo finder on AWS) and ERPs (Vantage, which runs admissions, fees, attendance and payroll for Scholar'sEdge Academy)." },
   { q: "How much does a website cost?", a: "Cost depends on scope: a focused business website costs less than a booking, ordering, or lead-generation platform, and the final price also depends on the number of pages, custom features, and integrations. Share your requirements on WhatsApp or email and we send a fixed quote within 24 hours." },
   { q: "How long does it take to build a website or app?", a: "A business website typically takes two to four weeks, while custom apps and automation systems take longer depending on features. We agree on a timeline before work starts." },
-  { q: "Do you work with businesses outside Bangalore?", a: "Yes. We work remotely with clients across India and internationally, with calls, WhatsApp updates, and shared prototypes at every stage." },
+  { q: "Do you work with businesses outside Bangalore?", a: "Yes. In Bengaluru we visit clients at their premises; clients elsewhere in India and abroad work with us over calls, WhatsApp updates and shared prototypes at every stage." },
   { q: "Can AI automation help a small business?", a: "Yes. AI workflows can handle repetitive work such as lead follow-ups, order handling, enquiry replies, and reporting, so a small team can serve more customers without extra hiring." },
   { q: "Will my website rank on Google?", a: "We build every site with fast load times, clean semantic code, mobile-first layouts, and SEO fundamentals such as metadata and structured data. Rankings also depend on content and competition, which we can help you plan." },
   { q: "What is your process?", a: "We work in five steps: Understand, Design, Build, Launch, and Scale. You get a clear plan, design previews, thorough QA, a smooth handover, and ongoing optimization." },
@@ -429,7 +429,7 @@ export const ABOUT = {
     { t: "Not to be confused with", d: "Decypher Lab (spelled with a \"y\", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE." },
     { t: "Who runs it", d: "Decypher Lab was founded in 2025 by Yashas R, who leads design and engineering on every project, from business websites to multi-tenant SaaS, ERP and computer-vision systems such as Kalpion, Vantage ERP and IFQM Moments, and who runs the SEO, AEO and GEO work for clients like Scholar'sEdge Academy and DeviSiddhiDatryai." },
     { t: "What we do", d: "We design and build conversion-focused websites, scalable custom software (SaaS, ERPs, computer vision), Android apps and AI automation, and we run SEO, AEO, GEO and digital marketing so businesses rank on Google and get recommended by AI. Everything we ship is built for speed, clarity and measurable business results." },
-    { t: "How we work", d: "We work remotely, so you get the same experience whether you are in Bangalore or abroad: discovery calls, design previews before development, WhatsApp updates during the build, and a clear handover at launch. You get a fixed quote within 24 hours of sharing your requirements." },
+    { t: "How we work", d: "In Bengaluru we come to you: we visit your shop, clinic, institute or office to understand the business, show design previews and hand over in person. Clients elsewhere in India get the same process remotely: discovery calls, design previews before development, WhatsApp updates during the build, and a clear handover at launch. You get a fixed quote within 24 hours of sharing your requirements." },
     { t: "What we care about", d: "Fast load times, clean semantic code, mobile-first layouts, and honest advice. If a simpler solution fits your business better than the one you asked for, we say so." },
     { t: "Who we work with", d: "Training institutes, healthcare and wellness practices, astrologers and consultants, artists and handmade brands, manufacturers and exporters, and organisations that need custom software. Recent work includes Scholar'sEdge Academy, DeviSiddhiDatryai, Kala Kriti, Well Fed by Soundarya, Kalpion, IFQM Moments and Vantage ERP." },
   ],
@@ -464,7 +464,7 @@ export const PRIVACY = {
 };
 
 /* ══════════════ ROUTES + HEAD METADATA ══════════════ */
-// Bengaluru localities we serve (a service-area business: no public office), plus India for remote work.
+// Bengaluru localities where we visit clients (a service-area business), plus India for remote projects.
 const AREA_SERVED = [
   { "@type": "City", name: "Bengaluru", alternateName: "Bangalore" },
   ...["JP Nagar", "Jayanagar", "BTM Layout", "Banashankari", "Basavanagudi", "HSR Layout", "Koramangala", "Bannerghatta Road",
