@@ -57,6 +57,7 @@ function PageHero({ crumbs, eyebrow, lead, accent, answer, primary, secondary, b
               letterSpacing: "-0.04em", lineHeight: 1.08, color: t.tx,
             }}
           />
+          {" "}
           <BlurText
             text={accent}
             delay={45}

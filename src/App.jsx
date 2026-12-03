@@ -92,6 +92,8 @@ function Hero({ t }) {
             display: "block", fontSize: 13, fontWeight: 600, color: "var(--hero-faint)", letterSpacing: "0.12em",
             textTransform: "uppercase", fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace", marginBottom: 18,
           }}>Website, app &amp; software development company in Bangalore</span>
+          {/* real spaces between the heading's blocks, so crawlers read separate words (invisible between block elements) */}
+          {" "}
           <BlurText
             text="We build digital systems"
             delay={55}
@@ -103,6 +105,7 @@ function Hero({ t }) {
               fontFamily: "'Sora', 'Sora Fallback', sans-serif",
             }}
           />
+          {" "}
           <span style={{ display: "block", fontSize: "clamp(36px, 6.5vw, 74px)", fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1.06 }}>
             {/* display: inline lets all words share one wrapping line, so "that" never sits alone */}
             <BlurText text="that " delay={55} style={{ display: "inline", color: "var(--tx)" }} />
