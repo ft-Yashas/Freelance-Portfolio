@@ -456,7 +456,7 @@ const orgSchema = () => ({
   founder: { "@type": "Person", "@id": PERSON_ID, name: FOUNDER.name, jobTitle: "Founder", worksFor: { "@id": ORG_ID }, url: `${SITE}/about` },
   email: EMAIL,
   telephone: "+917975495881",
-  address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressRegion: "Karnataka", addressCountry: "IN" },
+  address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressRegion: "Karnataka", addressCountry: "IN" },
   areaServed: AREA_SERVED,
   contactPoint: { "@type": "ContactPoint", contactType: "sales", email: EMAIL, telephone: "+917975495881", url: WA_URL },
   knowsAbout: ["Website development", "Conversion rate optimization", "Custom software development", "SaaS development", "ERP development", "Computer vision", "Face recognition", "AI automation", "Search engine optimization", "Answer engine optimization", "Generative engine optimization", "AI search visibility", "Local SEO", "Digital marketing", "Android app development", "Website redesign", "Web app development", "MVP development", "Institute management software", "School ERP", "Restaurant website design", "Gym website design", "Salon website design", "Clinic website design", "Coaching centre website design", "Online booking systems", "Google Business Profile optimization", "Structured data", "llms.txt"],

@@ -55,7 +55,7 @@ export function SocialConnect({ email, phone, instagram, whatsapp, location }) {
   const [hovered, setHovered] = useState(null);
   const [shaking, setShaking] = useState(null);
 
-  const hrefs = { ig: instagram, wa: whatsapp, email: `mailto:${email}`, phone: `tel:${phone}` };
+  const hrefs = { ig: instagram, wa: whatsapp, email: `mailto:${email}`, phone: `tel:${String(phone).replace(/\s/g, "")}` };
 
   const handleEnter = (id) => {
     setHovered(id);
