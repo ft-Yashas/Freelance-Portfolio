@@ -242,6 +242,8 @@ export function ServicePage({ slug }) {
             <div style={{ borderRadius: 18, overflow: "hidden", border: `1px solid ${t.brd}`, boxShadow: "0 24px 60px -30px rgba(0,0,0,0.35)", background: t.bg2 }}>
               <img
                 src={`/screens/${svc.shot.img}.webp`}
+                srcSet={`/screens/${svc.shot.img}-640.webp 640w, /screens/${svc.shot.img}.webp 1200w`}
+                sizes="(max-width: 1048px) calc(100vw - 48px), 1000px"
                 alt={svc.shot.alt}
                 width={1200}
                 height={675}

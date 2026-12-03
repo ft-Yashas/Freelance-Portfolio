@@ -450,7 +450,7 @@ const orgSchema = () => ({
   name: "Decypher Lab",
   url: `${SITE}/`,
   logo: `${SITE}/logo.svg`,
-  image: `${SITE}/og-image.png`,
+  image: `${SITE}/og-image.jpg`,
   description: "Bangalore-based digital studio building high-converting websites, scalable custom software (SaaS, ERP, computer vision), AI automation, and SEO, AEO and GEO services that help businesses rank on Google and AI search.",
   foundingDate: "2025",
   founder: { "@type": "Person", "@id": PERSON_ID, name: FOUNDER.name, jobTitle: "Founder", worksFor: { "@id": ORG_ID }, url: `${SITE}/about` },
@@ -610,7 +610,7 @@ export const ROUTES = [
             publisher: { "@id": ORG_ID },
             datePublished: "2026-12-02",
             dateModified: LASTMOD,
-            image: p.shot ? `${SITE}/screens/${p.shot.img}.webp` : `${SITE}/og-image.png`,
+            image: p.shot ? `${SITE}/screens/${p.shot.img}.webp` : `${SITE}/og-image.jpg`,
             inLanguage: "en-IN",
             about: p.name,
           }
@@ -673,7 +673,7 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g
 
 export function buildHead(route, { noindex = false } = {}) {
   const url = route.path === "/" ? `${SITE}/` : `${SITE}${route.path}`;
-  const img = route.ogImage || `${SITE}/og-image.png`;
+  const img = route.ogImage || `${SITE}/og-image.jpg`;
   const robots = noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1";
   const lines = [
     `<title>${esc(route.title)}</title>`,
