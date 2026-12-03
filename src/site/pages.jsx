@@ -166,6 +166,26 @@ export function ServicePage({ slug }) {
         </section>
       )}
 
+      {svc.stats && (
+        <section style={{ padding: "80px 24px", background: t.bg, borderTop: `1px solid ${t.brd}` }}>
+          <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+            <FadeIn><Eyebrow>// By the numbers</Eyebrow></FadeIn>
+            <FadeIn delay={0.06}><H2 mb={36}>Facts worth knowing</H2></FadeIn>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 20 }}>
+              {svc.stats.map((s) => (
+                <Card key={s.v} style={{ background: t.bg2 }}>
+                  <p style={{ fontSize: 30, fontWeight: 800, color: t.ac, letterSpacing: "-0.02em", marginBottom: 10 }}>{s.v}</p>
+                  <p style={{ fontSize: 15, color: t.tx, lineHeight: 1.65, marginBottom: 14 }}>{s.d}</p>
+                  <p style={{ fontSize: 12.5, color: t.txM, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>
+                    Source: <a href={s.url} target="_blank" rel="noopener" style={{ color: t.txM, textDecoration: "underline" }}>{s.src}</a>
+                  </p>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {svc.shot && (
         <section style={{ padding: "0 24px 72px", background: t.bg }}>
           <figure style={{ maxWidth: 1000, margin: "0 auto" }}>

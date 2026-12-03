@@ -149,6 +149,7 @@ export const GROWTH_CLIENTS = [
 ];
 
 export const FAQS = [
+  { q: "Is Decypher Lab the same as Decipher Labs Limited?", a: "No. Decypher Lab (spelled with a \"y\", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE. Decypher Lab builds websites, custom software, ERPs, SaaS products and apps, and runs SEO, AEO and GEO for businesses across India." },
   { q: "What does Decypher Lab do?", a: "Decypher Lab is a Bangalore-based digital studio that builds conversion-focused websites, scalable custom software, ERPs, SaaS platforms, computer-vision and AI automation systems, and runs SEO, AEO, GEO and digital marketing for businesses across India." },
   { q: "What are SEO, AEO and GEO?", a: "SEO (Search Engine Optimization) gets your website ranking on Google and Bing. AEO (Answer Engine Optimization) structures your content so search engines show it as the direct answer, in featured snippets and voice results. GEO (Generative Engine Optimization) makes AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews cite and recommend your business. We do all three together." },
   { q: "Can you get my business recommended by ChatGPT and other AI tools?", a: "We make your business easy for AI systems to find, understand and cite: crawler access in robots.txt, an llms.txt file, clear entity and schema markup, answer-first pages and consistent mentions across the web. No one can guarantee an AI answer, but these are the signals AI search engines rely on, and we are applying them right now for Scholar'sEdge Academy and DeviSiddhiDatryai." },
@@ -421,6 +422,7 @@ export const ABOUT = {
   description: "Decypher Lab is a Bangalore-based digital studio building websites, Android apps and AI automation for businesses across India. Meet the studio and how we work.",
   answer: "Decypher Lab is a digital studio based in Bangalore, India, started in 2025. We build high-converting websites, fully scalable custom software and AI automation, and we run SEO, AEO, GEO and digital marketing for growing businesses across India and internationally.",
   blocks: [
+    { t: "Not to be confused with", d: "Decypher Lab (spelled with a \"y\", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE." },
     { t: "Who runs it", d: "Decypher Lab was founded in 2025 by Yashas R, who leads design and engineering on every project, from business websites to multi-tenant SaaS, ERP and computer-vision systems such as Kalpion, Vantage ERP and IFQM Moments, and who runs the SEO, AEO and GEO work for clients like Scholar'sEdge Academy and DeviSiddhiDatryai." },
     { t: "What we do", d: "We design and build conversion-focused websites, scalable custom software (SaaS, ERPs, computer vision), Android apps and AI automation, and we run SEO, AEO, GEO and digital marketing so businesses rank on Google and get recommended by AI. Everything we ship is built for speed, clarity and measurable business results." },
     { t: "How we work", d: "We work remotely, so you get the same experience whether you are in Bangalore or abroad: discovery calls, design previews before development, WhatsApp updates during the build, and a clear handover at launch. You get a fixed quote within 24 hours of sharing your requirements." },
@@ -457,6 +459,8 @@ const orgSchema = () => ({
   contactPoint: { "@type": "ContactPoint", contactType: "sales", email: EMAIL, telephone: "+917975495881", url: WA_URL },
   knowsAbout: ["Website development", "Conversion rate optimization", "Custom software development", "SaaS development", "ERP development", "Computer vision", "Face recognition", "AI automation", "Search engine optimization", "Answer engine optimization", "Generative engine optimization", "AI search visibility", "Local SEO", "Digital marketing", "Android app development", "Website redesign", "Web app development", "MVP development", "Institute management software", "School ERP", "Restaurant website design", "Gym website design", "Salon website design", "Clinic website design", "Coaching centre website design", "Online booking systems", "Google Business Profile optimization", "Structured data", "llms.txt"],
   sameAs: [INSTA],
+  alternateName: ["Decypher Lab Bengaluru", "decypherlab.in"],
+  disambiguatingDescription: "Decypher Lab (spelled with a \"y\", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE.",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Services",

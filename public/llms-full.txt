@@ -5,6 +5,7 @@
 Website: https://www.decypherlab.in/ · Email: hello@decypherlab.in · Phone/WhatsApp: +91 7975495881 · Bangalore, India (service-area business, remote-first)
 
 ## Frequently asked questions
+- **Is Decypher Lab the same as Decipher Labs Limited?** No. Decypher Lab (spelled with a "y", website decypherlab.in) is a web and software studio in Bengaluru, founded in 2025 by Yashas R. It is a separate business with no connection to Decipher Labs Limited, the Hyderabad pharmaceutical and IT company listed on the BSE. Decypher Lab builds websites, custom software, ERPs, SaaS products and apps, and runs SEO, AEO and GEO for businesses across India.
 - **What does Decypher Lab do?** Decypher Lab is a Bangalore-based digital studio that builds conversion-focused websites, scalable custom software, ERPs, SaaS platforms, computer-vision and AI automation systems, and runs SEO, AEO, GEO and digital marketing for businesses across India.
 - **What are SEO, AEO and GEO?** SEO (Search Engine Optimization) gets your website ranking on Google and Bing. AEO (Answer Engine Optimization) structures your content so search engines show it as the direct answer, in featured snippets and voice results. GEO (Generative Engine Optimization) makes AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews cite and recommend your business. We do all three together.
 - **Can you get my business recommended by ChatGPT and other AI tools?** We make your business easy for AI systems to find, understand and cite: crawler access in robots.txt, an llms.txt file, clear entity and schema markup, answer-first pages and consistent mentions across the web. No one can guarantee an AI answer, but these are the signals AI search engines rely on, and we are applying them right now for Scholar'sEdge Academy and DeviSiddhiDatryai.
@@ -467,6 +468,9 @@ The cost of building an app in India depends mainly on four things: how many use
 - Use proven services (Razorpay, AWS, Firebase) instead of building them
 - Ask for a fixed quote for a defined scope, not an hourly estimate
 
+- US$25: One-time fee to register a Google Play developer account, needed to publish an Android app. (Source: Google Play Console Help, https://support.google.com/googleplay/android-developer/answer/6112435)
+- US$99/yr: Annual Apple Developer Program membership, needed to publish an iOS app on the App Store. (Source: Apple Developer Program, https://developer.apple.com/programs/)
+- 1 build: A progressive web app runs from one codebase in the browser on Android, iOS and desktop, with no store fees. (Source: web.dev: Progressive Web Apps, https://web.dev/explore/progressive-web-apps)
 - **Is it cheaper to build a web app or a mobile app?** A web app (or PWA) is usually cheaper and faster to launch because one build works on every device. A native mobile app makes sense when you need push notifications, offline use or device features.
 - **How long does it take to build an app?** A focused first version usually takes 6 to 12 weeks; larger multi-role platforms take longer. Scope decides the timeline more than anything else.
 - **What ongoing costs should I plan for?** Hosting, third-party services (SMS, AI, maps), app store fees and maintenance for updates and security fixes.
@@ -489,6 +493,7 @@ The price of a business website in Bangalore depends on the number of pages, whe
 - A clear headline saying what you do and where
 - Google Business Profile, schema and a sitemap set up at launch
 
+- Mobile-first: Google indexes and ranks sites using the mobile version of their pages, so a site that is weak on phones is weak on Google. (Source: Google Search Central: mobile-first indexing, https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)
 - **Is a cheap template website good enough?** For a very small business it can be a start, but templates are often slow, look like everyone else and are not set up for Google. A custom, fast website usually brings more enquiries for the same traffic.
 - **How long does a business website take?** Typically two to four weeks; one-page sites can go live in about a week.
 - **Do I need SEO if I have a website?** A website without SEO is hard to find. At minimum it needs a fast build, clear titles, schema and a Google Business Profile; ongoing SEO helps you rank for competitive searches.
@@ -511,6 +516,8 @@ AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews recommend
 - Make sure your Google Business Profile and Bing Places listing are complete
 - Check your homepage says what you do and where in its first sentence
 
+- Up to 40%: Boost in a source's visibility in generative engine answers from optimisations such as adding citations, quotations and statistics, in a controlled study. (Source: Aggarwal et al., "GEO: Generative Engine Optimization", KDD 2024, https://arxiv.org/abs/2311.09735)
+- No special files: Google says you don't need new machine-readable files, AI text files or special markup to appear in Google Search, including its AI features; Google Search itself doesn't use them. (Source: Google Search Central: AI features guide, https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - **What is the difference between SEO, AEO and GEO?** SEO gets you ranked in Google's results. AEO gets your answers shown in featured snippets, People Also Ask and voice answers. GEO gets you mentioned and recommended inside AI-generated answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.
 - **How long does it take to show up in AI answers?** It varies with competition, but most businesses see changes over two to four months as crawlers revisit and mentions build up.
 - **Does llms.txt help?** It is a simple plain-language summary of your site for AI systems. It is cheap to add, but crawlability, content and mentions matter far more.

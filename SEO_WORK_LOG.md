@@ -160,3 +160,15 @@ Each service page has an answer-first intro, a "what's included" grid, who it's 
   - The founder is a `Person` in the Organization schema (`founder`) and is the `author` of every case study and guide (Article schema).
   - Case studies and guides now carry the byline "By Yashas R, Founder, Decypher Lab · Updated 3 Dec 2026".
   - A founder photo will be added when the owner supplies one: Person `image` plus a photo on `/about`.
+
+## 2026-12-03: AI-search (GEO/AEO) audit
+- Crawler access test: all 14 search and AI user agents get HTTP 200 with the full page text (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, Googlebot, bingbot, meta-externalagent, Applebot, CCBot). `llms.txt` and `llms-full.txt` both return 200 as text/plain.
+- Google baseline (gl=in): "Decypher Lab" and "Decypher Lab Bangalore" rank #1. The six non-brand target queries are not yet in the top 20; the pages were only indexed on 2 Dec. Justdial and SoftwareSuggest appear in the results for these queries, so those listings are worth getting.
+- **Entity problem:** Google's AI Overview for "Decypher Lab" and "what does Decypher Lab do" describes **Decipher Labs Limited** instead (a BSE-listed Hyderabad pharma/IT company with a SEBI enforcement order). Fixes:
+  - a homepage FAQ "Is Decypher Lab the same as Decipher Labs Limited?" (also in FAQPage schema)
+  - an About block "Not to be confused with"
+  - Organization `disambiguatingDescription` and `alternateName`
+  - a disambiguation line in `llms.txt`
+  - The lasting fix is consistent off-site entity signals: the verified Google Business Profile, a LinkedIn company page, Crunchbase, Clutch and GoodFirms, all using the same description, all in `sameAs`.
+- Guides now have a "By the numbers" section. Each figure was checked against its primary source; one figure that could not be verified on its source page was dropped. The figures are also included in `llms-full.txt`.
+- Re-run the baseline monthly: the same 8 queries in Google, plus ChatGPT and Perplexity, 3 runs each.

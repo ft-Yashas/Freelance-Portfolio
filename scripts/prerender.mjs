@@ -68,6 +68,7 @@ const md = [
         "",
         ...full.idealFor.map((i) => `- ${i}`),
         "",
+        ...(full.stats || []).map((s) => `- ${s.v}: ${s.d} (Source: ${s.src}, ${s.url})`),
         ...full.faqs.map((f) => `- **${f.q}** ${f.a}`),
         "",
       ];

@@ -572,6 +572,11 @@ export const GUIDES = [
     h1Accent: "build an app in India?",
     answer: "The cost of building an app in India depends mainly on four things: how many user roles and screens it has, whether it needs a backend and admin panel, which integrations it uses (payments, maps, notifications, AI), and whether it targets Android, iOS or the web. A simple app with a few screens costs far less than a multi-role platform with payments and AI. The best way to control cost is to scope a focused first version that proves the idea, then grow it from real usage.",
     heads: { includes: "What drives the cost", idealFor: "Ways to keep cost down", approach: "How to get an accurate quote" },
+    stats: [
+      { v: "US$25", d: "One-time fee to register a Google Play developer account, needed to publish an Android app.", src: "Google Play Console Help", url: "https://support.google.com/googleplay/android-developer/answer/6112435" },
+      { v: "US$99/yr", d: "Annual Apple Developer Program membership, needed to publish an iOS app on the App Store.", src: "Apple Developer Program", url: "https://developer.apple.com/programs/" },
+      { v: "1 build", d: "A progressive web app runs from one codebase in the browser on Android, iOS and desktop, with no store fees.", src: "web.dev: Progressive Web Apps", url: "https://web.dev/explore/progressive-web-apps" },
+    ],
     includes: [
       { t: "Screens and user roles", d: "Each role (customer, staff, admin) adds screens, permissions and testing." },
       { t: "Backend and admin panel", d: "Most business apps need a server, database and an admin panel to manage data." },
@@ -614,6 +619,9 @@ export const GUIDES = [
     h1Accent: "cost in Bangalore?",
     answer: "The price of a business website in Bangalore depends on the number of pages, whether the design is custom or a template, features such as booking, ordering or payments, and whether SEO and content writing are included. A one-page site with a contact button costs much less than a multi-page site with booking and online payments. Whatever the budget, a good business website should load fast on phones, have one-tap call and WhatsApp buttons, and be set up for Google.",
     heads: { includes: "What decides the price", idealFor: "What every business website should have", approach: "How to buy a website" },
+    stats: [
+      { v: "Mobile-first", d: "Google indexes and ranks sites using the mobile version of their pages, so a site that is weak on phones is weak on Google.", src: "Google Search Central: mobile-first indexing", url: "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" },
+    ],
     includes: [
       { t: "Number of pages", d: "A single landing page, a 5-page business site and a 30-page site are very different jobs." },
       { t: "Custom vs template design", d: "Custom design costs more but fits your brand and converts better." },
@@ -656,6 +664,10 @@ export const GUIDES = [
     h1Accent: "recommended by ChatGPT",
     answer: "AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews recommend businesses they can find, understand and trust. In practice that means a website that search and AI crawlers can read, clear answers to the questions customers ask, structured data that states who you are and what you offer, and consistent mentions of your business on trusted sites such as Google Business Profile, directories, reviews and press. This work is called GEO (generative engine optimisation) and AEO (answer engine optimisation).",
     heads: { includes: "What AI assistants look for", idealFor: "Quick checks you can do today", approach: "How we do it" },
+    stats: [
+      { v: "Up to 40%", d: "Boost in a source's visibility in generative engine answers from optimisations such as adding citations, quotations and statistics, in a controlled study.", src: "Aggarwal et al., \"GEO: Generative Engine Optimization\", KDD 2024", url: "https://arxiv.org/abs/2311.09735" },
+      { v: "No special files", d: "Google says you don't need new machine-readable files, AI text files or special markup to appear in Google Search, including its AI features; Google Search itself doesn't use them.", src: "Google Search Central: AI features guide", url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
+    ],
     includes: [
       { t: "Crawlable website", d: "Server-rendered pages and a robots.txt that allows AI crawlers such as GPTBot, ClaudeBot and PerplexityBot." },
       { t: "Answer-first content", d: "Pages that answer real customer questions in the first two or three sentences." },
