@@ -339,11 +339,11 @@ export const SOLUTIONS = [
     ],
     faqs: [
       { q: "How long does it take to build an MVP?", a: "A focused SaaS MVP usually takes 6 to 12 weeks, depending on roles, integrations and AI features. We agree scope and timeline before starting." },
-      { q: "What have you built?", a: "Kalpion, a multi-tenant SaaS with 187 API routes and 34 screens, a separate database per tenant, AI idea scoring, seven Indian languages, Razorpay billing and Docker-based CI/CD. Its code is public on GitHub." },
+      { q: "What have you built?", a: "Kalpion, a multi-tenant SaaS with 187 API routes and 34 screens, a separate database per tenant, AI idea scoring, seven Indian languages, Razorpay billing and Docker-based CI/CD." },
       { q: "Do I own the code?", a: "Yes. You get the source code, deployment set-up and documentation." },
       { q: "How much does MVP development cost?", a: "It depends on scope. We send a fixed quote for a defined first version. Our guide to app development cost in India explains the main cost drivers." },
     ],
-    links: [{ label: "Read the Kalpion case study", href: "/case-studies/kalpion" }, { label: "Kalpion code on GitHub", href: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool" }],
+    links: [{ label: "Read the Kalpion case study", href: "/case-studies/kalpion" }],
     related: ["case-study-kalpion", "custom-software", "guide-app-development-cost-india"],
   },
   {
@@ -394,7 +394,7 @@ export const CASE_STUDIES = [
   {
     kind: "case",
     slug: "case-study-kalpion",
-    software: { name: "Kalpion", category: "BusinessApplication", url: "https://kalpion.ifqm.org.in/", repo: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool", description: "Multi-tenant employee ideation SaaS for Indian MSMEs with AI idea scoring, 7 Indian languages and configurable approval chains." },
+    software: { name: "Kalpion", category: "BusinessApplication", url: "https://kalpion.ifqm.org.in/", description: "Multi-tenant employee ideation SaaS for Indian MSMEs with AI idea scoring, 7 Indian languages and configurable approval chains." },
     path: "/case-studies/kalpion",
     icon: "Cpu",
     name: "Case study: Kalpion",
@@ -427,11 +427,11 @@ export const CASE_STUDIES = [
       { t: "Production DevOps", d: "Docker, automated CI/CD and billing, so the product can onboard paying companies." },
     ],
     faqs: [
-      { q: "Is Kalpion live?", a: "Yes, at kalpion.ifqm.org.in, and its code is public on GitHub." },
+      { q: "Is Kalpion live?", a: "Yes, Kalpion is live at kalpion.ifqm.org.in." },
       { q: "Can Decypher Lab build a similar SaaS for my business?", a: "Yes. We build multi-tenant SaaS products and MVPs with billing, roles, admin and AI features. Message us on WhatsApp to discuss your idea." },
       { q: "Which technologies does Kalpion use?", a: "React, Node.js, Express and MySQL, OpenAI and Gemini for scoring, Razorpay for billing, and Docker with GitHub Actions for CI/CD." },
     ],
-    links: [{ label: "Visit Kalpion", href: "https://kalpion.ifqm.org.in/" }, { label: "View the code on GitHub", href: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool" }],
+    links: [{ label: "Visit Kalpion", href: "https://kalpion.ifqm.org.in/" }],
     related: ["saas-mvp-development", "custom-software", "case-study-ifqm-moments"],
   },
   {

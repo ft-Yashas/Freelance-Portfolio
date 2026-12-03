@@ -25,7 +25,7 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [Jaideep Enterprises](https://jaideepenterprises.com/): B2B website for a precision brass components manufacturer and exporter.
 
 ## Software and AI (live)
-- [Kalpion](https://kalpion.ifqm.org.in/): multi-tenant employee ideation SaaS for Indian MSMEs. AI (OpenAI/Gemini) scores ideas 0-100, approval workflows are configurable, it supports 7 Indian languages, uses a separate database per tenant and Razorpay billing. Built with React, Node.js, Express, MySQL, Docker and GitHub Actions. Source: https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool
+- [Kalpion](https://kalpion.ifqm.org.in/): multi-tenant employee ideation SaaS for Indian MSMEs. AI (OpenAI/Gemini) scores ideas 0-100, approval workflows are configurable, it supports 7 Indian languages, uses a separate database per tenant and Razorpay billing. Built with React, Node.js, Express, MySQL, Docker and GitHub Actions.
 - [IFQM Moments](https://moments.ifqm.org.in/signin): computer-vision event photo finder. A live selfie with AWS Face Liveness, matched by Amazon Rekognition, shows each attendee only the photos they appear in. Background job queue, privacy-first design, load-tested with 1,000 simultaneous arrivals. Built with React, TypeScript, Express, PostgreSQL and Prisma.
 - Vantage ERP (internal): ERP for Scholar'sEdge Academy covering admissions, fees and receipts, QR attendance, payroll, accounts and leads, with fees synced live from the website. Serverless on Vercel with Neon PostgreSQL.
 

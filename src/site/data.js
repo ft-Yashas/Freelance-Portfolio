@@ -114,7 +114,7 @@ export const WEB_PROJECTS = [
 export const SOFTWARE_PROJECTS = [
   {
     img: "kalpion", caseStudy: "/case-studies/kalpion", title: "Kalpion", cat: "Multi-tenant SaaS · AI scoring", accent: "#D4A84B",
-    link: "https://kalpion.ifqm.org.in/", code: "https://github.com/IFQM-QCMS/Kalpion-Employee-Ideation-Tool",
+    link: "https://kalpion.ifqm.org.in/",
     desc: "An employee ideation platform for Indian MSMEs. Shop-floor staff submit improvement ideas from any phone in 7 Indian languages, AI scores every idea from 0 to 100 and checks for duplicates, and each idea is routed through the company's own approval chain with SLA timers. Savings are tracked per idea, with points and leaderboards to keep people contributing.",
     highlights: ["Separate database per tenant", "OpenAI / Gemini idea scoring", "187 API routes · 34 screens", "Razorpay billing · audit log", "Docker + GitHub Actions CI/CD"],
     stack: ["React", "Node.js", "Express", "MySQL", "OpenAI", "Gemini", "Docker"],
@@ -643,9 +643,7 @@ export const ROUTES = [
                   creator: { "@id": ORG_ID },
                 }
               : p.name,
-            ...(p.software && p.software.repo
-              ? { mentions: { "@type": "SoftwareSourceCode", name: `${p.software.name} source code`, codeRepository: p.software.repo, programmingLanguage: "JavaScript", author: { "@id": ORG_ID } } }
-              : {}),
+
           }
         : {
             "@context": "https://schema.org",
