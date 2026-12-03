@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useMemo, Fragment } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { Menu, X, Sun, Moon } from "lucide-react";
-import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
+import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, LOCAL_PAGES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
 
 /* ══════════════════ THEME ══════════════════ */
 // Colours are CSS variables (defined in index.css for light and dark), so switching theme is just
@@ -462,7 +462,7 @@ export function Footer({ t, home = false }) {
             </nav>
             <nav aria-label="Services">
               <a href="/services" style={{ ...colHead, display: "block", textDecoration: "none" }}>Services</a>
-              {[...SERVICES, ...SOLUTIONS].map((s) => (
+              {[...SERVICES, ...SOLUTIONS, ...LOCAL_PAGES].map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
               ))}
             </nav>
@@ -490,6 +490,7 @@ export function Footer({ t, home = false }) {
                 { label: "Instagram", href: INSTA },
                 { label: "WhatsApp", href: WA_URL },
                 { label: "Brochure (PDF)", href: "/decypher-lab-brochure.pdf" },
+                { label: "Contact page", href: "/contact" },
                 { label: "Privacy Policy", href: "/privacy" },
               ].map((c) => (
                 <a

@@ -1,3 +1,5 @@
+import { MORE_GUIDES, LOCAL_PAGES } from "./landing-more.js";
+export { LOCAL_PAGES };
 /* Landing pages for industries, big-ticket solutions, case studies and answer guides.
    Same shape as SERVICES in data.js, so they render with the shared ServicePage layout.
    Extra fields: kind (industry | solution | case | guide), crumb, heads (section headings), links (proof links).
@@ -710,7 +712,8 @@ export const GUIDES = [
   },
 ];
 
-export const EXTRA_PAGES = [...INDUSTRIES, ...SOLUTIONS, ...CASE_STUDIES, ...GUIDES];
+GUIDES.push(...MORE_GUIDES);
+export const EXTRA_PAGES = [...INDUSTRIES, ...SOLUTIONS, ...CASE_STUDIES, ...GUIDES, ...LOCAL_PAGES];
 
 export const KIND_CRUMB = {
   service: { label: "Services", path: "/services" },
@@ -718,6 +721,7 @@ export const KIND_CRUMB = {
   solution: { label: "Services", path: "/services" },
   case: { label: "Case studies", path: "/case-studies" },
   guide: { label: "Guides", path: "/guides" },
+  local: { label: "Services", path: "/services" },
 };
 
 export { SITE as LANDING_SITE };

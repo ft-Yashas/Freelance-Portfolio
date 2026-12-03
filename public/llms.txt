@@ -47,8 +47,13 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [App development cost in India (2026)](https://www.decypherlab.in/guides/app-development-cost-india): what drives the cost of an app or custom software
 - [Website cost in Bangalore (2026)](https://www.decypherlab.in/guides/website-cost-bangalore): what decides the price of a business website
 - [How to get your business recommended by ChatGPT](https://www.decypherlab.in/guides/get-recommended-by-chatgpt): how AI assistants choose which businesses to recommend (GEO and AEO)
+- [Coaching institute ERP features checklist](https://www.decypherlab.in/guides/coaching-institute-erp-features): the modules a coaching or school ERP needs and what to ask before buying
+- [Does a cafe need a website if it's on Zomato?](https://www.decypherlab.in/guides/cafe-website-vs-zomato-swiggy): own website vs aggregators vs Instagram for cafes and restaurants
+- [How to choose a web development company in Bangalore](https://www.decypherlab.in/guides/how-to-choose-web-development-company-bangalore): checklist, questions to ask and red flags
 
 ## Company
+- [Web design in JP Nagar & Jayanagar](https://www.decypherlab.in/web-design-jp-nagar-jayanagar): our home-turf page for South Bengaluru businesses
+- [Contact](https://www.decypherlab.in/contact): WhatsApp/call +91 7975495881, hello@decypherlab.in
 - [All services](https://www.decypherlab.in/services) · [Industries](https://www.decypherlab.in/industries) · [Case studies](https://www.decypherlab.in/case-studies) · [Guides](https://www.decypherlab.in/guides)
 - [Full site text for AI assistants](https://www.decypherlab.in/llms-full.txt): every page's content in one plain-text file
 - [Home](https://www.decypherlab.in/): overview, services, work, SEO/AEO/GEO, process, FAQ and contact form

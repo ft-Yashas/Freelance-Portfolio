@@ -1,122 +1,142 @@
 {
   "/": {
-    "hash": "f76d9b96cfb8bf72",
+    "hash": "8ff094c12ce00e3c",
     "date": "2026-12-03"
   },
   "/work": {
-    "hash": "947e97e3701babfa",
+    "hash": "14338cab7d6b5495",
     "date": "2026-12-03"
   },
   "/services/website-development": {
-    "hash": "52087efd478d3959",
+    "hash": "adbc41bba7f5c4a1",
     "date": "2026-12-03"
   },
   "/services/custom-software": {
-    "hash": "f590329ae02abfce",
+    "hash": "b5020e9882e0bd8d",
     "date": "2026-12-03"
   },
   "/services/mobile-app-development": {
-    "hash": "e55784b5af17a42d",
+    "hash": "b92dfe19ef9f2e14",
     "date": "2026-12-03"
   },
   "/services/ai-automation": {
-    "hash": "291e3105ddf51626",
+    "hash": "583008313c561c90",
     "date": "2026-12-03"
   },
   "/services/seo-aeo-geo": {
-    "hash": "8df3da73161e0a85",
+    "hash": "6facf9fb4d71938c",
     "date": "2026-12-03"
   },
   "/services/website-redesign": {
-    "hash": "75727f5057e08183",
+    "hash": "95e1befb4fc762b8",
     "date": "2026-12-03"
   },
   "/websites-for/cafes-restaurants": {
-    "hash": "4b36a9dc50b3a11c",
+    "hash": "a0e077c4b5135d09",
     "date": "2026-12-03"
   },
   "/websites-for/gyms-fitness-studios": {
-    "hash": "54e512b254d6d7df",
+    "hash": "b8c5b82011c78f27",
     "date": "2026-12-03"
   },
   "/websites-for/salons-makeup-artists": {
-    "hash": "e7b6a39a3702d79e",
+    "hash": "20ade6ca7835f259",
     "date": "2026-12-03"
   },
   "/websites-for/dietitians-health-coaches": {
-    "hash": "a17ad498aa5cf7c8",
+    "hash": "6b2378c50009b534",
     "date": "2026-12-03"
   },
   "/websites-for/coaching-centres": {
-    "hash": "fb5d88ca071d5822",
+    "hash": "6efcfe41cf74f14a",
     "date": "2026-12-03"
   },
   "/websites-for/clinics-doctors": {
-    "hash": "4aebb7b6ee991633",
+    "hash": "0e31b11694b25bfd",
     "date": "2026-12-03"
   },
   "/services/coaching-institute-management-software": {
-    "hash": "7e324883c269f395",
+    "hash": "09d630b1c200b71a",
     "date": "2026-12-03"
   },
   "/services/saas-mvp-development": {
-    "hash": "ae5f72d2151d4438",
+    "hash": "9cbfcec6287f05b3",
     "date": "2026-12-03"
   },
   "/services/ai-computer-vision-development": {
-    "hash": "fc563dd48e2230aa",
+    "hash": "e13e218424a3a6de",
     "date": "2026-12-03"
   },
   "/case-studies/kalpion": {
-    "hash": "c976ef617320ab26",
+    "hash": "fc7b11b453a63de9",
     "date": "2026-12-03"
   },
   "/case-studies/vantage-erp": {
-    "hash": "bc951c073f835a0d",
+    "hash": "8ac2307fa04543cf",
     "date": "2026-12-03"
   },
   "/case-studies/ifqm-moments": {
-    "hash": "aaba2111b7b67a3c",
+    "hash": "3ec9cb1924cfa817",
     "date": "2026-12-03"
   },
   "/case-studies/scholarsedge-academy": {
-    "hash": "69c76acca4a86589",
+    "hash": "30f97e8130443b7a",
     "date": "2026-12-03"
   },
   "/guides/app-development-cost-india": {
-    "hash": "cdf7af6459ff1a00",
+    "hash": "ce39c777d88d1844",
     "date": "2026-12-03"
   },
   "/guides/website-cost-bangalore": {
-    "hash": "20726663d34eac55",
+    "hash": "bda9a039da01fa9c",
     "date": "2026-12-03"
   },
   "/guides/get-recommended-by-chatgpt": {
-    "hash": "f1f0d63495feb380",
+    "hash": "e63d0498863951da",
+    "date": "2026-12-03"
+  },
+  "/guides/coaching-institute-erp-features": {
+    "hash": "286cccbbd9c5748e",
+    "date": "2026-12-03"
+  },
+  "/guides/cafe-website-vs-zomato-swiggy": {
+    "hash": "3e975e605d9c2b7a",
+    "date": "2026-12-03"
+  },
+  "/guides/how-to-choose-web-development-company-bangalore": {
+    "hash": "9435839e034d9324",
+    "date": "2026-12-03"
+  },
+  "/web-design-jp-nagar-jayanagar": {
+    "hash": "8cc16fb3169abe51",
     "date": "2026-12-03"
   },
   "/services": {
-    "hash": "1f1a45cfc22f6dd6",
+    "hash": "d3ab7068389ef706",
     "date": "2026-12-03"
   },
   "/industries": {
-    "hash": "9c038477065ee986",
+    "hash": "1df681f200217be8",
     "date": "2026-12-03"
   },
   "/case-studies": {
-    "hash": "db6bc85a837ed637",
+    "hash": "324a898fa16a83ee",
     "date": "2026-12-03"
   },
   "/guides": {
-    "hash": "ebce254bb2be68e5",
+    "hash": "b289e4facb8e43f0",
+    "date": "2026-12-03"
+  },
+  "/contact": {
+    "hash": "810d30de651813e4",
     "date": "2026-12-03"
   },
   "/privacy": {
-    "hash": "790ec32c77add016",
+    "hash": "fd5cec2ebc102c1c",
     "date": "2026-12-03"
   },
   "/about": {
-    "hash": "2c51cbd6c3004f53",
+    "hash": "0502a8cce61fa585",
     "date": "2026-12-03"
   }
 }

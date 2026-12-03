@@ -604,3 +604,114 @@ AI crawlers and what they do:
 - **How long does it take to show up in AI answers?** It varies with competition, but most businesses see changes over two to four months as crawlers revisit and mentions build up.
 - **Does llms.txt help?** It is a simple plain-language summary of your site for AI systems. It is cheap to add, but crawlability, content and mentions matter far more.
 - **Can Decypher Lab do this for my business?** Yes. We run SEO, AEO and GEO for Scholar'sEdge Academy and DeviSiddhiDatryai. Message us on WhatsApp for a free visibility report.
+
+### Coaching institute ERP: features checklist
+URL: https://www.decypherlab.in/guides/coaching-institute-erp-features
+
+A coaching institute ERP should run the full student journey in one system: enquiries and admissions, batches and timetables, fee instalments with receipts and reminders, attendance, tests and results, and the institute's own books, including staff payroll. It should also control who can see and change what, keep an audit trail, and export to Excel. Anything missing from that list usually ends up back in spreadsheets and WhatsApp groups.
+
+- Enquiries and admissions: Every enquiry captured with source, follow-up date and status, converted to an admission without re-typing.
+- Fee instalments and receipts: Instalment plans per student, automatic receipts, reminders and a dues report you can trust at month end.
+- Attendance: Fast daily attendance for students and staff, with reports for parents and management.
+- Batches, tests and results: Batches, timetables, test schedules and result reports in the same system as the student record.
+- Payroll and accounts: Staff salaries with payslips, and the income and expense books, so the owner sees the real numbers.
+- Roles, audit log and exports: Role-based access, a full change history and Excel exports, so data is safe and never locked in.
+
+- Who owns the data, and can we export everything in a standard format at any time?
+- Is pricing per student, per user or fixed, and what will it cost when we double in size?
+- Can it follow our own fee rules, batch structure and receipt format?
+- Does it connect to our website, so online enquiries and fees flow in automatically?
+
+Key takeaways:
+- The core of a coaching ERP is admissions, fees, attendance, batches and tests; payroll and accounts make it a complete back office.
+- Fee instalments, receipts and dues reports are where most institutes lose time and money, so check that module first.
+- Ask who owns the data, how you export it, and what happens to the price as the number of students grows.
+
+ERP modules and what each one replaces:
+
+| Module | What it does | What it replaces |
+| --- | --- | --- |
+| Enquiries & admissions | Captures leads, follow-ups and admission forms in one place | Notebooks, WhatsApp chats, missed call lists |
+| Batches & timetable | Assigns students and faculty to batches and slots | Whiteboard and spreadsheet timetables |
+| Fees & receipts | Instalment plans, receipts, reminders and dues reports | Receipt books and manual follow-up calls |
+| Attendance | Daily attendance for students and staff, e.g. by QR check-in | Paper registers |
+| Tests & results | Test scheduling, marks, result reports for parents | Mark sheets typed into Excel |
+| Payroll & accounts | Salaries, payslips, income and expense books | Separate accounting files |
+| Roles & audit log | Who can view or edit what, with a record of every change | Shared passwords and no history |
+
+- **Should a coaching institute buy ready-made software or build a custom ERP?** Ready-made software is quicker and cheaper to start when your process is standard. A custom ERP makes sense when you have several branches, unusual fee or batch rules, your own website or app to connect, or you want to own the code and data without per-student licences.
+- **What is the most important ERP module for an institute?** Fees: instalments, receipts, reminders and dues. It is the module that touches every student every month and where errors cost real money.
+- **Can an ERP connect to our website?** Yes, if it is built for it. In the Vantage ERP we built for Scholar'sEdge Academy, course fees sync live from the academy's website.
+
+### Does a cafe need a website if it's on Zomato?
+URL: https://www.decypherlab.in/guides/cafe-website-vs-zomato-swiggy
+
+Yes, for most independent cafes with regular customers. Zomato and Swiggy are good for discovery, but every order through them pays a commission and the customer relationship stays with the app. Your own website gives regulars and Instagram followers a direct way to see the menu, book a table and order, shows up on Google Maps searches for your area, and lets you keep the customer's contact. Keep the aggregators for new customers; use the website to bring repeat orders in-house.
+
+- Menu that loads fast: A mobile menu with photos, prices and bestsellers that you can update yourself.
+- Table booking: Date, time and party size sent straight to your WhatsApp.
+- Direct ordering: Takeaway and delivery orders on WhatsApp or with online payment, with no commission.
+- Instagram bio link: One link that turns followers into bookings and orders.
+- Google Maps visibility: Hours, cuisine, location and menu set up so you appear for searches nearby.
+- Your own customer list: Names and numbers of the people who order, so you can tell them about new dishes and events.
+
+- You have regulars who reorder every week
+- Your Instagram drives footfall but bookings get lost in DMs
+- Aggregator commission is eating into the margin on repeat orders
+- You are opening a new outlet and need to be found on Google from week one
+
+Key takeaways:
+- Aggregators bring new customers; your own website keeps repeat customers and their orders direct.
+- A menu, table booking and WhatsApp ordering page in the Instagram bio is the fastest win for most cafes.
+- Use both: list on Zomato and Swiggy for reach, and steer regulars to your own page.
+
+Own website vs Zomato / Swiggy vs Instagram only:
+
+|  | Your own website | Zomato / Swiggy only | Instagram only |
+| --- | --- | --- | --- |
+| Who owns the customer | You | The app | Partly (DMs only) |
+| Cost per order | No commission | Commission on every order | None, but orders are manual |
+| Table bookings | Built in | Depends on the app | By DM only |
+| Shows in Google searches | Yes, with local SEO | Through the app's listing | Rarely |
+| Menu and offers | Update any time | Inside the app | Posts and stories |
+
+- **Will a website replace Zomato and Swiggy?** No, and it shouldn't. Aggregators bring new customers. The website is for repeat customers and Instagram followers who already know you, so those orders come to you directly.
+- **Can customers order food directly from a cafe website?** Yes. Orders can come to you on WhatsApp, or through a cart with online payment and order tracking.
+- **How long does a cafe website take?** A menu, booking and ordering website usually goes live in one to two weeks after we receive the menu and photos.
+
+### How to choose a web development company in Bangalore
+URL: https://www.decypherlab.in/guides/how-to-choose-web-development-company-bangalore
+
+Choose a web development company by checking live work you can open and use, not just screenshots; asking who will actually build your project; getting a fixed quote for a written scope; and making sure you will own the domain, code and content at the end. A design preview before full payment, a clear timeline and a named point of contact are signs of a team that delivers.
+
+- Live work: Open their recent websites on your phone. Check speed, mobile layout and whether the call and WhatsApp buttons work.
+- Relevant experience: Have they built for businesses like yours, or software of the kind you need?
+- Who builds it: Ask whether the people you meet are the ones who will design and build your project.
+- Process: Discovery, design preview, build, testing and launch, with dates for each.
+- Technical basics: HTTPS, mobile-first design, page speed, structured data and a sitemap should be standard.
+- Support after launch: Who fixes things after go-live, how fast, and at what cost.
+
+- Can I see three live projects similar to mine, and speak to one of those clients?
+- What exactly is included in the quote, and what would cost extra?
+- Will the domain, hosting, code and content be in my name?
+- What happens if the project runs late or the scope changes?
+
+Key takeaways:
+- Judge a company by live websites and software you can open, not by mock-ups or claims.
+- Get a fixed quote for a written scope, with milestones, and pay in stages.
+- Make sure the domain, hosting account, code and content are in your name at handover.
+
+Green flags vs red flags when hiring:
+
+|  | Green flag | Red flag |
+| --- | --- | --- |
+| Portfolio | Live sites and apps you can open and use | Only screenshots or templates |
+| Quote | Fixed price for a written scope | Vague hourly estimate, no scope |
+| Design | Preview before full payment | Full payment before you see anything |
+| Ownership | Domain, code and content in your name | Hosting and domain held by the agency |
+| Speed and SEO | Fast on phones, set up for Google from launch | SEO sold later as an extra |
+| Communication | Named contact and regular updates | No single person responsible |
+
+- **Should I hire a freelancer or a web development company?** A freelancer can suit a small, simple site. A company or studio is safer when you need design, development, SEO and ongoing support together, or software with several features, because more than one person understands the project.
+- **How long should a business website take?** Typically two to four weeks for a focused business website; one-page sites can go live in about a week, and sites with booking or payments take longer.
+- **What should a website quote include?** The pages and features, design rounds, content and SEO set-up, hosting and domain, timeline, payment milestones and post-launch support.

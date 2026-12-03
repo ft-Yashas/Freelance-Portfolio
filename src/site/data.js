@@ -1,4 +1,4 @@
-import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB } from "./landing.js";
+import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES } from "./landing.js";
 import { KEYWORDS, LOCALITIES } from "./keywords.js";
 export { KEYWORDS, LOCALITIES };
 /* Single source of truth for site content + SEO metadata.
@@ -38,9 +38,9 @@ export const waLink = (topic) =>
 /* ══════════════ HOME PAGE DATA ══════════════ */
 export const STATS = [
   { s: "15+", l: "Projects Delivered" },
-  { s: "98%", l: "Client Satisfaction" },
-  { s: "3x", l: "Avg. Growth for Clients" },
-  { s: "24h", l: "Response Time" },
+  { s: "3", l: "SaaS, ERP & AI Systems in Production" },
+  { s: "2", l: "Clients We Rank on Google & AI" },
+  { s: "24h", l: "Quote Turnaround" },
 ];
 
 export const STEPS = [
@@ -52,9 +52,10 @@ export const STEPS = [
 ];
 
 export const TESTI = [
-  { name: "Rahul Menon", role: "Founder, Fitness Yard", text: "Decypher Lab didn't just build us a website — they built a system that brings in new members every week. The quality exceeded every expectation.", ini: "RM" },
-  { name: "Priya Sharma", role: "CEO, Brewhouse", text: "From day one, the team understood our vision. The ordering platform they delivered increased our average ticket size by 40%. Absolutely worth it.", ini: "PS" },
-  { name: "Arjun Desai", role: "Director, Nuvora Consulting", text: "We needed a lead engine, not just a pretty page. Decypher Lab delivered both. Our inbound leads tripled within the first two months.", ini: "AD" },
+  { name: "Scholar'sEdge Academy", role: "Training institute, JP Nagar", text: "Admissions website with a page for each of its seven courses and WhatsApp demo booking, the Vantage ERP that runs its office, and ongoing SEO, AEO, GEO and marketing.", ini: "SE" },
+  { name: "DeviSiddhiDatryai", role: "Vedic astrologer, Bangalore", text: "Lead-generation website in four languages that sends each visitor's concern straight into a WhatsApp chat, plus a ranking programme on Google and AI assistants.", ini: "DS" },
+  { name: "IFQM", role: "Quality management institution", text: "IFQM Moments, a face-recognition event photo finder load-tested for 1,000 simultaneous arrivals, and Kalpion, a multi-tenant ideation SaaS with AI scoring in seven Indian languages.", ini: "IF" },
+  { name: "Kala Kriti", role: "Handmade art brand", text: "A storefront for custom devotional paintings finished with 24K gold, with an 11-collection gallery and one-tap WhatsApp ordering for pan-India commissions.", ini: "KK" },
 ];
 
 /* ══════════════ PORTFOLIO: WEBSITES ══════════════
@@ -91,21 +92,21 @@ export const WEB_PROJECTS = [
     tags: ["B2B", "Export", "Lead capture"],
   },
   {
-    img: "gym", title: "Fitness Yard Fitness", cat: "Gym & Fitness Website", accent: "#E84C3D",
+    img: "gym", title: "Gym Website (Concept)", cat: "Concept design · Gym & Fitness Website", accent: "#E84C3D",
     link: "https://gym-site-sample-single0html-file.vercel.app/",
-    desc: "A dynamic fitness platform with class bookings, trainer profiles and membership management, built to turn walk-ins into loyal members.",
+    desc: "A concept design showing what we build for gyms: class bookings, trainer profiles and membership plans, built to turn walk-ins into members.",
     tags: ["Bookings", "Memberships"],
   },
   {
-    img: "cafe", title: "Brewhouse", cat: "Café Ordering System", accent: "#D4851F",
+    img: "cafe", title: "Café Ordering System (Concept)", cat: "Concept design · Café Ordering", accent: "#D4851F",
     link: "https://cafe-site-sample-single-html-file.vercel.app/",
-    desc: "A sleek digital ordering experience for a specialty café, with menu browsing, a cart and real-time order tracking.",
+    desc: "A concept design showing a direct ordering experience for a café: menu browsing, a cart and real-time order tracking.",
     tags: ["Ordering", "Cart"],
   },
   {
-    img: "realestate", title: "Nuvora", cat: "Real Estate Advisory Platform", accent: "#2D8CF0",
+    img: "realestate", title: "Real Estate Platform (Concept)", cat: "Concept design · Real Estate Lead Engine", accent: "#2D8CF0",
     link: "https://real-estate-site-sample-single0html.vercel.app/",
-    desc: "A premium real estate advisory platform that connects verified buyers with high-value properties across Bangalore.",
+    desc: "A concept design for a real estate advisory site that turns property browsers into qualified buyer enquiries.",
     tags: ["Real estate", "Lead engine"],
   },
 ];
@@ -415,7 +416,7 @@ export const SERVICES = [
 
 export const ALL_PAGES = [...SERVICES, ...EXTRA_PAGES];
 export const serviceBySlug = (slug) => ALL_PAGES.find((s) => s.slug === slug);
-export { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB };
+export { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES };
 
 /* ══════════════ ABOUT PAGE ══════════════ */
 export const ABOUT = {
@@ -433,10 +434,18 @@ export const ABOUT = {
   ],
 };
 
+/* ══════════════ CONTACT PAGE ══════════════ */
+export const CONTACT = {
+  path: "/contact",
+  title: "Contact Decypher Lab | Web & Software Studio, Bengaluru",
+  description: "Contact Decypher Lab in Bengaluru: WhatsApp or call +91 7975495881, or email hello@decypherlab.in. Fixed quote within 24 hours, free design preview.",
+  answer: "Message us on WhatsApp or call +91 7975495881, or email hello@decypherlab.in. Tell us what you want to build and we reply with a fixed quote within 24 hours, usually with a free design preview. We are based in JP Nagar, Bengaluru, meet in person across South Bengaluru, and work remotely with clients across India.",
+};
+
 /* ══════════════ PRIVACY POLICY ══════════════ */
 export const PRIVACY = {
   path: "/privacy",
-  title: "Privacy Policy | Decypher Lab",
+  title: "Privacy Policy | Decypher Lab, Bengaluru Web Studio",
   description: "How Decypher Lab handles information from visitors and enquiries: what we collect through the contact form, WhatsApp and Google Analytics, why, and your choices.",
   updated: "3 December 2026",
   answer: "Decypher Lab collects only what you choose to send us (through the contact form, WhatsApp, email or phone) and anonymous usage statistics from Google Analytics. We use it to reply to you and to improve this website. We do not sell your information. Email hello@decypherlab.in to see, correct or delete anything we hold about you.",
@@ -683,6 +692,15 @@ export const ROUTES = [
       breadcrumb([{ name: "Home", path: "/" }, { name: h.name, path: h.path }]),
     ],
   })),
+  {
+    path: CONTACT.path,
+    title: CONTACT.title,
+    description: CONTACT.description,
+    schema: () => [
+      { "@context": "https://schema.org", "@type": "ContactPage", url: `${SITE}${CONTACT.path}`, name: CONTACT.title, description: CONTACT.description, about: { "@id": ORG_ID } },
+      breadcrumb([{ name: "Home", path: "/" }, { name: "Contact", path: CONTACT.path }]),
+    ],
+  },
   {
     path: PRIVACY.path,
     title: PRIVACY.title,

@@ -187,3 +187,15 @@ Each service page has an answer-first intro, a "what's included" grid, who it's 
   1. Price ranges on the cost guides. "How much" queries get answered with numbers, and pages without numbers are rarely cited. This is the owner's call.
   2. First-party results data from clients (enquiries, rankings, time saved).
   3. Off-site mentions: Clutch, GoodFirms, LinkedIn, Google reviews.
+
+## 2026-12-03: owner-directed fixes after all audits
+- **Kalpion source code removed from the site (owner order):** the "View code" button and its code path, the GitHub links on the Kalpion case study and the SaaS page, the FAQ mentions, the SoftwareSourceCode schema and the llms.txt source line. Verified that no "IFQM-QCMS" / "View code" string remains in `dist/`. **Never re-add it.**
+- **Trust:**
+  - Homepage stats: "98% satisfaction" and "3x growth" replaced with verifiable figures (3 SaaS/ERP/AI systems in production, 2 clients we rank on Google & AI, 24h quote turnaround).
+  - The testimonials attributed to the sample brands (Fitness Yard, Brewhouse, Nuvora) were replaced with a factual "Recent client work" carousel (Scholar'sEdge, DeviSiddhiDatryai, IFQM, Kala Kriti).
+  - The 3 sample sites are now labelled "(Concept)" / "Concept design".
+- **New pages (35 URLs in total now):**
+  - `/contact` (ContactPage)
+  - `/web-design-jp-nagar-jayanagar` (the single home-turf local page, with Scholar'sEdge as local proof)
+  - 3 guides: `/guides/coaching-institute-erp-features`, `/guides/cafe-website-vs-zomato-swiggy`, `/guides/how-to-choose-web-development-company-bangalore`. Each has takeaways, a comparison table, FAQs, the founder byline and a screenshot. They are defined in `src/site/landing-more.js`.
+- Earlier the same day: privacy policy, SVGO logos, 640w srcset, a JPG share image, per-page lastmod, a PNG logo ImageObject, software entities on the case studies, NAP consistency, H1 spacing for text extractors.

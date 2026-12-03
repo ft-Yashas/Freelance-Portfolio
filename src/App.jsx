@@ -456,10 +456,10 @@ function Testimonials({ t }) {
       <div style={{ position: "absolute", inset: 0, background: "var(--overlay)" }} />
       <div style={{ maxWidth: 760, margin: "0 auto", textAlign: "center", position: "relative", zIndex: 1 }}>
         <FadeIn>
-          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Testimonials</p>
+          <p style={{ fontSize: 11, fontWeight: 600, color: "var(--ac)", textTransform: "uppercase", letterSpacing: "0.15em", marginBottom: 12, fontFamily: "'JetBrains Mono', 'JetBrains Mono Fallback', monospace" }}>// Client work</p>
         </FadeIn>
         <FadeIn delay={0.06}>
-          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: "var(--tx)" }}>What clients say</h2>
+          <h2 style={{ fontSize: "clamp(30px, 4.5vw, 48px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 60, lineHeight: 1.1, color: "var(--tx)" }}>Recent client work</h2>
         </FadeIn>
         <FadeIn delay={0.15}>
           <div style={{
@@ -476,13 +476,13 @@ function Testimonials({ t }) {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
               >
                 <div style={{
-                  fontSize: 52, lineHeight: 1, marginBottom: 18,
-                  color: "var(--ac)", opacity: 0.45,
+                  fontSize: 30, lineHeight: 1, marginBottom: 18,
+                  color: "var(--ac)", opacity: 0.6,
                   fontFamily: "'Fira Code', monospace",
-                }}>"</div>
+                }}>//</div>
                 <p style={{
                   fontSize: "clamp(15px, 2.5vw, 18px)", color: "var(--tx)",
-                  lineHeight: 1.82, fontStyle: "italic", marginBottom: 28,
+                  lineHeight: 1.82, marginBottom: 28,
                 }}>{TESTI[ati].text}</p>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 14 }}>
                   <div style={{
@@ -512,7 +512,7 @@ function Testimonials({ t }) {
                   background: i === ati ? "#fe2d2d" : "var(--brd)",
                   boxShadow: i === ati ? "0 0 12px rgba(254,45,45,0.5)" : "none",
                 }}
-                aria-label={`Testimonial ${i + 1}`}
+                aria-label={`Client ${i + 1}`}
               />
             ))}
           </div>

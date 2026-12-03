@@ -1,6 +1,6 @@
 import { ArrowRight, Check, Monitor, Smartphone, Layers, Zap, Cpu, Search } from "lucide-react";
 import { PageShell, BlurText, FadeIn, FloatingOrbs, GridBg, WAIcon, getTheme } from "./shared";
-import { SERVICES, ABOUT, WORK, PRIVACY, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES, FOUNDER, UPDATED_LABEL } from "./data";
+import { SERVICES, ABOUT, WORK, PRIVACY, CONTACT, EMAIL, PHONE, LOC, serviceBySlug, waLink, WA_URL, KIND_CRUMB, KEYWORDS, LOCALITIES, FOUNDER, UPDATED_LABEL } from "./data";
 import { SoftwareShowcase, GrowthSection, WebsiteGrid } from "./sections";
 
 const ICONS = { Monitor, Smartphone, Layers, Zap, Cpu, Search };
@@ -503,6 +503,42 @@ export function WorkPage() {
 }
 
 /* ══════════════════ 404 ══════════════════ */
+/* ══════════════════ CONTACT PAGE ══════════════════ */
+export function ContactPage() {
+  const ways = [
+    { t: "WhatsApp", d: "Fastest: tell us what you need and we reply the same day.", label: PHONE, href: WA_URL },
+    { t: "Call", d: "Mon to Sat, 10 am to 7 pm.", label: PHONE, href: `tel:${PHONE.replace(/\s/g, "")}` },
+    { t: "Email", d: "For briefs, documents and requirements.", label: EMAIL, href: `mailto:${EMAIL}` },
+    { t: "Brochure", d: "Services, process and recent work in one PDF.", label: "Download (PDF)", href: "/decypher-lab-brochure.pdf" },
+  ];
+  return (
+    <PageShell>
+      <PageHero
+        crumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
+        eyebrow="// Contact"
+        lead="Tell us what"
+        accent="you want to build"
+        answer={CONTACT.answer}
+        primary={{ label: "Message us on WhatsApp", href: WA_URL }}
+        secondary={{ label: "See our work", href: "/work" }}
+      />
+      <section style={{ padding: "80px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 20 }}>
+          {ways.map((w) => (
+            <a key={w.t} href={w.href} {...(w.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} style={{ display: "block", textDecoration: "none", height: "100%" }}>
+              <Card style={{ background: t.bg }}>
+                <h2 style={{ fontSize: 19, fontWeight: 700, marginBottom: 8, color: t.tx }}>{w.t}</h2>
+                <p style={{ fontSize: 14.5, color: t.txM, lineHeight: 1.7, marginBottom: 14 }}>{w.d}</p>
+                <span style={{ fontSize: 14, fontWeight: 600, color: t.ac }}>{w.label}</span>
+              </Card>
+            </a>
+          ))}
+        </div>
+      </section>
+    </PageShell>
+  );
+}
+
 /* ══════════════════ PRIVACY POLICY ══════════════════ */
 export function PrivacyPage() {
   return (

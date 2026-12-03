@@ -43,5 +43,10 @@ export const KEYWORDS = {
 
   "/guides/app-development-cost-india": { kw: ["app development cost in India", "cost to build an app India 2026", "mobile app cost Bangalore", "software development cost India"] },
   "/guides/website-cost-bangalore": { kw: ["website cost in Bangalore", "website design price Bangalore", "how much does a website cost India", "business website cost 2026"] },
+  "/guides/coaching-institute-erp-features": { kw: ["coaching institute ERP features", "school ERP modules", "fee management software features", "institute management system checklist"] },
+  "/guides/cafe-website-vs-zomato-swiggy": { kw: ["does a cafe need a website", "restaurant website vs Zomato", "direct online ordering for restaurants", "avoid Zomato commission"] },
+  "/guides/how-to-choose-web-development-company-bangalore": { kw: ["how to choose a web development company", "best web development company Bangalore", "website developer checklist", "hire web designer Bangalore"] },
+  "/web-design-jp-nagar-jayanagar": { near: "a website designer", kw: ["website design JP Nagar", "web designer Jayanagar", "web development company JP Nagar", "website designer South Bangalore", "SEO JP Nagar"] },
+  "/contact": { kw: ["contact Decypher Lab", "web development company Bengaluru contact"] },
   "/guides/get-recommended-by-chatgpt": { kw: ["how to get recommended by ChatGPT", "rank on ChatGPT", "GEO generative engine optimization", "AI search visibility", "appear in Google AI Overviews"] },
 };
