@@ -199,3 +199,12 @@ Each service page has an answer-first intro, a "what's included" grid, who it's 
   - `/web-design-jp-nagar-jayanagar` (the single home-turf local page, with Scholar'sEdge as local proof)
   - 3 guides: `/guides/coaching-institute-erp-features`, `/guides/cafe-website-vs-zomato-swiggy`, `/guides/how-to-choose-web-development-company-bangalore`. Each has takeaways, a comparison table, FAQs, the founder byline and a screenshot. They are defined in `src/site/landing-more.js`.
 - Earlier the same day: privacy policy, SVGO logos, 640w srcset, a JPG share image, per-page lastmod, a PNG logo ImageObject, software entities on the case studies, NAP consistency, H1 spacing for text extractors.
+
+## 2026-12-03: blog launched (3 long-form posts)
+- `/blog` hub (CollectionPage). Posts are defined in `src/site/landing-blog.js` (kind `blog`) and rendered by ServicePage's new `sections` article body, with a mid-article WhatsApp CTA. Schema: BlogPosting (Person author, datePublished, wordCount, articleSection), BreadcrumbList and FAQPage. Linked from the NAV ("BLOG"), the footer, llms.txt and llms-full.txt.
+  - `/blog/google-business-profile-checklist-bengaluru`: about 2,000 words. Facts checked on Google Business Profile Help (answers 7091, 3038177, 3474122).
+  - `/blog/how-to-increase-admissions-coaching-institute`: about 1,730 words. CCPA coaching guidelines checked on the PIB press release (PRID 2073013).
+  - `/blog/gym-management-app-features`: about 1,740 words. Store fees from Google and Apple.
+- Every post has: an answer-first intro, 3 key takeaways, 8–12 question-style H2s, a comparison table, sourced stats, 4 FAQs, the founder byline and a screenshot.
+- Content tool: no filler or AI patterns (quality 74–79). The gym post's "low-density" flag comes from its checklist-style lists.
+- Rule for future posts: one search intent per post, at least 1,500 words of real substance, every external fact verified on a primary source before publishing, no prices (owner decision pending), never show Kalpion code.

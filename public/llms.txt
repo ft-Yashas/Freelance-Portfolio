@@ -51,6 +51,11 @@ Decypher Lab was started in 2025. Projects are scoped with a fixed quote (usuall
 - [Does a cafe need a website if it's on Zomato?](https://www.decypherlab.in/guides/cafe-website-vs-zomato-swiggy): own website vs aggregators vs Instagram for cafes and restaurants
 - [How to choose a web development company in Bangalore](https://www.decypherlab.in/guides/how-to-choose-web-development-company-bangalore): checklist, questions to ask and red flags
 
+## Blog
+- [Google Business Profile checklist for Bengaluru businesses](https://www.decypherlab.in/blog/google-business-profile-checklist-bengaluru): every profile setting in order, with Google's own rules on names and reviews
+- [How to increase admissions for a coaching institute](https://www.decypherlab.in/blog/how-to-increase-admissions-coaching-institute): course pages, fast follow-up, tracking, and India's 2024 CCPA coaching advertisement guidelines
+- [Gym management app: features worth building](https://www.decypherlab.in/blog/gym-management-app-features): member, trainer and owner features, build vs buy, running costs
+
 ## Company
 - [Web design in JP Nagar & Jayanagar](https://www.decypherlab.in/web-design-jp-nagar-jayanagar): our home-turf page for South Bengaluru businesses
 - [Contact](https://www.decypherlab.in/contact): WhatsApp/call +91 7975495881, hello@decypherlab.in

@@ -47,6 +47,10 @@ export const KEYWORDS = {
   "/guides/cafe-website-vs-zomato-swiggy": { kw: ["does a cafe need a website", "restaurant website vs Zomato", "direct online ordering for restaurants", "avoid Zomato commission"] },
   "/guides/how-to-choose-web-development-company-bangalore": { kw: ["how to choose a web development company", "best web development company Bangalore", "website developer checklist", "hire web designer Bangalore"] },
   "/web-design-jp-nagar-jayanagar": { near: "a website designer", kw: ["website design JP Nagar", "web designer Jayanagar", "web development company JP Nagar", "website designer South Bangalore", "SEO JP Nagar"] },
+  "/blog": { kw: ["Decypher Lab blog", "local SEO guides India", "business website guides"] },
+  "/blog/google-business-profile-checklist-bengaluru": { kw: ["Google Business Profile checklist", "Google Business Profile optimization Bangalore", "how to rank on Google Maps Bangalore", "GBP suspension reasons", "get more Google reviews"] },
+  "/blog/how-to-increase-admissions-coaching-institute": { kw: ["how to increase admissions in coaching institute", "coaching institute marketing ideas", "coaching centre admissions", "CCPA coaching advertisement guidelines", "NEET coaching marketing"] },
+  "/blog/gym-management-app-features": { kw: ["gym management app features", "gym member app", "gym software India", "gym app development", "UPI AutoPay gym membership"] },
   "/contact": { kw: ["contact Decypher Lab", "web development company Bengaluru contact"] },
   "/guides/get-recommended-by-chatgpt": { kw: ["how to get recommended by ChatGPT", "rank on ChatGPT", "GEO generative engine optimization", "AI search visibility", "appear in Google AI Overviews"] },
 };

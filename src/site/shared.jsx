@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useMemo, Fragment } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { Menu, X, Sun, Moon } from "lucide-react";
-import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, LOCAL_PAGES, WA_URL, EMAIL, PHONE, INSTA } from "./data";
+import { NAV, SERVICES, SOLUTIONS, INDUSTRIES, CASE_STUDIES, GUIDES, LOCAL_PAGES, BLOGS, WA_URL, EMAIL, PHONE, INSTA } from "./data";
 
 /* ══════════════════ THEME ══════════════════ */
 // Colours are CSS variables (defined in index.css for light and dark), so switching theme is just
@@ -476,6 +476,10 @@ export function Footer({ t, home = false }) {
               <a href="/case-studies" style={{ ...colHead, display: "block", textDecoration: "none" }}>Case studies</a>
               {CASE_STUDIES.map((s) => (
                 <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name.replace("Case study: ", "")}</a>
+              ))}
+              <a href="/blog" style={{ ...colHead, display: "block", textDecoration: "none", marginTop: 24 }}>Blog</a>
+              {BLOGS.map((s) => (
+                <a key={s.slug} href={s.path} style={linkStyle} onMouseEnter={hoverOn} onMouseLeave={hoverOff}>{s.name}</a>
               ))}
               <a href="/guides" style={{ ...colHead, display: "block", textDecoration: "none", marginTop: 24 }}>Guides</a>
               {GUIDES.map((s) => (

@@ -139,7 +139,7 @@ export function ServicePage({ slug }) {
   const crumb = KIND_CRUMB[svc.kind] || KIND_CRUMB.service;
   const near = KEYWORDS[svc.path]?.near;
   const heads = { includes: "What’s included", idealFor: "Built for businesses like yours", approach: "Our approach", ...(svc.heads || {}) };
-  const isStory = svc.kind === "case" || svc.kind === "guide";
+  const isStory = svc.kind === "case" || svc.kind === "guide" || svc.kind === "blog";
 
   return (
     <PageShell>
@@ -184,6 +184,40 @@ export function ServicePage({ slug }) {
             ))}
           </div>
         </section>
+      )}
+
+      {svc.sections && (
+        <article style={{ padding: "40px 24px 80px", background: t.bg }}>
+          <div style={{ maxWidth: 780, margin: "0 auto" }}>
+            {svc.sections.map((sec, si) => (
+              <section key={sec.h} style={{ marginBottom: 44 }}>
+                <h2 style={{ fontSize: "clamp(22px, 3vw, 28px)", fontWeight: 800, letterSpacing: "-0.02em", lineHeight: 1.25, color: t.tx, marginBottom: 16 }}>{sec.h}</h2>
+                {sec.p.map((para, pi) => (
+                  <p key={pi} style={{ fontSize: 17, color: t.txM, lineHeight: 1.85, marginBottom: 16 }}>{para}</p>
+                ))}
+                {sec.list && (() => {
+                  const L = sec.ordered ? "ol" : "ul";
+                  return (
+                    <L style={{ paddingLeft: 22, margin: "8px 0 0", listStyle: sec.ordered ? "decimal" : "disc", color: t.txM }}>
+                      {sec.list.map((li) => (
+                        <li key={li} style={{ fontSize: 16.5, lineHeight: 1.8, marginBottom: 8 }}>{li}</li>
+                      ))}
+                    </L>
+                  );
+                })()}
+                {svc.cta && si === Math.floor(svc.sections.length / 2) && (
+                  <aside style={{ margin: "36px 0 8px", padding: "22px 24px", borderRadius: 16, border: `1px solid ${t.acSB}`, background: t.acS }}>
+                    <p style={{ fontSize: 16, fontWeight: 700, color: t.tx, marginBottom: 6 }}>{svc.cta.t}</p>
+                    <p style={{ fontSize: 15, color: t.txM, lineHeight: 1.7, marginBottom: 12 }}>{svc.cta.d}</p>
+                    <a href={waLink(svc.cta.topic)} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: t.ac, color: "#fff", padding: "11px 20px", borderRadius: 10, fontSize: 14, fontWeight: 700, textDecoration: "none" }}>
+                      <WAIcon size={16} /> {svc.cta.label}
+                    </a>
+                  </aside>
+                )}
+              </section>
+            ))}
+          </div>
+        </article>
       )}
 
       {svc.stats && (
@@ -259,6 +293,7 @@ export function ServicePage({ slug }) {
         </section>
       )}
 
+      {svc.includes && (<>
       <section style={{ padding: "100px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}`, borderBottom: `1px solid ${t.brd}` }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <FadeIn><Eyebrow>{isStory ? "// The details" : "// What you get"}</Eyebrow></FadeIn>
@@ -317,6 +352,7 @@ export function ServicePage({ slug }) {
           </div>
         </div>
       </section>
+      </>)}
 
       <section style={{ padding: "100px 24px", background: t.bg2, borderTop: `1px solid ${t.brd}` }}>
         <div style={{ maxWidth: 800, margin: "0 auto" }}>

@@ -1,142 +1,158 @@
 {
   "/": {
-    "hash": "8ff094c12ce00e3c",
+    "hash": "412b8249d745a402",
     "date": "2026-12-03"
   },
   "/work": {
-    "hash": "14338cab7d6b5495",
+    "hash": "8a5a1579078c462a",
     "date": "2026-12-03"
   },
   "/services/website-development": {
-    "hash": "adbc41bba7f5c4a1",
+    "hash": "be09cfca8e3538d2",
     "date": "2026-12-03"
   },
   "/services/custom-software": {
-    "hash": "b5020e9882e0bd8d",
+    "hash": "94e0cfdb1bc29439",
     "date": "2026-12-03"
   },
   "/services/mobile-app-development": {
-    "hash": "b92dfe19ef9f2e14",
+    "hash": "a14384387c5abd00",
     "date": "2026-12-03"
   },
   "/services/ai-automation": {
-    "hash": "583008313c561c90",
+    "hash": "4e5bb7a9ae331e51",
     "date": "2026-12-03"
   },
   "/services/seo-aeo-geo": {
-    "hash": "6facf9fb4d71938c",
+    "hash": "019984adf6e67c45",
     "date": "2026-12-03"
   },
   "/services/website-redesign": {
-    "hash": "95e1befb4fc762b8",
+    "hash": "cc5badfcbdc1c689",
     "date": "2026-12-03"
   },
   "/websites-for/cafes-restaurants": {
-    "hash": "a0e077c4b5135d09",
+    "hash": "c7b36aaf77c158df",
     "date": "2026-12-03"
   },
   "/websites-for/gyms-fitness-studios": {
-    "hash": "b8c5b82011c78f27",
+    "hash": "24ae0065c50b84e3",
     "date": "2026-12-03"
   },
   "/websites-for/salons-makeup-artists": {
-    "hash": "20ade6ca7835f259",
+    "hash": "23780be37cbc4e0d",
     "date": "2026-12-03"
   },
   "/websites-for/dietitians-health-coaches": {
-    "hash": "6b2378c50009b534",
+    "hash": "5110531c6ea72b63",
     "date": "2026-12-03"
   },
   "/websites-for/coaching-centres": {
-    "hash": "6efcfe41cf74f14a",
+    "hash": "702f719e2020810e",
     "date": "2026-12-03"
   },
   "/websites-for/clinics-doctors": {
-    "hash": "0e31b11694b25bfd",
+    "hash": "5f5537bbc084ddd1",
     "date": "2026-12-03"
   },
   "/services/coaching-institute-management-software": {
-    "hash": "09d630b1c200b71a",
+    "hash": "7e7293582b32b8ed",
     "date": "2026-12-03"
   },
   "/services/saas-mvp-development": {
-    "hash": "9cbfcec6287f05b3",
+    "hash": "416862b1ebf38353",
     "date": "2026-12-03"
   },
   "/services/ai-computer-vision-development": {
-    "hash": "e13e218424a3a6de",
+    "hash": "e33792adb95e8b68",
     "date": "2026-12-03"
   },
   "/case-studies/kalpion": {
-    "hash": "fc7b11b453a63de9",
+    "hash": "0521615feeafe8a2",
     "date": "2026-12-03"
   },
   "/case-studies/vantage-erp": {
-    "hash": "8ac2307fa04543cf",
+    "hash": "e7319d33a4d3947b",
     "date": "2026-12-03"
   },
   "/case-studies/ifqm-moments": {
-    "hash": "3ec9cb1924cfa817",
+    "hash": "d4a188f7496aec5e",
     "date": "2026-12-03"
   },
   "/case-studies/scholarsedge-academy": {
-    "hash": "30f97e8130443b7a",
+    "hash": "380ae2fc406867e0",
     "date": "2026-12-03"
   },
   "/guides/app-development-cost-india": {
-    "hash": "ce39c777d88d1844",
+    "hash": "498e3a454a2188d1",
     "date": "2026-12-03"
   },
   "/guides/website-cost-bangalore": {
-    "hash": "bda9a039da01fa9c",
+    "hash": "7f23a4e5fe5ad5e9",
     "date": "2026-12-03"
   },
   "/guides/get-recommended-by-chatgpt": {
-    "hash": "e63d0498863951da",
+    "hash": "3b911db3d777ae64",
     "date": "2026-12-03"
   },
   "/guides/coaching-institute-erp-features": {
-    "hash": "286cccbbd9c5748e",
+    "hash": "221aa02cddfdce3e",
     "date": "2026-12-03"
   },
   "/guides/cafe-website-vs-zomato-swiggy": {
-    "hash": "3e975e605d9c2b7a",
+    "hash": "d5a861d0ca29688a",
     "date": "2026-12-03"
   },
   "/guides/how-to-choose-web-development-company-bangalore": {
-    "hash": "9435839e034d9324",
+    "hash": "f82cef3fc7478598",
     "date": "2026-12-03"
   },
   "/web-design-jp-nagar-jayanagar": {
-    "hash": "8cc16fb3169abe51",
+    "hash": "b6fff0bee0dded8d",
+    "date": "2026-12-03"
+  },
+  "/blog/google-business-profile-checklist-bengaluru": {
+    "hash": "598c35655506c42c",
+    "date": "2026-12-03"
+  },
+  "/blog/how-to-increase-admissions-coaching-institute": {
+    "hash": "bbdc684602734d72",
+    "date": "2026-12-03"
+  },
+  "/blog/gym-management-app-features": {
+    "hash": "d86e5b80c618ce78",
     "date": "2026-12-03"
   },
   "/services": {
-    "hash": "d3ab7068389ef706",
+    "hash": "a27ab40aeb7d9a29",
     "date": "2026-12-03"
   },
   "/industries": {
-    "hash": "1df681f200217be8",
+    "hash": "0996bcb4fa1ce313",
     "date": "2026-12-03"
   },
   "/case-studies": {
-    "hash": "324a898fa16a83ee",
+    "hash": "c138f40ceda39c47",
     "date": "2026-12-03"
   },
   "/guides": {
-    "hash": "b289e4facb8e43f0",
+    "hash": "17decb2cf6d803dd",
+    "date": "2026-12-03"
+  },
+  "/blog": {
+    "hash": "b248f12f1acb105d",
     "date": "2026-12-03"
   },
   "/contact": {
-    "hash": "810d30de651813e4",
+    "hash": "92e2fca944c51d80",
     "date": "2026-12-03"
   },
   "/privacy": {
-    "hash": "fd5cec2ebc102c1c",
+    "hash": "4a7304e406525c7e",
     "date": "2026-12-03"
   },
   "/about": {
-    "hash": "0502a8cce61fa585",
+    "hash": "051c2211f11dca3d",
     "date": "2026-12-03"
   }
 }

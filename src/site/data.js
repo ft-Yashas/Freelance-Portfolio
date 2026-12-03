@@ -1,4 +1,4 @@
-import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES } from "./landing.js";
+import { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES, BLOGS } from "./landing.js";
 import { KEYWORDS, LOCALITIES } from "./keywords.js";
 export { KEYWORDS, LOCALITIES };
 /* Single source of truth for site content + SEO metadata.
@@ -28,6 +28,7 @@ export const NAV = [
   { l: "SEO · AEO · GEO", h: "/#growth", top: true },
   { l: "PROCESS", h: "/#process" },
   { l: "ABOUT", h: "/about" },
+  { l: "BLOG", h: "/blog" },
   { l: "FAQ", h: "/#faq" },
   { l: "CONTACT", h: "/#contact" },
 ];
@@ -416,7 +417,7 @@ export const SERVICES = [
 
 export const ALL_PAGES = [...SERVICES, ...EXTRA_PAGES];
 export const serviceBySlug = (slug) => ALL_PAGES.find((s) => s.slug === slug);
-export { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES };
+export { EXTRA_PAGES, INDUSTRIES, SOLUTIONS, CASE_STUDIES, GUIDES, KIND_CRUMB, LOCAL_PAGES, BLOGS };
 
 /* ══════════════ ABOUT PAGE ══════════════ */
 export const ABOUT = {
@@ -583,6 +584,14 @@ export const HUBS = [
     answer: "Short, practical guides from Decypher Lab on what websites and apps cost and why, and how businesses get found on Google and recommended by AI assistants like ChatGPT, Gemini and Perplexity.",
     items: () => GUIDES,
   },
+  {
+    path: "/blog", name: "Blog",
+    title: "Blog: Local SEO, Admissions & App Guides | Decypher Lab",
+    description: "In-depth articles from Decypher Lab on Google Business Profile, getting more admissions for coaching institutes, gym apps, websites and AI search, for Indian businesses.",
+    eyebrow: "// Blog", lead: "Practical guides for", accent: "growing your business",
+    answer: "Long-form, practical articles from Decypher Lab for business owners in India: how to rank on Google Maps, how coaching institutes can get more admissions, what a gym app should do, and more. Every article is written from our own client work and checked against primary sources such as Google's guidelines and government notifications.",
+    items: () => BLOGS,
+  },
 ];
 export const hubByPath = (p) => HUBS.find((h) => h.path === p);
 
@@ -627,17 +636,18 @@ export const ROUTES = [
   ...EXTRA_PAGES.map((p) => {
     const crumb = KIND_CRUMB[p.kind];
     const main =
-      p.kind === "case" || p.kind === "guide"
+      p.kind === "case" || p.kind === "guide" || p.kind === "blog"
         ? {
             "@context": "https://schema.org",
-            "@type": "Article",
+            "@type": p.kind === "blog" ? "BlogPosting" : "Article",
             headline: p.title.split(" | ")[0],
             description: p.description,
             url: `${SITE}${p.path}`,
             mainEntityOfPage: `${SITE}${p.path}`,
             author: { "@type": "Person", "@id": PERSON_ID, name: FOUNDER.name, jobTitle: "Founder", url: `${SITE}/about`, worksFor: { "@id": ORG_ID } },
             publisher: { "@id": ORG_ID },
-            datePublished: "2026-12-02",
+            datePublished: p.datePublished || "2026-12-02",
+            ...(p.sections ? { articleSection: p.sections.map((x) => x.h), wordCount: [p.answer, ...p.sections.flatMap((x) => [...x.p, ...(x.list || [])])].join(" ").split(/\s+/).length } : {}),
             dateModified: LASTMOD,
             image: p.shot ? `${SITE}/screens/${p.shot.img}.webp` : `${SITE}/og-image.jpg`,
             inLanguage: "en-IN",

@@ -75,9 +75,10 @@ const md = [
         "",
         full.answer,
         "",
-        ...full.includes.map((i) => `- ${i.t}: ${i.d}`),
+        ...(full.sections || []).flatMap((s) => [`#### ${s.h}`, ...s.p, ...(s.list || []).map((x) => `- ${x}`), ""]),
+        ...(full.includes || []).map((i) => `- ${i.t}: ${i.d}`),
         "",
-        ...full.idealFor.map((i) => `- ${i}`),
+        ...(full.idealFor || []).map((i) => `- ${i}`),
         "",
         ...(full.takeaways ? ["Key takeaways:", ...full.takeaways.map((x) => `- ${x}`), ""] : []),
         ...(full.table ? [
