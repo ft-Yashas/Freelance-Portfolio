@@ -104,6 +104,9 @@ export function FocusRail({
             <img
               src={activeItem.imageSrc}
               alt=""
+              aria-hidden="true"
+              width={1200}
+              height={675}
               className="h-full w-full object-cover blur-3xl saturate-200"
             />
             <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, var(--rail-bg), color-mix(in srgb, var(--rail-bg) 60%, transparent), transparent)' }} />
@@ -180,6 +183,8 @@ export function FocusRail({
                   <img
                     src={item.imageSrc}
                     alt={`${item.title} — ${item.meta}`}
+                    width={1200}
+                    height={675}
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover pointer-events-none"

@@ -379,7 +379,7 @@ export function CTA({ t, home = false }) {
             fontSize: "clamp(30px, 5vw, 52px)", fontWeight: 800,
             letterSpacing: "-0.035em", marginBottom: 20, lineHeight: 1.12,
           }}>
-            <span style={{ color: t.tx }}>Let&apos;s build something that<br /></span>
+            <span style={{ color: t.tx }}>Let&apos;s build something that{" "}<br /></span>
             <span style={{ color: t.ac }}>grows your business</span>
           </h2>
         </FadeIn>
